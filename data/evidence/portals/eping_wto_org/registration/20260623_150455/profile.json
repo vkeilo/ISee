@@ -1,0 +1,42 @@
+{
+  "portal_id": 11,
+  "portal_key": "eping_wto_org",
+  "url": "https://eping.wto.org/",
+  "registered_at": "2026-06-23T15:04:55+08:00",
+  "screenshot_path": "data/evidence/portals/eping_wto_org/registration/20260623_145943/screenshot.png",
+  "html_path": "data/evidence/portals/eping_wto_org/registration/20260623_145943/page.html",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "priority": "P1",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 36.0,
+        "y": 580.95,
+        "width": 1368.0,
+        "height": 1466.05
+      },
+      "dom_candidates": [
+        "section.column.is-12-desktop"
+      ],
+      "admin_label": null,
+      "auto_label": "possible_regulations"
+    },
+    {
+      "block_id": "B02",
+      "priority": "Ignore",
+      "monitor_enabled": false,
+      "bbox": {
+        "x": 0.0,
+        "y": 2083.0,
+        "width": 1440.0,
+        "height": 73.19
+      },
+      "dom_candidates": [
+        "footer.footer.mt-6"
+      ],
+      "admin_label": null,
+      "auto_label": "footer"
+    }
+  ]
+}

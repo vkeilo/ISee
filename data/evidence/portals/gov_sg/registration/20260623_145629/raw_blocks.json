@@ -1,0 +1,68 @@
+{
+  "source_url": "https://www.gov.sg/",
+  "title": "Home | gov.sg",
+  "viewport": {
+    "width": 1440,
+    "height": 1200
+  },
+  "document": {
+    "width": 1440,
+    "height": 2210
+  },
+  "blocks": [
+    {
+      "block_key": "B01",
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1440.0,
+        "height": 280.78
+      },
+      "auto_label": "header_or_navigation",
+      "dom_candidates": [
+        "header"
+      ],
+      "monitorability_score": 0.48,
+      "confidence": 0.93,
+      "sample_text": "Skip to main content A Singapore Government Agency Website How to identify Government officials will never ask you to transfer money or disclose bank log-in det",
+      "link_count": 7
+    },
+    {
+      "block_key": "B02",
+      "bbox": {
+        "x": 0.0,
+        "y": 280.78,
+        "width": 1440.0,
+        "height": 1443.25
+      },
+      "auto_label": "link_list_or_content_block",
+      "dom_candidates": [
+        "main#main-content"
+      ],
+      "monitorability_score": 0.421,
+      "confidence": 0.871,
+      "sample_text": "Budget 2026 Enhanced Support for Singaporeans, Workers and Businesses in Response to the Middle East Situation Find out more Features Stay informed with updates",
+      "link_count": 5
+    },
+    {
+      "block_key": "B03",
+      "bbox": {
+        "x": 0.0,
+        "y": 1724.03,
+        "width": 1440.0,
+        "height": 486.19
+      },
+      "auto_label": "footer",
+      "dom_candidates": [
+        "footer.bg-base-canvas-inverse.text-base-content-inverse"
+      ],
+      "monitorability_score": 0.664,
+      "confidence": 0.95,
+      "sample_text": "gov.sg Budget National Day Rally Stop Vaping Explainers Features Factually About us Together, for Better Whole-of-Government Performance Portal Reach us Contact",
+      "link_count": 52
+    }
+  ],
+  "portal_id": 17,
+  "portal_key": "gov_sg",
+  "captured_at": "2026-06-23T14:56:29+08:00"
+}

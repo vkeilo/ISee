@@ -1,0 +1,672 @@
+[
+  {
+    "item_key": "1d92effba366c033d2f8a3bc73d1d074",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "bgбългарски",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_bg",
+    "position": 1,
+    "raw_text": "bgбългарски"
+  },
+  {
+    "item_key": "fa983f79e5774c74917a34ef7c73d1b5",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "esespañol",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_es",
+    "position": 2,
+    "raw_text": "esespañol"
+  },
+  {
+    "item_key": "8bb287b484aa5539497eee509ba41757",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "csčeština",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_cs",
+    "position": 3,
+    "raw_text": "csčeština"
+  },
+  {
+    "item_key": "5c7dc377457f040dd747696ac9c28413",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "dadansk",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_da",
+    "position": 4,
+    "raw_text": "dadansk"
+  },
+  {
+    "item_key": "e89ea35a520e2323b0056dd558736186",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "deDeutsch",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_de",
+    "position": 5,
+    "raw_text": "deDeutsch"
+  },
+  {
+    "item_key": "ccf255bb563d240c30ec084e3242c7c0",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "eteesti",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_et",
+    "position": 6,
+    "raw_text": "eteesti"
+  },
+  {
+    "item_key": "d0d1bd4450227e61e15c59ccf9b61919",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "elελληνικά",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_el",
+    "position": 7,
+    "raw_text": "elελληνικά"
+  },
+  {
+    "item_key": "b9b7a66be34e38f1923a47fd52cfd152",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "enEnglish",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_en",
+    "position": 8,
+    "raw_text": "enEnglish"
+  },
+  {
+    "item_key": "94ede538c1509c530987b53d1306fc6a",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "frfrançais",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_fr",
+    "position": 9,
+    "raw_text": "frfrançais"
+  },
+  {
+    "item_key": "f6cf2a701241a0da73eb2408749468f1",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "gaGaeilge",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_ga",
+    "position": 10,
+    "raw_text": "gaGaeilge"
+  },
+  {
+    "item_key": "a2011c349e02ae5fb9ab0a695232de0b",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "hrhrvatski",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_hr",
+    "position": 11,
+    "raw_text": "hrhrvatski"
+  },
+  {
+    "item_key": "b66110ea61a487294aa7255be85af4df",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "ititaliano",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_it",
+    "position": 12,
+    "raw_text": "ititaliano"
+  },
+  {
+    "item_key": "605003d12b3916ed43f50b2998b618af",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "lvlatviešu",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_lv",
+    "position": 13,
+    "raw_text": "lvlatviešu"
+  },
+  {
+    "item_key": "e9c42fe645ba982effa8412c9926e819",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "ltlietuvių",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_lt",
+    "position": 14,
+    "raw_text": "ltlietuvių"
+  },
+  {
+    "item_key": "990577dc2029a6d58890a9cfb50443e2",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "humagyar",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_hu",
+    "position": 15,
+    "raw_text": "humagyar"
+  },
+  {
+    "item_key": "de8bd41791a1aabd2bf72a7b9acca0a5",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "mtMalti",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_mt",
+    "position": 16,
+    "raw_text": "mtMalti"
+  },
+  {
+    "item_key": "1c13a6163221ad6e8cd6252aaf1aefb3",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "nlNederlands",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_nl",
+    "position": 17,
+    "raw_text": "nlNederlands"
+  },
+  {
+    "item_key": "18c72d6b101c8502fcd10f0a467ca944",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "plpolski",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_pl",
+    "position": 18,
+    "raw_text": "plpolski"
+  },
+  {
+    "item_key": "639163e10fb4b0540f094f322d4a81a1",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "ptportuguês",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_pt",
+    "position": 19,
+    "raw_text": "ptportuguês"
+  },
+  {
+    "item_key": "39b180e9914a0501fa4a180d36be7160",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "roromână",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_ro",
+    "position": 20,
+    "raw_text": "roromână"
+  },
+  {
+    "item_key": "eb48625b25bccd0dae9aeb940453d383",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "skslovenčina",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_sk",
+    "position": 21,
+    "raw_text": "skslovenčina"
+  },
+  {
+    "item_key": "275739dac5172553561ede395298e0ac",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "slslovenščina",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_sl",
+    "position": 22,
+    "raw_text": "slslovenščina"
+  },
+  {
+    "item_key": "bc44154a31e86fea1fd436fc848e20e0",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "fisuomi",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_fi",
+    "position": 23,
+    "raw_text": "fisuomi"
+  },
+  {
+    "item_key": "1aa1d54e0e3cf6533caaff6b5bb02ee2",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "svsvenska",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_sv",
+    "position": 24,
+    "raw_text": "svsvenska"
+  },
+  {
+    "item_key": "431bd1bad79c7623e6c1bcb0f1fdcfb6",
+    "block_db_id": 29,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "ukyкраїнська",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_uk",
+    "position": 25,
+    "raw_text": "ukyкраїнська"
+  },
+  {
+    "item_key": "7c2827685ab5fb9ec233ea082207a384",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "list of European Commission decisions taken on the basis of formal objections",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/formal-objections_en",
+    "position": 26,
+    "raw_text": "A list of European Commission decisions taken on the basis of formal objections raised against publication of the references of harmonised standards in the OJEU."
+  },
+  {
+    "item_key": "b5d042a05ae64216dbec8692004211e4",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Websites and mobile applications of public sector bodies",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/accessibility-websites-and-mobile-applications_en",
+    "position": 27,
+    "raw_text": "Websites and mobile applications of public sector bodies"
+  },
+  {
+    "item_key": "f9092b7eacb31cb0f4607ac4cb2e27ba",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Chemical substances (REACH)",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/chemical-substances-reach_en",
+    "position": 28,
+    "raw_text": "Chemical substances (REACH)"
+  },
+  {
+    "item_key": "3894a6354ca24b7d84ac376e7b9e4786",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Explosives for civil uses",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/explosives-civil-uses_en",
+    "position": 29,
+    "raw_text": "Explosives for civil uses"
+  },
+  {
+    "item_key": "8ff95010193fad33bfc156695d578171",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Fertilising products",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/fertilising-products-standards_en",
+    "position": 30,
+    "raw_text": "Fertilising products"
+  },
+  {
+    "item_key": "a33d24312100d74f9dd6029156cd16f8",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Pyrotechnic articles",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/pyrotechnic-articles_en",
+    "position": 31,
+    "raw_text": "Pyrotechnic articles"
+  },
+  {
+    "item_key": "8cfea0265fc185030b4377cd85095040",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "New Legislative Framework (NLF) and Eco-Management and Audit Scheme (EMAS)",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/new-legislative-framework-and-eco-management-audit-scheme_en",
+    "position": 32,
+    "raw_text": "New Legislative Framework (NLF) and Eco-Management and Audit Scheme (EMAS)"
+  },
+  {
+    "item_key": "50f8c0f38183decf8ecaeadb324e2eb0",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Construction products (CPD/CPR)",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/construction-products-cpdcpr_en",
+    "position": 33,
+    "raw_text": "Construction products (CPD/CPR)"
+  },
+  {
+    "item_key": "ed570ebd91082cd8955cc6121519c25c",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Cosmetic products",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/cosmetic-products_en",
+    "position": 34,
+    "raw_text": "Cosmetic products"
+  },
+  {
+    "item_key": "17bc36eb3efde684da36f3ab7e714df0",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "General product safety",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/general-product-safety_en",
+    "position": 35,
+    "raw_text": "General product safety"
+  },
+  {
+    "item_key": "aac5d894a3359a37fb8ddb26f0444c29",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Personal protective equipment (PPE)",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/personal-protective-equipment_en",
+    "position": 36,
+    "raw_text": "Personal protective equipment (PPE)"
+  },
+  {
+    "item_key": "16a3f7d085fe4406839b75b665b4b520",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Toy safety",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/toy-safety_en",
+    "position": 37,
+    "raw_text": "Toy safety"
+  },
+  {
+    "item_key": "0346c93c163306b20f4e260f6a8b11c7",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Ecodesign and energy labelling",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/ecodesign_en",
+    "position": 38,
+    "raw_text": "Ecodesign and energy labelling"
+  },
+  {
+    "item_key": "91ecf99412dd643e616f6bcf56f8008b",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Electromagnetic compatibility (EMC)",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/electromagnetic-compatibility-emc_en",
+    "position": 39,
+    "raw_text": "Electromagnetic compatibility (EMC)"
+  },
+  {
+    "item_key": "7ba31b449746753a5ca8a2cdb043eeba",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Equipment for explosive atmospheres (ATEX)",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/equipment-explosive-atmospheres-atex_en",
+    "position": 40,
+    "raw_text": "Equipment for explosive atmospheres (ATEX)"
+  },
+  {
+    "item_key": "3cd62ed9f1c14ecadc8d7b722fee3c1c",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Low Voltage (LVD)",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/low-voltage-lvd_en",
+    "position": 41,
+    "raw_text": "Low Voltage (LVD)"
+  },
+  {
+    "item_key": "930c64853c02914c7e1f4eb0cc97699b",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Radio Equipment (RED)",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/radio-equipment_en",
+    "position": 42,
+    "raw_text": "Radio Equipment (RED)"
+  },
+  {
+    "item_key": "0703a55ef7c3e2ae93e004b05d3c7067",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Restriction of the use of certain hazardous substances (RoHS)",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/restriction-use-certain-hazardous-substances-rohs_en",
+    "position": 43,
+    "raw_text": "Restriction of the use of certain hazardous substances (RoHS)"
+  },
+  {
+    "item_key": "9283dc1fcc8a9b8811dc53010009c9b0",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "In vitro diagnostic medical devices (Regulation 2017/746)",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/iv-diagnostic-medical-devices_en",
+    "position": 44,
+    "raw_text": "In vitro diagnostic medical devices (Regulation 2017/746)"
+  },
+  {
+    "item_key": "324f10bf9ef8e3d062cd5122919098a9",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Medical devices (Regulation 2017/745)",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/medical-devices_en",
+    "position": 45,
+    "raw_text": "Medical devices (Regulation 2017/745)"
+  },
+  {
+    "item_key": "9dd4eb16871d3872737332c58b4c0a95",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Active implantable medical devices (Directive 90/385/EEC)",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/implantable-medical-devices_en",
+    "position": 46,
+    "raw_text": "Active implantable medical devices (Directive 90/385/EEC)"
+  },
+  {
+    "item_key": "9813369d74d418be8b782d6b6603bc40",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "In vitro diagnostic medical devices (Directive 98/79/EC)",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/iv-diagnostic-medical-devices-old_en",
+    "position": 47,
+    "raw_text": "In vitro diagnostic medical devices (Directive 98/79/EC)"
+  },
+  {
+    "item_key": "a3f2d66bf4bd445daaaca55a5426f49c",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Medical devices (Directive 93/42/EEC)",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/medical-devices-old_en",
+    "position": 48,
+    "raw_text": "Medical devices (Directive 93/42/EEC)"
+  },
+  {
+    "item_key": "34727ccdd5146e011d1dd18a43174b33",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Measuring instruments (MID)",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/measuring-instruments-mid_en",
+    "position": 49,
+    "raw_text": "Measuring instruments (MID)"
+  },
+  {
+    "item_key": "bd161dbc8071597ad536854a5a262cde",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Non-automatic weighing instruments (NAWI)",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/non-automatic-weighing-instruments-nawi_en",
+    "position": 50,
+    "raw_text": "Non-automatic weighing instruments (NAWI)"
+  },
+  {
+    "item_key": "21f6115dbf381a4af3d8466577e96620",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Cableway installations designed to carry persons",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/cableway-installations_en",
+    "position": 51,
+    "raw_text": "Cableway installations designed to carry persons"
+  },
+  {
+    "item_key": "e1eb9bde89efddd80b82afa997d85840",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Gas appliances (GAR)",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/gas-appliances_en",
+    "position": 52,
+    "raw_text": "Gas appliances (GAR)"
+  },
+  {
+    "item_key": "922723c60de589f8fd15957b9df2b844",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Inspection of pesticide application equipment",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/inspection-pesticide-application-equipment_en",
+    "position": 53,
+    "raw_text": "Inspection of pesticide application equipment"
+  },
+  {
+    "item_key": "e097e695381ef3bfb528fbd831caeef8",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Lifts",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/lifts_en",
+    "position": 54,
+    "raw_text": "Lifts"
+  },
+  {
+    "item_key": "218253a1eb33f6b3e3b39b3badf2ee9e",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Machinery (MD)",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/machinery-md_en",
+    "position": 55,
+    "raw_text": "Machinery (MD)"
+  },
+  {
+    "item_key": "60867523b900964dd10c521e564ea384",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Pressure equipment (PED)",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/pressure-equipment_en",
+    "position": 56,
+    "raw_text": "Pressure equipment (PED)"
+  },
+  {
+    "item_key": "d61c9bed527a15ab6c167b96926ca0d7",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Rail system: interoperability",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/rail-system-interoperability_en",
+    "position": 57,
+    "raw_text": "Rail system: interoperability"
+  },
+  {
+    "item_key": "9fe93b4b49a1e41770d03d94a7c1cc43",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Recreational craft and personal watercraft",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/recreational-craft_en",
+    "position": 58,
+    "raw_text": "Recreational craft and personal watercraft"
+  },
+  {
+    "item_key": "a8296d7a43dd516e2520d2ef7a4db2f1",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Simple Pressure Vessels (SPVD)",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/simple-pressure-vessels_en",
+    "position": 59,
+    "raw_text": "Simple Pressure Vessels (SPVD)"
+  },
+  {
+    "item_key": "e6c2749dfa01e3fc9a6e6f78bc8b668a",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Unmanned aircraft systems (UAS)",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/unmanned-aircraft-systems_en",
+    "position": 60,
+    "raw_text": "Unmanned aircraft systems (UAS)"
+  },
+  {
+    "item_key": "e802258190bbd35b9f5bf67e0459e617",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Community postal services",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/postal-services_en",
+    "position": 61,
+    "raw_text": "Community postal services"
+  },
+  {
+    "item_key": "329a21b853e6e0b79af9e7593d18bdea",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Packaging and packaging waste",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/packaging-and-packaging-waste_en",
+    "position": 62,
+    "raw_text": "Packaging and packaging waste"
+  },
+  {
+    "item_key": "850b7bd460c26cf73cafeecc8a9e4d8e",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Plastic caps and lids",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/plastic-caps-and-lids_en",
+    "position": 63,
+    "raw_text": "Plastic caps and lids"
+  },
+  {
+    "item_key": "5be7f026db52ac6cbace65bb6bb76f2a",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "conformity assessment bodies",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/building-blocks/conformity-assessment_en",
+    "position": 64,
+    "raw_text": "The use of these standards remains voluntary. Manufacturers, other economic operators, or conformity assessment bodies are free to choose another technical solution to demonstrate compliance with the mandatory legal requirements."
+  },
+  {
+    "item_key": "5e89e7676eff22f47a3c959b4037d612",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "RSS feed",
+    "url": "https://ec.europa.eu/newsroom/growth/feed?tpa_id=29399",
+    "position": 65,
+    "raw_text": "Stay up-to-date and subscribe to the RSS feed"
+  },
+  {
+    "item_key": "3edcd9967dfb619e316b5dd872d6d647",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "EUR-Lex website",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=en",
+    "position": 66,
+    "raw_text": "Check the EUR-Lex website and access the texts of all legal acts in force, set out in the Official Journal of the European Union"
+  },
+  {
+    "item_key": "4f664a65cd9cd80337d7aa63431e09fc",
+    "block_db_id": 32,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "New Approach Legislation",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/new-legislative-framework_en",
+    "position": 67,
+    "raw_text": "Visit the webpage of New Approach Legislation and access the texts of the legal acts"
+  }
+]

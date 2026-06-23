@@ -1,0 +1,492 @@
+[
+  {
+    "item_key": "926c5911a9e0a18a9bd9570b5f8e2d51",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "ASEAN Secretariat News",
+    "url": "https://asean.org/category/news/",
+    "position": 1,
+    "raw_text": "ASEAN Secretariat News"
+  },
+  {
+    "item_key": "cca27cf19ea59bd244e79b2d8f254971",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Statements",
+    "url": "https://asean.org/category/statements-meetings/",
+    "position": 2,
+    "raw_text": "Statements"
+  },
+  {
+    "item_key": "cd96f6882c4594c486a009267696b5c2",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Events",
+    "url": "https://asean.org/category/news-events/",
+    "position": 3,
+    "raw_text": "Events"
+  },
+  {
+    "item_key": "3d93e65407786752e2fad6925b13062f",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Chairmanship",
+    "url": "https://asean.org/category/chairmanship/",
+    "position": 4,
+    "raw_text": "Chairmanship"
+  },
+  {
+    "item_key": "57acb09c4e9969103b148332339c2f16",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Advanced search",
+    "url": "https://asean.org/legal-instruments/#advSearch-popup",
+    "position": 5,
+    "raw_text": "Advanced search"
+  },
+  {
+    "item_key": "5cec39419c5311674d2c7994433f34e1",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "ABOUT ASEAN",
+    "url": "https://asean.org/about-asean",
+    "position": 6,
+    "raw_text": "ABOUT ASEAN <img width=\"284\" height=\"200\" src=\"https://asean.org/wp-content/uploads/2020/04/gfx_menu_about_asean.jpg\" class=\"attachment-bdpp-medium size-bdpp-medium\" alt=\"\" /> The Association of Southeast Asian Nations, or ASEAN, was established on 8 August 1967 in Bangkok, Thailand, with the signing of the ASEAN Declaration (Bangkok Declaration) by the Founding Fathers of ASEAN: Indonesia, Malaysia, Philippines, Singapore and Thailand. Brunei Darussalam joined ASEAN on 7 January 1984, followed by Viet Nam on 28 July 1995, Lao PDR and Myanmar on 23 July 1997, Cambodia on 30 April 1999, and Timor-Leste on 26 October 2025 making up what is today the eleven Member States of ASEAN. Read More History ASEAN Charter ASEAN Summit ASEAN Coordinating Council Community Council Member States ASEAN Flag ASEAN Emblem ASEAN Anthem ASEAN Name Menu History ASEAN Charter ASEAN Summit ASEAN Coordinating Council Community Council Member States ASEAN Flag ASEAN Emblem ASEAN Anthem ASEAN Name"
+  },
+  {
+    "item_key": "f080b5044a3902c3e529059c8e53478d",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Read More",
+    "url": "https://asean.org/about-us/",
+    "position": 7,
+    "raw_text": "Read More"
+  },
+  {
+    "item_key": "cc2fd3ee5b1626c8a82430b62303fa16",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "History",
+    "url": "https://asean.org/the-founding-of-asean/",
+    "position": 8,
+    "raw_text": "History"
+  },
+  {
+    "item_key": "9bdf5a866db428608046ae64d9ee5ad5",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "ASEAN Charter",
+    "url": "https://asean.org/asean-charter/",
+    "position": 9,
+    "raw_text": "ASEAN Charter"
+  },
+  {
+    "item_key": "1c802dbfca0479fe1445d20a98387b25",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "ASEAN Summit",
+    "url": "https://asean.org/about-asean/asean-summit/",
+    "position": 10,
+    "raw_text": "ASEAN Summit"
+  },
+  {
+    "item_key": "50da8af66b22d2fe5ebaf067820aa0ca",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "ASEAN Coordinating Council",
+    "url": "https://asean.org/about-asean/asean-coordinating-council/",
+    "position": 11,
+    "raw_text": "ASEAN Coordinating Council"
+  },
+  {
+    "item_key": "979e13b98f6e254610655bac5e52dbef",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Community Council",
+    "url": "https://asean.org/about-asean#community-council",
+    "position": 12,
+    "raw_text": "Community Council"
+  },
+  {
+    "item_key": "f7d3350c8f2dcbefebe8dca2097c8089",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Member States",
+    "url": "https://asean.org/member-states/",
+    "position": 13,
+    "raw_text": "Member States"
+  },
+  {
+    "item_key": "b5fb06a091e4a442487be295246f0352",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "ASEAN Flag",
+    "url": "https://asean.org/asean-flag/",
+    "position": 14,
+    "raw_text": "ASEAN Flag"
+  },
+  {
+    "item_key": "a0c6ad0b334dafa645803d3d48b984e9",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "ASEAN Emblem",
+    "url": "https://asean.org/asean-emblem/",
+    "position": 15,
+    "raw_text": "ASEAN Emblem"
+  },
+  {
+    "item_key": "912b7bc465296b702473107b3eeee2ad",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "ASEAN Anthem",
+    "url": "https://asean.org/asean-anthem/",
+    "position": 16,
+    "raw_text": "ASEAN Anthem"
+  },
+  {
+    "item_key": "bb7afb5e87ca0aa1fc3d5068753411b6",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "ASEAN Name",
+    "url": "https://asean.org/about-asean/asean-name/",
+    "position": 17,
+    "raw_text": "ASEAN Name"
+  },
+  {
+    "item_key": "c5918e587abae45efa5dea69e93a5ec2",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "WHAT WE DO",
+    "url": "https://asean.org/what-we-do",
+    "position": 18,
+    "raw_text": "WHAT WE DO <img width=\"640\" height=\"480\" src=\"https://asean.org/wp-content/uploads/2020/11/gfx_menu_whatwedo2-640x480.jpg\" class=\"attachment-bdpp-medium size-bdpp-medium\" alt=\"\" /> ASEAN organs always strive to achieve ASEAN’s goals and objectives, the Secretary-General of ASEAN and the ASEAN Secretariat shall be functioned as coordinating Secretariat to help facilitate effective decision-making withing and amongst ASEAN bodies. In addition, each Member State shall appoint a Permanent Representative to liaise with Secretary-General of ASEAN and the ASEAN Secretariat Read More ASEAN Aims Fundamental Principles Secretary-General of ASEAN Videos Remarks Speeches & Statements ASEAN Secretariat Committee of Permanent Representatives National Secretariats Menu ASEAN Aims Fundamental Principles Secretary-General of ASEAN Videos Remarks Speeches & Statements ASEAN Secretariat Committee of Permanent Representatives National Secretariats"
+  },
+  {
+    "item_key": "fc99446d0c3a2a9d74c44a08cddc7b6a",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Read More",
+    "url": "https://asean.org/what-we-do/",
+    "position": 19,
+    "raw_text": "Read More"
+  },
+  {
+    "item_key": "b42ed656204a6730255a5dd92b7c096a",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "ASEAN Aims",
+    "url": "https://asean.org/what-we-do#asean-aims",
+    "position": 20,
+    "raw_text": "ASEAN Aims"
+  },
+  {
+    "item_key": "8fe67f2b6470542c9bb09f9809a21911",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Fundamental Principles",
+    "url": "https://asean.org/what-we-do#fundamental-principles",
+    "position": 21,
+    "raw_text": "Fundamental Principles"
+  },
+  {
+    "item_key": "007db7b9b398c73e50320264dc0ae2aa",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Secretary-General of ASEAN",
+    "url": "https://asean.org/what-we-do/secretary-general-of-asean/",
+    "position": 22,
+    "raw_text": "Secretary-General of ASEAN Videos Remarks Speeches & Statements"
+  },
+  {
+    "item_key": "36a06ef750910f4374c51bf4cac0b2ab",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Videos Remarks",
+    "url": "https://asean.org/secretary-general-of-asean-video-remarks/",
+    "position": 23,
+    "raw_text": "Videos Remarks"
+  },
+  {
+    "item_key": "5d566ef86010dd0cc2341e597a90496e",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Speeches & Statements",
+    "url": "https://asean.org/what-we-do/secretary-general-of-asean/speeches-statements/",
+    "position": 24,
+    "raw_text": "Speeches & Statements"
+  },
+  {
+    "item_key": "efe7b11a8d48a97371e34a02ad05a486",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "ASEAN Secretariat",
+    "url": "https://asean.org/what-we-do#asean-secretariat",
+    "position": 25,
+    "raw_text": "ASEAN Secretariat"
+  },
+  {
+    "item_key": "47489809353da778f255f0df50549184",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Committee of Permanent Representatives",
+    "url": "https://asean.org/what-we-do/committee-of-permanent-representatives/",
+    "position": 26,
+    "raw_text": "Committee of Permanent Representatives"
+  },
+  {
+    "item_key": "a14b8f0faea2570bda610184100d612c",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "National Secretariats",
+    "url": "https://asean.org/what-we-do#national-secretariats",
+    "position": 27,
+    "raw_text": "National Secretariats"
+  },
+  {
+    "item_key": "0557116222979f30d97ed1382cf9e440",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "WHO WE WORK WITH",
+    "url": "https://asean.org/who-we-work-with",
+    "position": 28,
+    "raw_text": "WHO WE WORK WITH <img width=\"640\" height=\"480\" src=\"https://asean.org/wp-content/uploads/2020/11/gfx_menu_whoweworkwith2-640x480.jpg\" class=\"attachment-bdpp-medium size-bdpp-medium\" alt=\"\" /> ASEAN shall develop friendly relations and mutually beneficial dialogues, cooperation and partnerships with countries and sub-regional, regional and international organisations and institutions. This includes external partners, ASEAN entities, human rights bodies, non-ASEAN Member States Ambassadors to ASEAN, ASEAN committees in third countries and international organisations, as well as international / regional organisations. Read More External Partners Sectoral Ministerial Bodies ASEAN Entities Centres and Facilities Human Rights Body Non-ASEAN Member States Ambassadors to ASEAN (NAAAs) ASEAN Committees in Third Countries and International Organisations International/Regional Organisation Menu External Partners Sectoral Ministerial Bodies ASEAN Entities Centres and Facilities Human Rights Body Non-ASEAN Member States Ambassadors to ASEAN (NAAAs) ASEAN Committees in Third Countries and International Organisations International/Regional Organisation"
+  },
+  {
+    "item_key": "7a42789201ac052c30b6fbd797d01cbe",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Read More",
+    "url": "https://asean.org/who-we-work-with/",
+    "position": 29,
+    "raw_text": "Read More"
+  },
+  {
+    "item_key": "44a70dd23c2a34a2fedd73b111ef6a4e",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "External Partners",
+    "url": "https://asean.org/who-we-work-with#external-partners",
+    "position": 30,
+    "raw_text": "External Partners"
+  },
+  {
+    "item_key": "62fd568f9a66b6b501b220caa17e7a69",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Sectoral Ministerial Bodies",
+    "url": "https://asean.org/who-we-work-with#Sectoral-Ministerial-body",
+    "position": 31,
+    "raw_text": "Sectoral Ministerial Bodies"
+  },
+  {
+    "item_key": "70f645f4462b9200b6ec1f4654020e30",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "ASEAN Entities",
+    "url": "https://asean.org/who-we-work-with#asean-entities",
+    "position": 32,
+    "raw_text": "ASEAN Entities"
+  },
+  {
+    "item_key": "96716b99e338e1e9886e9d1e431d67e3",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Centres and Facilities",
+    "url": "https://asean.org/who-we-work-with#centeres-facilities",
+    "position": 33,
+    "raw_text": "Centres and Facilities"
+  },
+  {
+    "item_key": "4b7b5c871a9ee50067420eb6257c887a",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Human Rights Body",
+    "url": "https://asean.org/who-we-work-with#humanrights-body",
+    "position": 34,
+    "raw_text": "Human Rights Body"
+  },
+  {
+    "item_key": "13602e5306ddc847fd2220bd7ad2dcda",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Non-ASEAN Member States Ambassadors to ASEAN (NAAAs)",
+    "url": "https://asean.org/our-communities/asean-political-security-community/outward-looking-community/external-relations/non-asean-member-states-ambassadors-to-asean-naaas/",
+    "position": 35,
+    "raw_text": "Non-ASEAN Member States Ambassadors to ASEAN (NAAAs)"
+  },
+  {
+    "item_key": "5d6465b79518c89daf5d4b25b7cd8174",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "ASEAN Committees in Third Countries and International Organisations",
+    "url": "https://asean.org/who-we-work-with#asean-committees",
+    "position": 36,
+    "raw_text": "ASEAN Committees in Third Countries and International Organisations"
+  },
+  {
+    "item_key": "12df87011c056c52dffa79c22438b3a3",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "International/Regional Organisation",
+    "url": "https://asean.org/our-communities/asean-political-security-community/outward-looking-community/external-relations/international-regional-organisation/",
+    "position": 37,
+    "raw_text": "International/Regional Organisation"
+  },
+  {
+    "item_key": "622116b315a49c319e5ad6bdc6cf250a",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "OUR COMMUNITIES",
+    "url": "https://asean.org/our-communities",
+    "position": 38,
+    "raw_text": "OUR COMMUNITIES <img width=\"640\" height=\"480\" src=\"https://asean.org/wp-content/uploads/2020/11/gfx_menu_ourcommunities2-640x480.jpg\" class=\"attachment-bdpp-medium size-bdpp-medium\" alt=\"\" /> The rodmap for an ASEAN Community (2009-2015) was declared by the leaders in 2009. The ASEAN Community, anchored on three community pillars: Political-Security Community, Economic Community, Socio-Cultural Community was launched in 2015. The ASEAN 2025: Forging Ahead Together was introduced in 2015 as a Post-2015 Vision. It comprises the ASEAN Community Vision 2025, the ASEAN Political-Security Community Blueprint 2025, the ASEAN Economic Community Blueprint 2025 and the ASEAN Socio-Cultural Community Blueprint 2025 Read More Political-Security Community Economic Community Socio-Cultural Community Cross-Sectoral Initiatives Menu Political-Security Community Economic Community Socio-Cultural Community Cross-Sectoral Initiatives"
+  },
+  {
+    "item_key": "aa70c0a8c3709822fd351afc5d3c0558",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Read More",
+    "url": "https://asean.org/our-communities/",
+    "position": 39,
+    "raw_text": "Read More"
+  },
+  {
+    "item_key": "aad022dc95e91f0a39a47fa8266c9d6a",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Political-Security Community",
+    "url": "https://asean.org/our-communities/asean-political-security-community/",
+    "position": 40,
+    "raw_text": "Political-Security Community"
+  },
+  {
+    "item_key": "0087b0b8232e3102837e4b14061fda34",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Economic Community",
+    "url": "https://asean.org/our-communities/economic-community-2/",
+    "position": 41,
+    "raw_text": "Economic Community"
+  },
+  {
+    "item_key": "a27bedf7e55c42ef5e0855ae04e946c3",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Socio-Cultural Community",
+    "url": "https://asean.org/our-communities/asean-socio-cultural-community/",
+    "position": 42,
+    "raw_text": "Socio-Cultural Community"
+  },
+  {
+    "item_key": "9c5f9c75037f183bd3ed5f23eae0cf3a",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Cross-Sectoral Initiatives",
+    "url": "https://asean.org/our-communities#cross-sectoral",
+    "position": 43,
+    "raw_text": "Cross-Sectoral Initiatives"
+  },
+  {
+    "item_key": "e8edf37cae214944c85640f4b2cd1d87",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "SITEMAP",
+    "url": "https://asean.org/sitemap/",
+    "position": 44,
+    "raw_text": "SITEMAP"
+  },
+  {
+    "item_key": "a4a00a5e24138cf29a510764b36343d8",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "<img src=\"http://103.233.110.164/wp-content/uploads/2020/04/logo-asean-home.png\" alt=\"\">",
+    "url": "https://asean.org/",
+    "position": 45,
+    "raw_text": "<img src=\"http://103.233.110.164/wp-content/uploads/2020/04/logo-asean-home.png\" alt=\"\">"
+  },
+  {
+    "item_key": "c2b3e577224b0b7412f08c9e52a016a3",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Home",
+    "url": "https://asean.org/",
+    "position": 46,
+    "raw_text": "Home ❭ ASEAN Legal Instruments"
+  },
+  {
+    "item_key": "ac8b27d29599a58e45f03cb79b2eba3f",
+    "block_db_id": 58,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "<img width=\"1200\" height=\"800\" src=\"https://asean.org/wp-content/plugins/elementor/assets/images/placeholder.png\" alt=\"\">",
+    "url": "https://asean.org/",
+    "position": 47,
+    "raw_text": "<img width=\"1200\" height=\"800\" src=\"https://asean.org/wp-content/plugins/elementor/assets/images/placeholder.png\" alt=\"\">"
+  },
+  {
+    "item_key": "b3cfcbdcbd72030b2730469361f9f5ae",
+    "block_db_id": 59,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "TREATY LOGIN",
+    "url": "https://asean.org/legal-instruments/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjIxMTAyOCIsInRvZ2dsZSI6ZmFsc2V9",
+    "position": 48,
+    "raw_text": "TREATY LOGIN"
+  },
+  {
+    "item_key": "77b13e06d7fd8e0144aa642359903340",
+    "block_db_id": 59,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "TreatyDivision@asean.org",
+    "url": "mailto:TreatyDivision@asean.org",
+    "position": 49,
+    "raw_text": "TreatyDivision@asean.org"
+  }
+]

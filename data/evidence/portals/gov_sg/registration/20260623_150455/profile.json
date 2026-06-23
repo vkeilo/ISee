@@ -1,0 +1,58 @@
+{
+  "portal_id": 17,
+  "portal_key": "gov_sg",
+  "url": "https://www.gov.sg/",
+  "registered_at": "2026-06-23T15:04:55+08:00",
+  "screenshot_path": "data/evidence/portals/gov_sg/registration/20260623_150245/screenshot.png",
+  "html_path": "data/evidence/portals/gov_sg/registration/20260623_150245/page.html",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "priority": "Ignore",
+      "monitor_enabled": false,
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1440.0,
+        "height": 280.78
+      },
+      "dom_candidates": [
+        "header"
+      ],
+      "admin_label": null,
+      "auto_label": "header_or_navigation"
+    },
+    {
+      "block_id": "B02",
+      "priority": "P1",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 0.0,
+        "y": 280.78,
+        "width": 1440.0,
+        "height": 1443.25
+      },
+      "dom_candidates": [
+        "main#main-content"
+      ],
+      "admin_label": null,
+      "auto_label": "link_list_or_content_block"
+    },
+    {
+      "block_id": "B03",
+      "priority": "Ignore",
+      "monitor_enabled": false,
+      "bbox": {
+        "x": 0.0,
+        "y": 1724.03,
+        "width": 1440.0,
+        "height": 486.19
+      },
+      "dom_candidates": [
+        "footer.bg-base-canvas-inverse.text-base-content-inverse"
+      ],
+      "admin_label": null,
+      "auto_label": "footer"
+    }
+  ]
+}

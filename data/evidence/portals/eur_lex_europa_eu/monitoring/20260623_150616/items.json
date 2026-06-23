@@ -1,0 +1,242 @@
+[
+  {
+    "item_key": "d934f79637389571a3b7668ad53f0df4",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "BG Достъп до правото на Европейския съюз",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=bg",
+    "position": 1,
+    "raw_text": "BG Достъп до правото на Европейския съюз"
+  },
+  {
+    "item_key": "2f616a982f7ad738d074bb19b6ad3074",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "ES El acceso al Derecho de la Unión Europea",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=es",
+    "position": 2,
+    "raw_text": "ES El acceso al Derecho de la Unión Europea"
+  },
+  {
+    "item_key": "6928565cbd016e8d222d17632a5cb320",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "CS Přístup k právu Evropské unie",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=cs",
+    "position": 3,
+    "raw_text": "CS Přístup k právu Evropské unie"
+  },
+  {
+    "item_key": "13a6d4fb459278c4a166b58cc4f36ade",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "DA Adgang til EU-lovgivningen",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=da",
+    "position": 4,
+    "raw_text": "DA Adgang til EU-lovgivningen"
+  },
+  {
+    "item_key": "76bd9c8324c19f6b5fe09ced42958d36",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "DE Der Zugang zum EU-Recht",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=de",
+    "position": 5,
+    "raw_text": "DE Der Zugang zum EU-Recht"
+  },
+  {
+    "item_key": "2693d1ac79dc8a38e07b4025f4014d67",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "ET Juurdepääs Euroopa Liidu õigusaktidele",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=et",
+    "position": 6,
+    "raw_text": "ET Juurdepääs Euroopa Liidu õigusaktidele"
+  },
+  {
+    "item_key": "644846af16982054458ecadf5c6084a8",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "EL Πρόσβαση στο δίκαιο της Ευρωπαϊκής Ένωσης",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=el",
+    "position": 7,
+    "raw_text": "EL Πρόσβαση στο δίκαιο της Ευρωπαϊκής Ένωσης"
+  },
+  {
+    "item_key": "6244c865a90815356f4a1eba14dbe4d0",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "EN Access to European Union law",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=en",
+    "position": 8,
+    "raw_text": "EN Access to European Union law"
+  },
+  {
+    "item_key": "e0858cbd110fa59435e4b2aca92da11c",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "FR Accès au droit de l'Union européenne",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=fr",
+    "position": 9,
+    "raw_text": "FR Accès au droit de l'Union européenne"
+  },
+  {
+    "item_key": "16d90ae290097412b3cf162b433ac2e0",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "GA Rochtain ar dhlí an Aontais Eorpaigh",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=ga",
+    "position": 10,
+    "raw_text": "GA Rochtain ar dhlí an Aontais Eorpaigh"
+  },
+  {
+    "item_key": "b222f0943a837cfcc669e13e28ea4515",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "HR Pristup zakonodavstvu Europske unije",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=hr",
+    "position": 11,
+    "raw_text": "HR Pristup zakonodavstvu Europske unije"
+  },
+  {
+    "item_key": "6e207df8d78e759fcc161e7d350105b3",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "IT L'accesso al diritto dell'Unione europea",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=it",
+    "position": 12,
+    "raw_text": "IT L'accesso al diritto dell'Unione europea"
+  },
+  {
+    "item_key": "89754e521fbe8c10cac73133bf36dd73",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "LV Piekļuve Eiropas Savienības tiesību aktiem",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=lv",
+    "position": 13,
+    "raw_text": "LV Piekļuve Eiropas Savienības tiesību aktiem"
+  },
+  {
+    "item_key": "530f43c28629073d168a142cb752e79a",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "LT Prieiga prie Europos Sąjungos teisės",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=lt",
+    "position": 14,
+    "raw_text": "LT Prieiga prie Europos Sąjungos teisės"
+  },
+  {
+    "item_key": "425eda19d454b5406c94516da6bcd7de",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "HU Hozzáférés az európai uniós joghoz",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=hu",
+    "position": 15,
+    "raw_text": "HU Hozzáférés az európai uniós joghoz"
+  },
+  {
+    "item_key": "bc7ef4fdaea9b8ce0cc0ef777344e51d",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "MT Aċċess għal-liġi tal-Unjoni Ewropea",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=mt",
+    "position": 16,
+    "raw_text": "MT Aċċess għal-liġi tal-Unjoni Ewropea"
+  },
+  {
+    "item_key": "80550095a296fd83cabd3f0bc0ff89f4",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "NL De toegang tot het recht van de Europese Unie",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=nl",
+    "position": 17,
+    "raw_text": "NL De toegang tot het recht van de Europese Unie"
+  },
+  {
+    "item_key": "580bdb1eb2adcffff71db2e342635398",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "PL Dostęp do aktów prawnych Unii Europejskiej",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=pl",
+    "position": 18,
+    "raw_text": "PL Dostęp do aktów prawnych Unii Europejskiej"
+  },
+  {
+    "item_key": "a901217fe6ae651c5b5f61a009a37de0",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "PT Acesso ao direito da União Europeia",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=pt",
+    "position": 19,
+    "raw_text": "PT Acesso ao direito da União Europeia"
+  },
+  {
+    "item_key": "076b2aff9490b3092a80bf145a115232",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "RO Accesul la dreptul Uniunii Europene",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=ro",
+    "position": 20,
+    "raw_text": "RO Accesul la dreptul Uniunii Europene"
+  },
+  {
+    "item_key": "93d16c86e9daba09e29768f6af420a60",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "SK Prístup k právu Európskej únie",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=sk",
+    "position": 21,
+    "raw_text": "SK Prístup k právu Európskej únie"
+  },
+  {
+    "item_key": "7334d19ad4e5470420cea55da2b23706",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "SL Dostop do prava EU",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=sl",
+    "position": 22,
+    "raw_text": "SL Dostop do prava EU"
+  },
+  {
+    "item_key": "df980115d39d015a58cb206af7fc28db",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "FI Euroopan unionin oikeus ulottuvillasi",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=fi",
+    "position": 23,
+    "raw_text": "FI Euroopan unionin oikeus ulottuvillasi"
+  },
+  {
+    "item_key": "4f631e9b1f0de7f49ab819fa4a15b92d",
+    "block_db_id": 28,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "SV Ingång till EU-rätten",
+    "url": "https://eur-lex.europa.eu/homepage.html?locale=sv",
+    "position": 24,
+    "raw_text": "SV Ingång till EU-rätten"
+  }
+]

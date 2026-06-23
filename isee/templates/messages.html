@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="panel">
+  <h1>消息列表</h1>
+  <form class="inline-form" method="get">
+    <select name="portal_id">
+      <option value="">全部门户</option>
+      {% for portal in portals %}
+        <option value="{{ portal.id }}" {% if filters.portal_id == portal.id %}selected{% endif %}>{{ portal.name }}</option>
+      {% endfor %}
+    </select>
+    <select name="priority">
+      <option value="">全部优先级</option>
+      {% for p in ["P1","P2","P3"] %}<option value="{{ p }}" {% if filters.priority == p %}selected{% endif %}>{{ p }}</option>{% endfor %}
+    </select>
+    <select name="status">
+      <option value="">全部状态</option>
+      {% for s in ["new","existing","disappeared","title_changed"] %}<option value="{{ s }}" {% if filters.status == s %}selected{% endif %}>{{ s }}</option>{% endfor %}
+    </select>
+    <button>筛选</button>
+  </form>
+</section>
+<table class="data-table">
+  <thead><tr><th>状态</th><th>门户</th><th>标题</th><th>URL</th><th>时间</th></tr></thead>
+  <tbody>
+  {% for event, portal in rows %}
+    <tr>
+      <td><span class="badge status-{{ event.event_type }}">{{ event.event_type }}</span></td>
+      <td>{{ portal.name }}</td>
+      <td>{{ event.new_title or event.old_title }}</td>
+      <td>{% if event.new_url or event.old_url %}<a href="{{ event.new_url or event.old_url }}" target="_blank">打开</a>{% else %}-{% endif %}</td>
+      <td>{{ event.created_at }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

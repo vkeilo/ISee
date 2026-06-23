@@ -1,0 +1,571 @@
+<!DOCTYPE html><html lang="en"><head><link rel="canonical" href="https://www.iso.org/standards.html"><link rel="alternate" hreflang="en" href="https://www.iso.org/standards.html">
+<link rel="alternate" hreflang="x-default" href="https://www.iso.org/standards.html">
+<link rel="alternate" hreflang="ru" href="https://www.iso.org/ru/standards.html">
+<link rel="alternate" hreflang="fr" href="https://www.iso.org/fr/standards.html">
+<link rel="alternate" hreflang="es" href="https://www.iso.org/es/normas">
+    <!-- *** 1. charset, viewport, title *** -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ISO - Standards</title>
+
+    <!-- *** 2. Preconnect *** -->
+
+    <!-- *** 3. Synchronous JS *** -->
+    <!-- Usercentrics loader FIRST -->
+<script async="" src="https://cdn.matomo.cloud/iso.matomo.cloud/container_MFgeJvRK.js"></script><script id="usercentrics-cmp" src="https://web.cmp.usercentrics.eu/ui/loader.js" data-settings-id="Ap6i4qiUU-LDx1" async=""></script>
+        
+<!-- Consent Mode: dataLayer + gtag + defaults BEFORE any Google tag -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){ dataLayer.push(arguments); }
+
+// Advanced mode defaults: deny until user acts
+gtag('consent','default',{
+  ad_storage:             'denied',
+  analytics_storage:      'denied',
+  ad_user_data:           'denied',
+  ad_personalization:     'denied',
+  functionality_storage:  'denied',
+  personalization_storage:'denied',
+  security_storage:       'granted'  
+});
+</script>
+
+<!-- Bridge: Usercentrics consent_status -> Google Consent Mode + Matomo TM -->
+<script>
+(function() {
+  if (!window.dataLayer || typeof gtag !== 'function') return;
+
+  var UC_PERFORMANCE_KEY = 'customcategory-1695b4b3-ec23-4984-bf6a-ff0df7575dfe';
+
+  function updateGcmFromConsent(obj) {
+    if (!obj) return;
+
+    var services = obj;
+    var categories = obj.ucCategory || {};
+
+    // Marketing controls Google Ads / remarketing
+    var remarketingOK =
+      services["Google Ads Remarketing"] === true ||
+      categories.marketing === true;
+
+    // Performance controls analytics
+    var analyticsOK =
+      categories[UC_PERFORMANCE_KEY] === true;
+
+    var functionalOK =
+      categories.functional === true;
+
+    var personalizationOK =
+      categories.functional === true;
+
+    gtag('consent', 'update', {
+      ad_storage:              remarketingOK ? 'granted' : 'denied',
+      ad_user_data:            remarketingOK ? 'granted' : 'denied',
+      ad_personalization:      remarketingOK ? 'granted' : 'denied',
+      analytics_storage:       analyticsOK   ? 'granted' : 'denied',
+      functionality_storage:   functionalOK  ? 'granted' : 'denied',
+      personalization_storage: personalizationOK ? 'granted' : 'denied',
+      security_storage:        'granted'
+    });
+  }
+
+  var origPush = window.dataLayer.push.bind(window.dataLayer);
+
+  window.dataLayer.push = function() {
+    var args = Array.prototype.slice.call(arguments);
+    var e = args[0];
+
+    if (e && e.event === 'consent_status') {
+      updateGcmFromConsent(e);
+
+      if (window._mtm && typeof window._mtm.push === 'function') {
+        window._mtm.push(e);
+      }
+    }
+
+    return origPush.apply(window.dataLayer, args);
+  };
+
+  for (var i = 0; i < window.dataLayer.length; i++) {
+    var item = window.dataLayer[i];
+    if (item && item.event === 'consent_status') {
+      updateGcmFromConsent(item);
+
+      if (window._mtm && typeof window._mtm.push === 'function') {
+        window._mtm.push(item);
+      }
+    }
+  }
+})();
+</script>
+
+<!-- Matomo Tag Manager (UC Manager container) -->
+<script>
+  var _mtm = window._mtm = window._mtm || [];
+  _mtm.push({'mtm.startTime': (new Date().getTime()), 'event': 'mtm.Start'});
+  (function() {
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true;
+    g.src='https://cdn.matomo.cloud/iso.matomo.cloud/container_MFgeJvRK.js';
+    s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<meta name="google-site-verification" content="mQuqWPbWruZdQgZR8QwbxOWnjjxkcFiyJLHWY-cOOHk"><!-- dataLayer for Tag Manager -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        'pageType': 'jnt:page',
+        'pageLanguage': 'en',
+        'pageMode': 'live',
+        'pageServer': 'prod'
+      });
+    </script>
+
+    <!-- *** 4. Synchronous CSS *** -->
+    <link id="woodCss" rel="stylesheet" href="/modules/isoorg-template/css/wood.jahia.min.css?v4.7.1" media="screen,print,handheld" type="text/css">
+
+    <!-- *** 5. Preload *** -->
+    <!-- *** 6. Asynchronous JS (async, defer, type=module JS) *** -->
+<script id="woodJs" src="/modules/isoorg-template/javascript/wood.jahia.min.js?v4.7.1" defer=""></script>
+    <script id="customJs" src="/modules/isoorg-template/javascript/custom.js?v1" defer=""></script>
+
+    <script type="module">
+      let basketWidgetLoaderScript = document.createElement('script');
+      basketWidgetLoaderScript.src = '/webstore/basket-widget/assets/js/basket-widget-loader.js';
+      document.head.appendChild(basketWidgetLoaderScript);
+      basketWidgetLoaderScript.onload = () => {
+        const cartElem = document.getElementById('shoppingCart');
+        if (cartElem) {
+          cartElem.onclick = function(event) {
+            return loadWebComponentsLoaderAndWidget(this, event);
+          };
+        }
+      }
+    </script>
+
+    <!-- *** 7. Social, SEO, Open Graph, meta, etc. *** -->
+
+    <meta name="pubdate" content="20240124">
+    <meta name="theme-color" content="#333">
+
+    <!-- favicons -->
+    <link rel="apple-touch-icon-precomposed" href="/modules/isoorg-template/img/iso/favicon/red/apple-touch-icon-152x152-precomposed.png">
+    <link rel="shortcut icon" href="/modules/isoorg-template/img/iso/favicon/red/favicon.ico">
+    <meta name="msapplication-TileColor" content="#eee">
+    <meta name="msapplication-TileImage" content="/modules/isoorg-template/img/iso/favicon/red/mstile-144x144.png">
+
+    <!-- Twitter Card data -->
+      <meta name="twitter:site" content="@isostandards">
+      <meta name="twitter:dnt" content="on">
+      <!-- Open Graph data -->
+      <meta property="og:site_name" content="ISO">
+      <meta property="og:url" content="https://www.iso.org/standards.html">
+      <meta property="og:type" content="website">
+      <!-- Thumbnail image (for twitter and Open Graph) -->
+      <meta name="thumbnail" content="https://www.iso.org/files/live/sites/isoorg/files/standards/img/bridge.jpg/thumbnails/1200x600">
+      <meta name="twitter:card" content="summary_large_image">
+      <meta name="twitter:image" content="https://www.iso.org/files/live/sites/isoorg/files/standards/img/bridge.jpg/thumbnails/1200x600">
+      <meta property="og:image" content="https://www.iso.org/files/live/sites/isoorg/files/standards/img/bridge.jpg/thumbnails/1200x600">
+      <meta property="og:image:alt" content="">
+      <!-- Title (for twitter and Open Graph) -->
+      <meta name="twitter:title" content="ISO - Standards">
+      <meta name="title" property="og:title" content="ISO - Standards">
+      <!-- Description (for twitter and Open Graph) -->
+        <meta name="twitter:description" content="Covering almost every product, process or service imaginable, ISO makes standards used everywhere.">
+        <meta property="og:description" content="Covering almost every product, process or service imaginable, ISO makes standards used everywhere.">
+        <meta name="description" content="Covering almost every product, process or service imaginable, ISO makes standards used everywhere.">
+      <!-- Facebook admins : Webmaster -->
+      <meta property="fb:admins" content="100001440003305">
+    
+<script type="application/json" id="jahia-data-ctx">{"contextPath":"","lang":"en","uilang":"en","siteUuid":"8841cb1a-0fbd-44bc-aa69-060036cc40f1","wcag":false,"ckeCfg":""}</script>
+<script type="application/json" id="jahia-data-ck">{"path":"/modules/ckeditor/javascript/","lng":"en_US"}</script>
+<link id="staticAssetCSS0" rel="stylesheet" href="/generated-resources/cbb565b46fe15b014b2979ecc985ee-defer.min.css" media="screen" type="text/css">
+<link id="staticAssetCSS1" rel="stylesheet" href="/generated-resources/dfc2783ac7807d41fe940a1bd15c686.min.css" media="screen" type="text/css">
+<script id="staticAssetJavascript0" src="/generated-resources/6b1f793cb184944cd3cb62b77b33ac6c.min.js"></script>
+<script id="staticAssetJavascript1" src="/generated-resources/48dd3b3aa0faf5cf6234deb9022fbf-defer.min.js" defer=""></script>
+<script src="https://cdn.jsdelivr.net/npm/algoliasearch@4.22.1/dist/algoliasearch-lite.umd.js" integrity="sha256-pxkGFjfnFWYGOtV9uhCWK/spKiGS0Z7gVDKYm39LyfM=" crossorigin="anonymous"></script><link href="https://web.cmp.usercentrics.eu/ui/v/4.1.0/WebSdk.lib.44b003b5.js" rel="preload" as="script"><script async="" type="text/javascript" src="https://web.cmp.usercentrics.eu/ui/v/4.1.0/WebSdk.lib.44b003b5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/instantsearch.js@4.66.0/dist/instantsearch.production.min.js" integrity="sha256-lKV2os1BMDtHxNVG6JQWSPYDUouULGz/nEI1z2VMKEM=" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/instantsearch.css@8.1.0/themes/reset-min.css" integrity="sha256-2AeJLzExpZvqLUxMfcs+4DWcMwNfpnjUeAAvEtPr0wU=" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/@algolia/autocomplete-js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@algolia/autocomplete-plugin-recent-searches"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@algolia/autocomplete-plugin-query-suggestions"></script>
+    <script>
+        const { autocomplete } = window['@algolia/autocomplete-js'];
+        const { createLocalStorageRecentSearchesPlugin } = window['@algolia/autocomplete-plugin-recent-searches'];
+        const { createQuerySuggestionsPlugin } = window['@algolia/autocomplete-plugin-query-suggestions'];
+    </script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@algolia/autocomplete-theme-classic">
+
+<script type="text/javascript">
+        const algolia = {
+            settings: {
+                appID: 'JCL49WV5AR',
+                apiKey: 'MzcxYjJlODU3ZmEwYmRhZTc0NTZlODNlZmUwYzVjNDRiZDEzMzRjMjYwNTAwODU3YmIzNjEwZmNjNDFlOTBjYXJlc3RyaWN0SW5kaWNlcz1QUk9EX2lzb29yZ19lbiUyQ1BST0RfaXNvb3JnX2VuX2F1dG9jb21wbGV0ZQ==',
+                index : {
+                    name: 'PROD_isoorg_en'
+                },
+                autocompleteDebounceTime : 500
+            },
+            instantSearch: undefined,
+            autocomplete: [],
+            pageDisplaysInstantSearch: false
+        }
+        //autocomplete initialize
+        jQuery(document).ready(function() {
+            algolia.autocomplete
+                .filter((settings) => settings.containerID !== undefined && settings.containerID.length > 0)
+                .forEach((settings) => settings.setQuery = startAutocomplete(settings).setQueryCB)
+        })
+
+    </script>
+
+<script type="text/javascript">
+        {
+            const currentAutocomplete = {
+                containerID: '#autocomplete_b9753a16-cfaa-4cfe-ba1d-89bad5b09577',
+                placeholder: 'Search',
+                initialStateQuery: undefined,
+                displaysInstantSearch: false,
+                searchPageUrl: '/search.html',
+                search: undefined,
+                setQuery: undefined,
+                autocompleteDisabled: true,
+                autocompleteKeystrokes: 3
+            }
+            algolia.autocomplete.push(currentAutocomplete)
+            
+            if (false) {
+                if (algolia.pageDisplaysInstantSearch) {
+                    console.error("Impossible to display more than one InstantSearch on the same page")
+                } else {
+                    algolia.pageDisplaysInstantSearch = true
+                }
+            }
+        }
+    </script>
+
+<script type="text/plain" data-usercentrics="Vimeo" src="/modules/fwk-module/javascript/lite-vimeo-embed.js"></script>
+  <script type="module">
+   // Display a consent required notice on click
+   // Targets `figure.figure-video .cmp-notice`
+   document.addEventListener('DOMContentLoaded', function () {
+     document.querySelectorAll('figure.figure-video').forEach(function (figure) {
+       // figure.addEventListener('click', function () {
+       figure.addEventListener('mouseenter', function () {
+           const notice = figure.querySelector('.cmp-notice');
+           if (notice) {
+             notice.style.display = 'block';
+           }
+         }, { once: true }
+       ) // optional: show only on first click
+     });
+   });
+  </script>
+
+<style>
+        nav[role="navigation"]:has(.ticker--live) { background-color: var(--bs-brand)!important; }
+nav[role="navigation"]:has(.ticker--live)  > .container { gap: 1rem; }
+nav[role="navigation"]:has(.ticker--live) #utilities > li:not(#lang-switcher) { display: none!important; }
+.card-footer:has(.ticker--live) { background-color: var(--bs-dark)!important; color: white; }
+.card-footer:has(.ticker--live) a { color: white; }
+.ticker:has(.ticker--live) { white-space: normal; }
+.ticker--live .ticker__icon { animation: live 1s infinite; }
+@keyframes live { 0% { color: transparent; } 50% { color: white; } 100% { color: transparent; } }
+.its-standard [data-status] {display: none; }
+.row-sticky .col-lg-4>*, .row-sticky .col-md-4>*, .row-sticky .col-sm-4>*, .row-sticky .col-xs-4>* {
+    top: calc(1.9375rem + 5.25rem);
+}</style>
+    
+<script type="application/json" id="jahia-data-aggregatedjs">{"scripts":["/modules/jquery/javascript/jquery-3.7.1.min.js","/modules/assets/javascript/jquery.jahia.min.js","/modules/jahia-algolia/javascript/searchCommon.js","/modules/jahia-algolia/javascript/simpleSearch.js","/modules/jahia-algolia/javascript/autocomplete.js"]}</script>
+
+<script src="/webstore/basket-widget/assets/js/basket-widget-loader.js"></script><link href="https://web.cmp.usercentrics.eu/ui/v/4.1.0/GdprCmpController.389852c2.js" rel="preload" as="script"><script async="" type="text/javascript" src="https://web.cmp.usercentrics.eu/ui/v/4.1.0/GdprCmpController.389852c2.js"></script><link href="https://web.cmp.usercentrics.eu/ui/TvGdprCmpView.fd7b5311.js" rel="preload" as="script"><script async="" type="text/javascript" src="https://web.cmp.usercentrics.eu/ui/TvGdprCmpView.fd7b5311.js"></script><link href="https://web.cmp.usercentrics.eu/ui/v/4.1.0/CbGdprCmpView.38e91ff7.js" rel="preload" as="script"><script async="" type="text/javascript" src="https://web.cmp.usercentrics.eu/ui/v/4.1.0/CbGdprCmpView.38e91ff7.js"></script><link href="https://web.cmp.usercentrics.eu/ui/v/4.1.0/sections.5e004935.js" rel="preload" as="script"><script async="" type="text/javascript" src="https://web.cmp.usercentrics.eu/ui/v/4.1.0/sections.5e004935.js"></script><link href="https://web.cmp.usercentrics.eu/ui/v/4.1.0/cb.253f0304.js" rel="preload" as="script"><script async="" type="text/javascript" src="https://web.cmp.usercentrics.eu/ui/v/4.1.0/cb.253f0304.js"></script><link href="https://web.cmp.usercentrics.eu/ui/v/4.1.0/secondLayer.b796d0f0.js" rel="preload" as="script"><script async="" type="text/javascript" src="https://web.cmp.usercentrics.eu/ui/v/4.1.0/secondLayer.b796d0f0.js"></script><link href="https://web.cmp.usercentrics.eu/ui/v/4.1.0/getToastifyStyle.4f0a73d7.js" rel="preload" as="script"><script async="" type="text/javascript" src="https://web.cmp.usercentrics.eu/ui/v/4.1.0/getToastifyStyle.4f0a73d7.js"></script></head>
+
+  <!-- Topbar utility -->
+
+  <body class="theme-red lang-en jnt-page is-prod is-live" id="page-014edbc7-af22-48a0-a17f-27fcdc576095">
+    <a id="page-top" class="skip-navigation btn btn-info visually-hidden visually-hidden-focusable" href="#content">Skip to main content</a>
+    <nav role="navigation" aria-label="Utility Navigation" class="nav-utility navbar-expand-lg text-sm navbar-dark bg-darkergray text-light" elementtiming="utilityNav">
+      <div class="container d-flex justify-content-between">
+        <div class="ticker text-truncate float-start"></div>
+        <ul class="nav d-flex justify-content-end justify-content-sm-around justify-content-md-end" id="utilities">
+          <li class="nav-item d-none d-sm-block">
+            <a href="https://login.iso.org" class="nav-link d-flex align-items-center" title="ISO's applications portal"><i class="bi-grid-3x3-gap-fill"></i>&nbsp;Applications</a>
+          </li>
+          <li class="nav-item d-none d-sm-block">
+            <a href="https://www.iso.org/obp/ui/en/" class="nav-link d-flex align-items-center" title="Online Browsing Platform"><i class="bi-journal-text"></i>&nbsp;OBP</a>
+          </li>
+          <li class="nav-item dropdown" id="lang-switcher">
+  <a id="lang-dropdown" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" aria-expanded="false">English</a>
+  <ul class="dropdown-menu dropdown-menu-end" role="menu" aria-labelledby="lang-dropdown">
+    <li class="lang-es "><a class="dropdown-item " href="/es/normas">español</a></li><li class="lang-fr "><a class="dropdown-item " href="/fr/standards.html">français</a></li><li class="lang-ru "><a class="dropdown-item " href="/ru/standards.html">русский</a></li></ul>
+</li></ul>
+      </div>
+    </nav>
+
+    <!-- Header ISO.ORG -->
+    <header class="header-bootstrap sticky-top">
+      <!-- Main navigation -->
+      <nav class="navbar nav-iso navbar-expand-lg navbar-light shadow-md bg-white text-dark" elementtiming="mainNav">
+        <div class="container">
+          <a class="logo logo-square isologo logo-sm" href="/home.html" title="International Organization for Standardization" alt="ISO logo"></a>
+          <div class="isologo-print"><img loading="lazy" fetchpriority="low" src="/modules/isoorg-template/img/iso/iso-logo-print.gif" alt="ISO logo for print" width="50" height="50" elementtiming="logoPrint"></div>
+          <button class="btn btn-light navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+            <div class="navbar-toggler-icon-animated"><span></span><span></span><span></span><span></span></div><span class="visually-hidden-xs">&nbsp;Menu</span>
+          </button>
+          <!-- TOP LEVEL1 NAVIGATION -->
+          <nav role="navigation" aria-label="Main Navigation" class="nav-megamenu collapse navbar-collapse flex-lg-grow-0 flex-xxl-grow-1" id="mainNav"><ul role="menubar" class="navbar-nav me-auto mb-lg-0 ps-2 pe-2 nav-level1"><li role="menuitem" class="nav-item dropdown position-static noChildren inPath  active firstInLevel"><a class="nav-link dropdown-toggle megamenu-toggle  " title="Covering almost every product, process or service imaginable, ISO makes standards used everywhere." href="/standards.html">Standards</a></li><!-- close of list item level 1 --><li role="menuitem" class="nav-item dropdown position-static hasChildren"><a class="nav-link dropdown-toggle megamenu-toggle  " data-bs-toggle="dropdown" aria-expanded="true" href="">Sectors</a><div role="menubar" class="dropdown-menu megamenu w-100 mt-0 border-0 rounded-0 megamenu-shadow-md nav-level2" aria-labelledby="navbarDropdown" data-bs-popper="none"><div class="container"><div class="row mb-xs-4 my-md-4 megamenu-animate slideUp"><div role="menuitem" class="col-xs-6 col-lg-3 mt-0 noChildren firstInLevel"><a class="nav-link section-head ps-0  " title="(including medicine and laboratory equipment)" href="/sectors/health">Health</a></div><!-- close of list item level 2 --><div role="menuitem" class="col-xs-6 col-lg-3 mt-0 noChildren"><a class="nav-link section-head ps-0  " title="(including communication technology, graphics and photography)" href="/sectors/it-technologies">IT &amp; related technologies</a></div><!-- close of list item level 2 --><div role="menuitem" class="col-xs-6 col-lg-3 mt-0 noChildren"><a class="nav-link section-head ps-0  " title="(Business management, financial and professional services)" href="/sectors/management-services">Management &amp; services</a></div><!-- close of list item level 2 --><div role="menuitem" class="col-xs-6 col-lg-3 mt-0 noChildren"><a class="nav-link section-head ps-0  " href="/sectors/security-safety-risk">Security, safety &amp; risk</a></div><!-- close of list item level 2 --><div role="menuitem" class="col-xs-6 col-lg-3 mt-0 noChildren"><a class="nav-link section-head ps-0  " title="(including vehicles, parts and infrastructure, freight, packaging and distribution)" href="/sectors/transport">Transport</a></div><!-- close of list item level 2 --><div role="menuitem" class="col-xs-6 col-lg-3 mt-0 noChildren"><a class="nav-link section-head ps-0  " title="(including power generation and transport, fuels)" href="/sectors/energy">Energy</a></div><!-- close of list item level 2 --><div role="menuitem" class="col-xs-6 col-lg-3 mt-0 noChildren"><a class="nav-link section-head ps-0  " href="/sectors/diversity-inclusion">Diversity &amp; inclusion</a></div><!-- close of list item level 2 --><div role="menuitem" class="col-xs-6 col-lg-3 mt-0 noChildren"><a class="nav-link section-head ps-0  " title="Explore our Environmental sustainability sector." href="/sectors/environment">Environmental sustainability</a></div><!-- close of list item level 2 --><div role="menuitem" class="col-xs-6 col-lg-3 mt-0 noChildren"><a class="nav-link section-head ps-0  " href="/sectors/food-agriculture">Food &amp; agriculture</a></div><!-- close of list item level 2 --><div role="menuitem" class="col-xs-6 col-lg-3 mt-0 noChildren"><a class="nav-link section-head ps-0  " title="(Ores and metals, non-metallic materials, chemicals)" href="/sectors/materials">Materials</a></div><!-- close of list item level 2 --><div role="menuitem" class="col-xs-6 col-lg-3 mt-0 noChildren"><a class="nav-link section-head ps-0  " href="/sectors/building-construction">Building &amp; construction</a></div><!-- close of list item level 2 --><div role="menuitem" class="col-xs-6 col-lg-3 mt-0 noChildren"><a class="nav-link section-head ps-0  " title="(Mechanical engineering and special technologies such as robotics, optics, biotechnology, etc)" href="/sectors/engineering">Engineering</a></div><!-- close of list item level 2 --></div></div></div><!-- close of container level 2 --></li><!-- close of list item level 1 --><li role="menuitem" class="nav-item dropdown position-static noChildren"><a class="nav-link dropdown-toggle megamenu-toggle  " title="ISO brings together global experts to develop International Standards that help solve problems and drive innovation." href="/about">About ISO</a></li><!-- close of list item level 1 --><li role="menuitem" class="nav-item dropdown position-static hasChildren"><a class="nav-link dropdown-toggle megamenu-toggle  " data-bs-toggle="dropdown" aria-expanded="true" href="">Insights &amp; news</a><div role="menubar" class="dropdown-menu megamenu w-100 mt-0 border-0 rounded-0 megamenu-shadow-md nav-level2" aria-labelledby="navbarDropdown" data-bs-popper="none"><div class="container"><div class="row mb-xs-4 my-md-4 megamenu-animate slideUp"><div role="menuitem" class="col-xs-6 col-lg-3 mt-0 hasChildren firstInLevel"><a class="nav-link section-head ps-0   disabled" href="">Insights</a><div role="menubar" class="list-group list-group-flush mt-0 nav-level3"><div role="menuitem" class="nav-item position-static ms-0 noChildren firstInLevel"><a class="nav-link ps-0  " href="/insights">All insights</a></div><!-- close of list item level 3 (and more) --><div role="menuitem" class="nav-item position-static ms-0 noChildren"><a class="nav-link ps-0  " href="/insights/filtered-list-healthcare">Healthcare</a></div><!-- close of list item level 3 (and more) --><div role="menuitem" class="nav-item position-static ms-0 noChildren"><a class="nav-link ps-0  " href="/insights/filtered-list-artificial-intelligence">Artificial intelligence</a></div><!-- close of list item level 3 (and more) --><div role="menuitem" class="nav-item position-static ms-0 noChildren"><a class="nav-link ps-0  " href="/insights/filtered-list-climate-change">Climate change</a></div><!-- close of list item level 3 (and more) --><div role="menuitem" class="nav-item position-static ms-0 noChildren lastInLevel"><a class="nav-link ps-0  " href="/insights/filtered-list-transport">Transport</a></div><!-- close of list item level 3 (and more) --></div><!-- close of container level 3 (and more) --></div><!-- close of list item level 2 --><div role="menuitem" class="col-xs-6 col-lg-3 mt-0 hasChildren"><a class="nav-link section-head ps-0   disabled" href="">&nbsp;</a><div role="menubar" class="list-group list-group-flush mt-0 nav-level3"><div role="menuitem" class="nav-item position-static ms-0 noChildren firstInLevel"><a class="nav-link ps-0  " href="/insights/filtered-list-information-security">Cybersecurity</a></div><!-- close of list item level 3 (and more) --><div role="menuitem" class="nav-item position-static ms-0 noChildren"><a class="nav-link ps-0  " href="/insights/filtered-list-quality-management">Quality management</a></div><!-- close of list item level 3 (and more) --><div role="menuitem" class="nav-item position-static ms-0 noChildren"><a class="nav-link ps-0  " href="/insights/filtered-list-renewable-energy">Renewable energy</a></div><!-- close of list item level 3 (and more) --><div role="menuitem" class="nav-item position-static ms-0 noChildren"><a class="nav-link ps-0  " href="/insights/filtered-list-occupational-health-and-safety">Occupational health and safety</a></div><!-- close of list item level 3 (and more) --><div role="menuitem" class="nav-item position-static ms-0 noChildren lastInLevel"><a class="nav-link ps-0  " href="/insights/filtered-list-quantum-computing">Quantum computing</a></div><!-- close of list item level 3 (and more) --></div><!-- close of container level 3 (and more) --></div><!-- close of list item level 2 --><div role="menuitem" class="col-xs-6 col-lg-3 mt-0 hasChildren"><a class="nav-link section-head ps-0   disabled" href="">News</a><div role="menubar" class="list-group list-group-flush mt-0 nav-level3"><div role="menuitem" class="nav-item position-static ms-0 noChildren firstInLevel"><a class="nav-link ps-0  " href="/insights/thought-leadership">Expert talk</a></div><!-- close of list item level 3 (and more) --><div role="menuitem" class="nav-item position-static ms-0 noChildren"><a class="nav-link ps-0  " href="/insights/standards-world">Standards world</a></div><!-- close of list item level 3 (and more) --><div role="menuitem" class="nav-item position-static ms-0 noChildren"><a class="nav-link ps-0  " href="/home/insights-news/news/dossier-medias.html">Media kit</a></div><!-- close of list item level 3 (and more) --></div><!-- close of container level 3 (and more) --></div><!-- close of list item level 2 --><div role="menuitem" class="col-xs-6 col-lg-3 mt-0 hasChildren lastInLevel"><a class="nav-link section-head ps-0   disabled" href="">Resources</a><div role="menubar" class="list-group list-group-flush mt-0 nav-level3"><div role="menuitem" class="nav-item position-static ms-0 noChildren firstInLevel"><a class="nav-link ps-0  " title="ISO 22000 is the International Standard for food safety management systems. It helps organizations identify hazards, manage risks and demonstrate their ability to provide safe food consistently." href="/home/insights-news/resources/iso-22000-explained.html">ISO 22000 explained</a></div><!-- close of list item level 3 (and more) --><div role="menuitem" class="nav-item position-static ms-0 noChildren"><a class="nav-link ps-0  " title="ISO 9001:2015 is the International Standard for quality management systems. It provides a framework that helps organizations deliver consistent products and services, improve efficiency and meet customer and regulatory expectations." href="/home/insights-news/resources/iso-9001-explained.html">ISO 9001 explained</a></div><!-- close of list item level 3 (and more) --><div role="menuitem" class="nav-item position-static ms-0 noChildren"><a class="nav-link ps-0  " title="ISO 14001:2015 is the International Standard for environmental management systems. It helps organizations manage their environmental impacts, comply with applicable legal requirements, prevent pollution and improve environmental performance over time." href="/home/insights-news/resources/iso-14001-explained.html">ISO 14001 explained</a></div><!-- close of list item level 3 (and more) --><div role="menuitem" class="nav-item position-static ms-0 noChildren"><a class="nav-link ps-0  " title="ISO/IEC 42001 is the International Standard for AI management systems. It provides requirements and guidance for organizations that develop, provide or use AI systems. " href="/home/insights-news/resources/iso-42001-explained-what-it-is.html">ISO 42001 explained</a></div><!-- close of list item level 3 (and more) --><div role="menuitem" class="nav-item position-static ms-0 noChildren lastInLevel"><a class="nav-link ps-0  " title="ISO 45001:2018 is the International Standard for occupational health and safety management systems. It helps organizations provide safe and healthy workplaces by preventing work-related injury and ill health, managing risks, and continually improving OHS performance." href="/home/insights-news/resources/iso-45001-explained-what-it-is.html">ISO 45001 explained</a></div><!-- close of list item level 3 (and more) --></div><!-- close of container level 3 (and more) --></div><!-- close of list item level 2 --></div></div></div><!-- close of container level 2 --></li><!-- close of list item level 1 --><li role="menuitem" class="nav-item dropdown position-static noChildren"><a class="nav-link dropdown-toggle megamenu-toggle  " title="Find out how the ISO process bring together global experts to create standards that are chosen the world over." href="/developing-standards.html">Taking part</a></li><!-- close of list item level 1 --><li role="menuitem" class="nav-item dropdown position-static noChildren lastInLevel"><a class="nav-link dropdown-toggle megamenu-toggle  " title="Are you looking to buy International Standards, guidelines, collections and checklists? They're all right here, in the ISO Store." href="/store.html">Store</a></li><!-- close of list item level 1 --></ul><!-- close of container level 1 --></nav><form class="navbar-form d-flex isosearch ms-sm-2" role="search" id="siteSearch" elementtiming="search">
+            <span class="hidden" data-searchpageurl="/search.html"></span>
+            <div class="input-group">
+              <input type="search" class="form-control" placeholder="Search" aria-labelledby="input-search" style="">
+              <button id="input-search" class="btn btn-primary" type="submit"><i class="bi-search text-muted"></i><span class="visually-hidden">Search</span></button>
+            </div>
+          </form>
+<a role="button" id="shoppingCart" class="btn btn-light shopping-cart-link bg-white border-0 text-muted d-none d-lg-block" href="/webstore/checkout?memberId=ISO&amp;guilang=en&amp;continue_shopping=https%3A%2F%2Fwww.iso.org%2Fstandards.html" title="Shopping cart" aria-label="Shopping cart" style-="display:none;">
+            <i class="bi-cart"></i><span id="cartText" class="visually-hidden-xs ms-1" style="display: none;"> Cart</span>
+          </a>
+        </div>
+      </nav>
+      </header>
+
+    <!-- MAIN CONTENT -->
+    <main role="main" id="content" class="acer" aria-label="Content" tabindex="-1">
+      <section class="    img-overflow ">
+  <div class="container">
+<div class="row        ">
+<div class="col-md-12"><nav role="navigation" aria-label="Children Navigation" class="heading-condensed nav-relatives" elementtiming="pageRelatives">
+
+  <h1 elementtiming="pageH1">Standards</h1>
+  <div class="nav-children" elementtiming="pageChildren">
+    <ul class="list-inline text-sm">
+      <li><a href="/benefits-of-standards.html" title="Whether you run a business, work for a company or government, or you are a consumer looking for goods and services that meet customer expectations: Find out what standards can do for you.">Benefits</a></li>
+            <li><span class="icon "></span><a target="" href="/popular-standards.html" title="Here you can discover some of the best-known and most widely-used standards, as well as those that address recently emerged challenges affecting us all.
+
+">Popular standards</a></li>
+            <li><span class="icon "></span><a target="" href="/conformity-assessment.html" title="A set of processes that show your product, service or system meets the requirements of a standard.">Conformity assessment</a></li>
+            <li><a href="/sdg" title="Organizations and companies looking to contribute to the SDGs will find that International Standards provide effective tools to help them rise to the challenge.">SDGs</a></li></ul>
+  </div>
+  </nav></div></div>
+</div>
+</section><section id="section-search" class="  section-xs no-vignette   bg-transparent">
+  <div class="container">
+<div class="row d-flex align-items-center       ">
+<div class="col-md-12"><div class="h4">Search our catalogue</div>
+
+
+
+
+
+
+
+<form class="search-lg" role="search" id="siteSearch">
+    <div id="autocomplete_b9753a16-cfaa-4cfe-ba1d-89bad5b09577"><div class="aa-Autocomplete" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-labelledby="autocomplete-0-label"><form class="aa-Form" action="" novalidate="" role="search"><div class="aa-InputWrapperPrefix"><label class="aa-Label" aria-label="Submit" for="autocomplete-0-input" id="autocomplete-0-label"><button class="aa-SubmitButton" type="submit" title="Submit"><svg class="aa-SubmitIcon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M16.041 15.856c-0.034 0.026-0.067 0.055-0.099 0.087s-0.060 0.064-0.087 0.099c-1.258 1.213-2.969 1.958-4.855 1.958-1.933 0-3.682-0.782-4.95-2.050s-2.050-3.017-2.050-4.95 0.782-3.682 2.050-4.95 3.017-2.050 4.95-2.050 3.682 0.782 4.95 2.050 2.050 3.017 2.050 4.95c0 1.886-0.745 3.597-1.959 4.856zM21.707 20.293l-3.675-3.675c1.231-1.54 1.968-3.493 1.968-5.618 0-2.485-1.008-4.736-2.636-6.364s-3.879-2.636-6.364-2.636-4.736 1.008-6.364 2.636-2.636 3.879-2.636 6.364 1.008 4.736 2.636 6.364 3.879 2.636 6.364 2.636c2.125 0 4.078-0.737 5.618-1.968l3.675 3.675c0.391 0.391 1.024 0.391 1.414 0s0.391-1.024 0-1.414z"></path></svg></button></label><div class="aa-LoadingIndicator" hidden=""><svg class="aa-LoadingIcon" viewBox="0 0 100 100" width="20" height="20"><circle cx="50" cy="50" fill="none" r="35" stroke="currentColor" stroke-dasharray="164.93361431346415 56.97787143782138" stroke-width="6">
+  <animateTransform attributeName="transform" type="rotate" repeatCount="indefinite" dur="1s" values="0 50 50;90 50 50;180 50 50;360 50 50" keyTimes="0;0.40;0.65;1"></animateTransform>
+</circle></svg></div></div><div class="aa-InputWrapper"><input class="aa-Input" aria-autocomplete="both" aria-labelledby="autocomplete-0-label" id="autocomplete-0-input" autocomplete="off" autocorrect="off" autocapitalize="off" enterkeyhint="search" spellcheck="false" placeholder="Search" maxlength="512" type="search" style=""></div><div class="aa-InputWrapperSuffix"><button class="aa-ClearButton" type="reset" title="Clear" hidden=""><svg class="aa-ClearIcon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M5.293 6.707l5.293 5.293-5.293 5.293c-0.391 0.391-0.391 1.024 0 1.414s1.024 0.391 1.414 0l5.293-5.293 5.293 5.293c0.391 0.391 1.024 0.391 1.414 0s0.391-1.024 0-1.414l-5.293-5.293 5.293-5.293c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path></svg></button></div></form></div></div>
+</form></div></div>
+</div>
+</section>
+  <svg class="wave-reverse" preserveAspectRatio="none" aria-hidden="true" focusable="false" viewBox="0 0 1440 96" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="m0 96 80-5C160 85 320 75 480 64s320-21 480-21c160 0 320 10 400 16l80 5V0H0v96Z"></path></svg><section class="      bg-lightergray">
+  <div class="container">
+<div class="row        ">
+<div class="col-md-7"><h2>ISO standards are internationally agreed by experts</h2>
+
+<p class="lead">Think of them as a formula that describes the best way of doing something.&nbsp;</p>
+
+<p>It could be about making a product, managing a process, delivering a service or supplying materials – standards cover a huge range of activities.</p>
+
+<p>Standards are the distilled wisdom of people with expertise in their subject matter and who know the needs of the organizations they represent – people such as manufacturers, sellers, buyers, customers, trade associations, users or regulators.</p>
+
+<p>For instance,</p>
+<style type="text/css">.c-multicol {columns:2; column-gap:2em; margin-bottom:25px; }
+.c-multicol--250 {column-width:250px; column-gap:2em; column-rule:1px dotted #ddd; }
+.c-multicol li { border:0; padding:6px 0; -webkit-column-break-inside: avoid; page-break-inside: avoid; break-inside: avoid; }
+</style>
+<div class="c-multicol c-multicol--250">
+<ul class="list-unstyled">
+ <li><a href="/standards/popular/iso-9000-family" title="ISO 9000 family — Quality management">Quality management standards</a> to help work more efficiently and reduce product failures.</li>
+ <li><a href="/standards/popular/iso-14000-family" title="ISO 14000 family — Environmental management">Environmental management standards</a> to help reduce environmental impacts, reduce waste and be more sustainable.</li>
+ <li><a href="/standards/popular/iso-45000-family" title="ISO 45001 — Occupational health and safety">Health and safety standards</a> to help reduce accidents in the workplace.</li>
+ <li><a href="/iso-50001-energy-management.html" title="ISO 50001 — Energy management">Energy management standards</a> to help cut energy consumption.</li>
+ <li><a href="/iso-22000-food-safety-management.html" title="ISO 22000 — Food safety management">Food safety standards</a> to help prevent food from being contaminated.</li>
+ <li><a href="/standard/iso-iec-27000-family" title="ISO/IEC 27001 — Information security management">IT security standards</a> to help keep sensitive information secure.</li>
+</ul>
+</div>
+
+<p>Discover some of the <a href="/popular-standards.html" title="Popular standards">best-known and most widely-used standards</a>, as well as those that address recently emerged challenges affecting us all.</p></div>
+        <div class="col-md-4 col-md-offset-1"><div class="card clearfix card-ilink" id="card-ilink_internal-link">
+<figure class=" inCol4 fig-srcset card-img mb-0">
+    <a href="/zoom-in-on-standards.html" title="Zoom in on standards" aria-label="Zoom in on standards"><img loading="lazy" src="/files/live/sites/isoorg/files/news/media_kit/img/zoom_iso7027.jpg/thumbnails/300x300" srcset="/files/live/sites/isoorg/files/news/media_kit/img/zoom_iso7027.jpg/thumbnails/300x150 300w,/files/live/sites/isoorg/files/news/media_kit/img/zoom_iso7027.jpg/thumbnails/600x300 600w,/files/live/sites/isoorg/files/news/media_kit/img/zoom_iso7027.jpg/thumbnails/900x450 900w,/files/live/sites/isoorg/files/news/media_kit/img/zoom_iso7027.jpg/thumbnails/1200x600 1200w,/files/live/sites/isoorg/files/news/media_kit/img/zoom_iso7027.jpg/thumbnails/2400x1200 2400w," sizes="(min-width:1680px) 518px,(min-width:1200px) 358px,(min-width:992px) 293px,(min-width:768px) 720px, 100vw" class="card-img-top hover-zoom" alt="Red fish in fish tank." itemprop="image">
+    </a></figure>
+<div class="card-body">
+    <div class="section-head section-h3">Media kit</div>
+    <div class="entry-content">
+      <h3 class="card-title entry-name">
+          <a href="/zoom-in-on-standards.html" title="Zoom in on standards">Zoom in on standards</a></h3>
+      <div class="entry-summary">
+          We've created some ISO-themed backgrounds for your video calls to transport you out of your home and immerse you in the dazzling world of standards.</div>
+      </div>
+  </div><!-- close of card-body-->
+  </div><!-- close of card--><div class="well clearfix">
+  <p>Explore <a href="/open-data.html" title="open-data">ISO Open data</a>: Access machine-readable datasets on ISO standards, technical committees, and classifications in CSV, JSON, and Parquet.</p></div></div></div>
+</div>
+</section>
+  <svg class="wave-reverse" preserveAspectRatio="none" aria-hidden="true" focusable="false" viewBox="0 0 1440 96" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="m0 96 80-5C160 85 320 75 480 64s320-21 480-21c160 0 320 10 400 16l80 5V0H0v96Z"></path></svg><section class="     ">
+  <div class="container">
+<div class="row        ">
+<div class="col-md-7"><figure class="width-100pct figure-video" elementtiming="vimeo">
+  <div class="vimeo-player">
+    <lite-vimeo videoid="847908972" style="aspect-ratio: 16/9; background: radial-gradient(lightgray, darkgray);">
+      <a href="https://vimeo.com/847908972" class="ltv-playbtn" title="View on Vimeo"></a>
+      <div class="cmp-notice bg-danger">
+        <strong>Cookie consent is required</strong>
+        <br>
+        <a href="https://vimeo.com/847908972" title="View on Vimeo">Please view on Vimeo</a>
+        or<a id="uc-btn" class="" onclick="__ucCmp.showSecondLayer();"> adjust your privacy settings</a>.
+      </div>
+    </lite-vimeo>
+    <figcaption><p>What ISO standards do for you</p>
+</figcaption>
+    </div>
+</figure>
+
+</div>
+        <div class="col-md-4 col-md-offset-1"><blockquote class="blockquote ">
+    <p>When things don't work as they should, it often means that standards are absent.</p>
+</blockquote></div></div>
+</div>
+</section>
+  <svg class="wave" preserveAspectRatio="none" aria-hidden="true" focusable="false" viewBox="0 0 1440 96" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="m0 96 80-5C160 85 320 75 480 64s320-21 480-21c160 0 320 10 400 16l80 5V0H0v96Z"></path></svg><section class="   no-vignette   bg-brand-mid">
+  <div class="container">
+<div class="row        ">
+<div class="col-md-4"><div class="clearfix hero-standard" id="hero-standard_62085">
+  <div class="h2">
+    <a href="/standard/62085.html"><span class="entry-name">ISO 9001:2015</span></a><div class="entry-title">Quality management systems</div></div>
+  <div class="lead entry-description">ISO 9001 is the world's best-known quality management standard for companies and organizations of any size. </div>
+  </div></div>
+        <div class="col-md-4"><div class="clearfix hero-standard" id="hero-standard_82875">
+  <div class="h2">
+    <a href="/standard/27001"><span class="entry-name">ISO/IEC 27001:2022</span></a><div class="entry-title">Information security, cybersecurity and privacy protection</div></div>
+  <div class="lead entry-description">Information security management systems – Requirements</div>
+  </div></div>
+        <div class="col-md-4"><div class="clearfix hero-standard" id="hero-standard_92300">
+  <div class="h2">
+    <a href="/standard/14001"><span class="entry-name">ISO 14001:2026</span></a><div class="entry-title">Environmental management systems</div></div>
+  <div class="lead entry-description">Requirements with guidance for use</div>
+  </div></div></div></div>
+</section><section class="     ">
+  <div class="container">
+<div class="row grid       ">
+<div class="col-md-4"><div class="card clearfix card-ilink" id="card-ilink_internal-link">
+<figure class=" inCol4 fig-srcset card-img mb-0">
+    <a href="/store.html" title="Store" aria-label="Store"><img loading="lazy" src="/files/live/sites/isoorg/files/standards/benefits_of_international_standards/img/benefits-of-standards.jpg/thumbnails/300x300" srcset="/files/live/sites/isoorg/files/standards/benefits_of_international_standards/img/benefits-of-standards.jpg/thumbnails/300x150 300w,/files/live/sites/isoorg/files/standards/benefits_of_international_standards/img/benefits-of-standards.jpg/thumbnails/600x300 600w,/files/live/sites/isoorg/files/standards/benefits_of_international_standards/img/benefits-of-standards.jpg/thumbnails/800x600 800w,/files/live/sites/isoorg/files/standards/benefits_of_international_standards/img/benefits-of-standards.jpg/thumbnails/900x450 900w,/files/live/sites/isoorg/files/standards/benefits_of_international_standards/img/benefits-of-standards.jpg/thumbnails/1200x600 1200w,/files/live/sites/isoorg/files/standards/benefits_of_international_standards/img/benefits-of-standards.jpg/thumbnails/2400x1200 2400w," sizes="(min-width:1680px) 518px,(min-width:1200px) 358px,(min-width:992px) 293px,(min-width:768px) 720px, 100vw" class="card-img-top hover-zoom" alt="https://www.iso.org/" itemprop="image">
+    </a></figure>
+<div class="card-body">
+    <div class="entry-content">
+      <h3 class="card-title entry-name">
+          <a href="/store.html" title="Store">Store</a></h3>
+      <div class="entry-summary">
+          Are you looking to buy International Standards, guidelines, collections and checklists? They're all right here, in the ISO Store.</div>
+      </div>
+  </div><!-- close of card-body-->
+  </div><!-- close of card--></div>
+        <div class="col-md-4"><div class="card clearfix card-elink" id="card-elink_online-browsing-platform">
+<figure class=" inCol4 fig-srcset card-img mb-0">
+    <a href="https://iso.org/obp" title="Online Browsing Platform" aria-label="Online Browsing Platform"><img loading="lazy" src="/files/live/sites/isoorg/files/standards/benefits_of_international_standards/img/benefits-materials.jpg/thumbnails/300x300" srcset="/files/live/sites/isoorg/files/standards/benefits_of_international_standards/img/benefits-materials.jpg/thumbnails/300x150 300w,/files/live/sites/isoorg/files/standards/benefits_of_international_standards/img/benefits-materials.jpg/thumbnails/600x300 600w,/files/live/sites/isoorg/files/standards/benefits_of_international_standards/img/benefits-materials.jpg/thumbnails/800x600 800w,/files/live/sites/isoorg/files/standards/benefits_of_international_standards/img/benefits-materials.jpg/thumbnails/900x450 900w,/files/live/sites/isoorg/files/standards/benefits_of_international_standards/img/benefits-materials.jpg/thumbnails/1200x600 1200w,/files/live/sites/isoorg/files/standards/benefits_of_international_standards/img/benefits-materials.jpg/thumbnails/2400x1200 2400w," sizes="(min-width:1680px) 518px,(min-width:1200px) 358px,(min-width:992px) 293px,(min-width:768px) 720px, 100vw" class="card-img-top hover-zoom" alt="" itemprop="image">
+    </a></figure>
+<div class="card-body">
+    <div class="entry-content">
+      <h3 class="card-title entry-name">
+          <a href="https://iso.org/obp" title="Online Browsing Platform">Online Browsing Platform</a></h3>
+      <div class="entry-summary">
+          Access the most up to date content in ISO standards, graphical symbols, codes or terms and definitions. Preview content before you buy, search within documents and easily navigate between standards.</div>
+      </div>
+  </div><!-- close of card-body-->
+  </div><!-- close of card--></div>
+        <div class="col-md-4"><div class="card clearfix card-ilink" id="card-ilink_internal-link">
+<figure class=" inCol4 fig-srcset card-img mb-0">
+    <a href="/developing-standards.html" title="Developing standards" aria-label="Developing standards"><img loading="lazy" src="/files/live/sites/isoorg/files/developing_standards/img/developing-standards.jpg/thumbnails/300x300" srcset="/files/live/sites/isoorg/files/developing_standards/img/developing-standards.jpg/thumbnails/300x150 300w,/files/live/sites/isoorg/files/developing_standards/img/developing-standards.jpg/thumbnails/600x300 600w,/files/live/sites/isoorg/files/developing_standards/img/developing-standards.jpg/thumbnails/800x600 800w,/files/live/sites/isoorg/files/developing_standards/img/developing-standards.jpg/thumbnails/900x450 900w,/files/live/sites/isoorg/files/developing_standards/img/developing-standards.jpg/thumbnails/1200x600 1200w,/files/live/sites/isoorg/files/developing_standards/img/developing-standards.jpg/thumbnails/2400x1200 2400w," sizes="(min-width:1680px) 518px,(min-width:1200px) 358px,(min-width:992px) 293px,(min-width:768px) 720px, 100vw" class="card-img-top hover-zoom" alt="https://www.iso.org/" itemprop="image">
+    </a></figure>
+<div class="card-body">
+    <div class="entry-content">
+      <h3 class="card-title entry-name">
+          <a href="/developing-standards.html" title="Developing standards">Developing standards</a></h3>
+      <div class="entry-summary">
+          Find out how the ISO process bring together global experts to create standards that are chosen the world over.</div>
+      </div>
+  </div><!-- close of card-body-->
+  </div><!-- close of card--></div></div>
+</div>
+</section><div class="nav-breadcrumb print-footer bg-black">
+        <div class="container">
+          <div class="row">
+            <div class="col-sm-10 small" elementtiming="breadcrumb">
+              <!-- BREADCRUMB -->
+              <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="/home.html" title="Home page"><i class="bi-house" aria-hidden="true"></i></a></li>
+    <li class="breadcrumb-item">
+          Standards</li>
+      </ol></div>
+            <div class="col-sm-2 hidden-print text-end small mt-3 mt-sm-0">
+              <a role="button" class="dropdown-toggle text-white collapsed" data-bs-toggle="collapse" href="#collapseSitemap" target="_self" aria-expanded="false" aria-controls="collapseSitemap">Sitemap</a>
+            </div>
+          </div>
+
+          <div class="collapse border-top" id="collapseSitemap" elementtiming="sitemap">
+            <div class="row">
+              <!-- SITEMAP -->
+              <nav role="navigation" aria-label="Sitemap" class="sitemap-footer clearfix text-xs" id="nav-sitemap"><ul role="menubar" class="list-inline-6 clearfix nav-level1"><li role="menuitem" class=" hasChildren inPath  active firstInLevel"><a class="nav-link   " title="Covering almost every product, process or service imaginable, ISO makes standards used everywhere." href="/standards.html">Standards</a><ul role="menubar" class="list-unstyled nav-level2"><li role="menuitem" class=" noChildren firstInLevel"><a class="nav-link   " title="Whether you run a business, work for a company or government, or you are a consumer looking for goods and services that meet customer expectations: Find out what standards can do for you." href="/benefits-of-standards.html">Benefits</a></li><!-- close of list item level 2 --><li role="menuitem" class=" noChildren"><a class="nav-link   " title="Here you can discover some of the best-known and most widely-used standards, as well as those that address recently emerged challenges affecting us all.
+
+" href="/popular-standards.html">Popular standards</a></li><!-- close of list item level 2 --><li role="menuitem" class=" noChildren"><a class="nav-link   " title="A set of processes that show your product, service or system meets the requirements of a standard." href="/conformity-assessment.html">Conformity assessment</a></li><!-- close of list item level 2 --><li role="menuitem" class=" noChildren lastInLevel"><a class="nav-link   " title="Organizations and companies looking to contribute to the SDGs will find that International Standards provide effective tools to help them rise to the challenge." href="/sdg">SDGs</a></li><!-- close of list item level 2 --></ul><!-- close of container level 2 --></li><!-- close of list item level 1 --><li role="menuitem" class=" hasChildren"><a class="nav-link    disabled" data-bs-toggle="dropdown" aria-expanded="true" href="">Sectors</a><ul role="menubar" class="list-unstyled nav-level2"><li role="menuitem" class=" noChildren firstInLevel"><a class="nav-link   " title="(including medicine and laboratory equipment)" href="/sectors/health">Health</a></li><!-- close of list item level 2 --><li role="menuitem" class=" noChildren"><a class="nav-link   " title="(including communication technology, graphics and photography)" href="/sectors/it-technologies">IT &amp; related technologies</a></li><!-- close of list item level 2 --><li role="menuitem" class=" noChildren"><a class="nav-link   " title="(Business management, financial and professional services)" href="/sectors/management-services">Management &amp; services</a></li><!-- close of list item level 2 --><li role="menuitem" class=" noChildren"><a class="nav-link   " href="/sectors/security-safety-risk">Security, safety &amp; risk</a></li><!-- close of list item level 2 --><li role="menuitem" class=" noChildren"><a class="nav-link   " title="(including vehicles, parts and infrastructure, freight, packaging and distribution)" href="/sectors/transport">Transport</a></li><!-- close of list item level 2 --><li role="menuitem" class=" noChildren"><a class="nav-link   " title="(including power generation and transport, fuels)" href="/sectors/energy">Energy</a></li><!-- close of list item level 2 --><li role="menuitem" class=" noChildren"><a class="nav-link   " title="Explore our Environmental sustainability sector." href="/sectors/environment">Environmental sustainability</a></li><!-- close of list item level 2 --><li role="menuitem" class=" noChildren"><a class="nav-link   " title="(Ores and metals, non-metallic materials, chemicals)" href="/sectors/materials">Materials</a></li><!-- close of list item level 2 --></ul><!-- close of container level 2 --></li><!-- close of list item level 1 --><li role="menuitem" class=" hasChildren"><a class="nav-link   " title="ISO brings together global experts to develop International Standards that help solve problems and drive innovation." href="/about">About ISO</a><ul role="menubar" class="list-unstyled nav-level2"><li role="menuitem" class=" noChildren firstInLevel"><a class="nav-link   " title="Find out how we develop and publish international standards by bringing together more than 160 members and more than 45,000 experts" href="/what-we-do.html">What we do</a></li><!-- close of list item level 2 --><li role="menuitem" class=" noChildren"><a class="nav-link   " href="/structure.html">Structure</a></li><!-- close of list item level 2 --><li role="menuitem" class=" noChildren"><a class="nav-link   " title="The members of the International Organization for Standardization are 177 national standards bodies, each representing ISO in their country." href="/about/members">Members</a></li><!-- close of list item level 2 --><li role="menuitem" class=" noChildren"><a class="nav-link   " title="Find out what's coming up and what you might have missed." href="/events.html">Events</a></li><!-- close of list item level 2 --><li role="menuitem" class=" noChildren"><a class="nav-link   " title="Making lives easier, safer and better. Our Strategy outlines our vision and our mission for the next 10 years and a set of goals and priorities to help us get there." href="/strategy2030.html">Strategy</a></li><!-- close of list item level 2 --></ul><!-- close of container level 2 --></li><!-- close of list item level 1 --><li role="menuitem" class=" hasChildren"><a class="nav-link    disabled" data-bs-toggle="dropdown" aria-expanded="true" href="">Insights &amp; news</a><ul role="menubar" class="list-unstyled nav-level2"><li role="menuitem" class=" hasChildren firstInLevel"><a class="nav-link    disabled" href="">Insights</a><ul role="menubar" class="list-unstyled nav-level3"><li role="menuitem" class=" noChildren firstInLevel"><a class="nav-link   " href="/insights">All insights</a></li><!-- close of list item level 3 (and more) --><li role="menuitem" class=" noChildren"><a class="nav-link   " href="/insights/filtered-list-healthcare">Healthcare</a></li><!-- close of list item level 3 (and more) --><li role="menuitem" class=" noChildren"><a class="nav-link   " href="/insights/filtered-list-artificial-intelligence">Artificial intelligence</a></li><!-- close of list item level 3 (and more) --><li role="menuitem" class=" noChildren"><a class="nav-link   " href="/insights/filtered-list-climate-change">Climate change</a></li><!-- close of list item level 3 (and more) --><li role="menuitem" class=" noChildren lastInLevel"><a class="nav-link   " href="/insights/filtered-list-transport">Transport</a></li><!-- close of list item level 3 (and more) --></ul><!-- close of container level 3 (and more) --></li><!-- close of list item level 2 --><li role="menuitem" class=" hasChildren"><a class="nav-link    disabled" href="">News</a><ul role="menubar" class="list-unstyled nav-level3"><li role="menuitem" class=" noChildren firstInLevel"><a class="nav-link   " href="/insights/thought-leadership">Expert talk</a></li><!-- close of list item level 3 (and more) --><li role="menuitem" class=" noChildren"><a class="nav-link   " href="/insights/standards-world">Standards world</a></li><!-- close of list item level 3 (and more) --><li role="menuitem" class=" noChildren"><a class="nav-link   " href="/home/insights-news/news/dossier-medias.html">Media kit</a></li><!-- close of list item level 3 (and more) --></ul><!-- close of container level 3 (and more) --></li><!-- close of list item level 2 --><li role="menuitem" class=" hasChildren lastInLevel"><a class="nav-link    disabled" href="">Resources</a><ul role="menubar" class="list-unstyled nav-level3"><li role="menuitem" class=" noChildren firstInLevel"><a class="nav-link   " title="ISO 22000 is the International Standard for food safety management systems. It helps organizations identify hazards, manage risks and demonstrate their ability to provide safe food consistently." href="/home/insights-news/resources/iso-22000-explained.html">ISO 22000 explained</a></li><!-- close of list item level 3 (and more) --><li role="menuitem" class=" noChildren"><a class="nav-link   " title="ISO 9001:2015 is the International Standard for quality management systems. It provides a framework that helps organizations deliver consistent products and services, improve efficiency and meet customer and regulatory expectations." href="/home/insights-news/resources/iso-9001-explained.html">ISO 9001 explained</a></li><!-- close of list item level 3 (and more) --><li role="menuitem" class=" noChildren"><a class="nav-link   " title="ISO 14001:2015 is the International Standard for environmental management systems. It helps organizations manage their environmental impacts, comply with applicable legal requirements, prevent pollution and improve environmental performance over time." href="/home/insights-news/resources/iso-14001-explained.html">ISO 14001 explained</a></li><!-- close of list item level 3 (and more) --><li role="menuitem" class=" noChildren"><a class="nav-link   " title="ISO/IEC 42001 is the International Standard for AI management systems. It provides requirements and guidance for organizations that develop, provide or use AI systems. " href="/home/insights-news/resources/iso-42001-explained-what-it-is.html">ISO 42001 explained</a></li><!-- close of list item level 3 (and more) --><li role="menuitem" class=" noChildren lastInLevel"><a class="nav-link   " title="ISO 45001:2018 is the International Standard for occupational health and safety management systems. It helps organizations provide safe and healthy workplaces by preventing work-related injury and ill health, managing risks, and continually improving OHS performance." href="/home/insights-news/resources/iso-45001-explained-what-it-is.html">ISO 45001 explained</a></li><!-- close of list item level 3 (and more) --></ul><!-- close of container level 3 (and more) --></li><!-- close of list item level 2 --></ul><!-- close of container level 2 --></li><!-- close of list item level 1 --><li role="menuitem" class=" hasChildren"><a class="nav-link   " title="Find out how the ISO process bring together global experts to create standards that are chosen the world over." href="/developing-standards.html">Taking part</a><ul role="menubar" class="list-unstyled nav-level2"><li role="menuitem" class=" noChildren firstInLevel"><a class="nav-link   " title="ISO has put together groups of experts that represent every sector imaginable from soaps to spacecraft, MP3 to coffee. In fact there are more than 250 technical committees. You can find out what they do here." href="/who-develops-standards.html">Who develops standards</a></li><!-- close of list item level 2 --><li role="menuitem" class=" noChildren"><a class="nav-link   " title="The different types of ISO publications." href="/deliverables-all.html">Deliverables</a></li><!-- close of list item level 2 --><li role="menuitem" class=" noChildren"><a class="nav-link   " href="/get-involved.html">Get involved</a></li><!-- close of list item level 2 --><li role="menuitem" class=" noChildren"><a class="nav-link   " title="The ISO Climate Action Kit is a collection of case studies from around the world on how standards can be effectively used as a tool for sustainability." href="/ClimateAction.html">Collaborating to accelerate effective climate action</a></li><!-- close of list item level 2 --><li role="menuitem" class=" hasChildren lastInLevel"><a class="nav-link   " title="Resources to support the work of individuals involved in standards development. " href="/resources.html">Resources</a><ul role="menubar" class="list-unstyled nav-level3"><li role="menuitem" class=" noChildren"><a class="nav-link   " href="/directives-and-policies.html">Directives and Policies</a></li><!-- close of list item level 3 (and more) --><li role="menuitem" class=" noChildren"><a class="nav-link   " href="/drafting-standards.html">Drafting standards</a></li><!-- close of list item level 3 (and more) --></ul><!-- close of container level 3 (and more) --></li><!-- close of list item level 2 --></ul><!-- close of container level 2 --></li><!-- close of list item level 1 --><li role="menuitem" class=" hasChildren lastInLevel"><a class="nav-link   " title="Are you looking to buy International Standards, guidelines, collections and checklists? They're all right here, in the ISO Store." href="/store.html">Store</a><ul role="menubar" class="list-unstyled nav-level2"><li role="menuitem" class=" noChildren firstInLevel"><a class="nav-link   " href="/store.html">Store</a></li><!-- close of list item level 2 --><li role="menuitem" class=" noChildren"><a class="nav-link   " title="ISO publications give insights and guidance into specific applications and show how standards add value." href="/publication-list.html">Publications and products</a></li><!-- close of list item level 2 --></ul><!-- close of container level 2 --></li><!-- close of list item level 1 --></ul><!-- close of container level 1 --></nav></div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer id="footer" class="      bg-darkergray">
+  <div class="container">
+<div class="row text-center pt-3       ">
+<div class="col-md-12"><nav role="navigation" aria-label="Inline Navigation" class="" id=""><ul role="menubar" class="list-inline clearfix text-sm nav-level1"><li role="menuitem" class=" noChildren firstInLevel"><a class="nav-link   " href="/iso-name-and-logo.html">ISO name and logo</a></li><!-- close of list item level 1 --><li role="menuitem" class=" noChildren"><a class="nav-link   " href="/privacy.html">Privacy Notice</a></li><!-- close of list item level 1 --><li role="menuitem" class=" noChildren"><a class="nav-link   " href="/copyright.html">Copyright</a></li><!-- close of list item level 1 --><li role="menuitem" class=" noChildren"><a class="nav-link   " href="/cookies.html">Cookie policy</a></li><!-- close of list item level 1 --><li role="menuitem" class=" noChildren"><a class="nav-link   " href="/media-kit.html">Media kit</a></li><!-- close of list item level 1 --><li role="menuitem" class=" noChildren"><a class="nav-link   " href="/working-with-iso.html">Jobs</a></li><!-- close of list item level 1 --><li role="menuitem" class=" noChildren"><a class="nav-link   " href="/contact-iso.html">Help and support</a></li><!-- close of list item level 1 --></ul><!-- close of container level 1 --></nav></div></div><div class="row text-center row-middle-sm      ">
+<div class="col-md-12"><p class="lead opacity-100">Making lives&nbsp;<strong><em>easier</em></strong>,&nbsp;<strong><em>safer</em></strong>&nbsp;and&nbsp;<strong><em>better</em></strong>.</p></div></div><div id="newsletter" class="text-center sign-up d-flex gap-1 align-items-center justify-content-center text-sm opacity-75 mb-2     ">
+  <!-- Comment for testing purposes (branch: master) -->
+
+<a role="button" href="/insights/subscribe" class="btn btn-outline-light btn-sm ">Sign up</a>&nbsp;<div>for email updates</div></div><div itemscope="" itemtype="https://schema.org/Organization">&nbsp;</div>
+<link href="https://www.iso.org" itemprop="url">
+<ul class="list-inline social-links text-center">
+	<li><a href="https://www.linkedin.com/company/isostandards" itemprop="sameAs" rel="noopener" target="_blank" title="Linkedin"><i class="bi-linkedin"></i></a></li>
+	<!-- li><a href="https://twitter.com/isostandards" itemprop="sameAs" rel="noopener" target="_blank" title="Twitter"><i class="bi-twitter"></i></a></li -->
+	<li><a href="https://www.facebook.com/isostandards" itemprop="sameAs" rel="noopener" target="_blank" title="Facebook"><i class="bi-facebook"></i></a></li>
+	<li><a href="https://www.instagram.com/isostandards" itemprop="sameAs" rel="noopener" target="_blank" title="Instagram"><i class="bi-instagram"></i></a></li>
+	<li><a href="https://www.youtube.com/ISO" itemprop="sameAs" rel="noopener" target="_blank" title="YouTube"><i class="bi-youtube"></i></a></li>
+	<li><a href="https://www.vimeo.com/isostandards" itemprop="sameAs" rel="noopener" target="_blank" title="Vimeo"><i class="bi-vimeo"></i></a></li>
+	<li><a href="https://www.flickr.com/photos/isostandards" itemprop="sameAs" rel="noopener" target="_blank" title="Flickr"><i class="bi-flickr"></i></a></li>
+</ul><div id="copyright-notice" class="row pb-3 row-bottom-sm      ">
+<div class="col-md-12"><details class="text-xs text-muted"><summary class="text-muted">© All Rights Reserved</summary>
+<p class="pt-2">All ISO publications and materials are protected by copyright and are subject to the user’s acceptance of ISO’s conditions of copyright. Any use, including reproduction requires our written permission. All copyright requests should be addressed to <a href="mailto:copyright@iso.org">copyright@iso.org</a>.</p>
+<p>With the exception of the content available through the <a href="/open-data.html" title="open-data">ISO Open data</a>&nbsp;page and subject to the terms contained therein, no ISO content may be used for any machine learning and/or artificial intelligence and/or similar technologies, including but not limited to accessing or using it to (i) train data for large language or similar models, or (ii) prompt or otherwise enable artificial intelligence or similar tools to generate responses.</p>
+<p>We are committed to ensuring that our website is accessible to everyone. If you have any questions or suggestions regarding the accessibility of this site, please <a href="mailto:webmaster@iso.org?subject=Accessibility" style="white-space: nowrap">contact us</a>.</p>
+</details></div></div></div>
+</footer><!-- START OF MODAL (Buy ISO.ORG with OPTOUT) -->
+    <div class="modal fade" tabindex="-1" role="dialog" id="iso-optout" aria-hidden="true" aria-labelledby="modalLabel">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h4 class="modal-title" id="modalLabel">
+              Add to cart</h4>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <div class="modal-body clearfix">
+              <div id="modalOptOut"></div>
+              <div id="modalNoOptOut"></div>
+              <span id="proceedToCheckout" class="visually-hidden" data-label="Checkout"></span>
+              <span id="continueShopping" class="visually-hidden" data-label="Continue shopping"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- END OF MODAL -->
+
+  <script defer="" src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;89b8a24d028d48119f3758d1d6cbde90&quot;,&quot;server_timing&quot;:{&quot;name&quot;:{&quot;cfCacheStatus&quot;:true,&quot;cfEdge&quot;:true,&quot;cfExtPri&quot;:true,&quot;cfL4&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfSpeedBrain&quot;:true},&quot;location_startswith&quot;:null}}" crossorigin="anonymous"></script>
+
+<script async="" src="https://cdn.jsdelivr.net/npm/search-insights@2.15.0/dist/search-insights.min.js"></script><aside id="usercentrics-cmp-ui" data-nosnippet="1" keyboard-events="true"></aside></body></html>

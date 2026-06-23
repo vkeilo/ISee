@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="panel"><h1>失败记录</h1></section>
+<table class="data-table">
+  <thead><tr><th>ID</th><th>门户</th><th>阶段</th><th>类型</th><th>错误</th><th>时间</th><th>日志</th><th>处理</th></tr></thead>
+  <tbody>
+  {% for failure, portal in rows %}
+    <tr>
+      <td>{{ failure.id }}</td>
+      <td>{{ portal.name }}</td>
+      <td>{{ failure.stage }}</td>
+      <td>{{ failure.error_type or "-" }}</td>
+      <td class="error-cell">{{ failure.error_message or "-" }}</td>
+      <td>{{ failure.failed_at }}</td>
+      <td>{% if failure.log_path %}<a href="/data/{{ failure.log_path.removeprefix('data/') }}" target="_blank">日志</a>{% else %}-{% endif %}</td>
+      <td>
+        {% if failure.resolved %}已处理{% else %}
+        <form action="/failures/{{ failure.id }}/resolved" method="post"><button>标记</button></form>
+        {% endif %}
+      </td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

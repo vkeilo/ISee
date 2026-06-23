@@ -1,0 +1,85 @@
+{
+  "source_url": "https://asean.org/legal-instruments/",
+  "title": "ASEAN Legal Instruments - ASEAN Main Portal",
+  "viewport": {
+    "width": 1440,
+    "height": 1200
+  },
+  "document": {
+    "width": 1581,
+    "height": 1742
+  },
+  "blocks": [
+    {
+      "block_key": "B01",
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1440.0,
+        "height": 626.83
+      },
+      "auto_label": "possible_news_list",
+      "dom_candidates": [
+        "div.elementor-section-wrap"
+      ],
+      "monitorability_score": 0.637,
+      "confidence": 0.95,
+      "sample_text": "ASEAN Secretariat News Statements Events Chairmanship Advanced search ABOUT ASEAN WHAT WE DO WHO WE WORK WITH OUR COMMUNITIES SITEMAP Legal Instruments",
+      "link_count": 161
+    },
+    {
+      "block_key": "B02",
+      "bbox": {
+        "x": 0.0,
+        "y": 626.83,
+        "width": 1440.0,
+        "height": 840.56
+      },
+      "auto_label": "link_list_or_content_block",
+      "dom_candidates": [
+        "article#post-177390"
+      ],
+      "monitorability_score": 0.482,
+      "confidence": 0.932,
+      "sample_text": "Search ASEAN Legal Instruments 1 Legal Instruments Between ASEAN and External Parties . APSC ASEAN Political-Security Community AEC ASEAN Economic Community ASC",
+      "link_count": 10
+    },
+    {
+      "block_key": "B03",
+      "bbox": {
+        "x": 0.0,
+        "y": 1467.39,
+        "width": 1440.0,
+        "height": 197.48
+      },
+      "auto_label": "link_list_or_content_block",
+      "dom_candidates": [
+        "section.elementor-section.elementor-top-section.elementor-element"
+      ],
+      "monitorability_score": 0.439,
+      "confidence": 0.889,
+      "sample_text": "The ASEAN Secretariat 70A Jalan Sisingamangaraja Jakarta 12110 P: (+6221)7262991, 7243372 F: (+6221)7398234, 7243504 M: public@asean.org Follow Us Twitter Faceb",
+      "link_count": 8
+    },
+    {
+      "block_key": "B04",
+      "bbox": {
+        "x": 0.0,
+        "y": 1664.88,
+        "width": 1440.0,
+        "height": 57.09
+      },
+      "auto_label": "footer",
+      "dom_candidates": [
+        "footer.elementor-section.elementor-top-section.elementor-element"
+      ],
+      "monitorability_score": 0.262,
+      "confidence": 0.712,
+      "sample_text": "© 2026 ASEAN Secretariat. Allrights Reserved.",
+      "link_count": 0
+    }
+  ],
+  "portal_id": 16,
+  "portal_key": "asean_org_2",
+  "captured_at": "2026-06-23T14:56:12+08:00"
+}

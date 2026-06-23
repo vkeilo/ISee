@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="panel">
+  <h1>标注：{{ portal.name }}</h1>
+  <p class="muted">{{ portal.url }}</p>
+  <div class="actions">
+    <form action="/registration/{{ portal.id }}/capture" method="post"><button>重新截图/分块</button></form>
+    <a class="button" href="/portals">返回</a>
+  </div>
+</section>
+
+{% if not screenshot_url or not raw.blocks %}
+<div class="empty">还没有可标注的截图和 blocks，请先注册。</div>
+{% else %}
+<div class="annotator" data-portal-id="{{ portal.id }}">
+  <div class="screenshot-wrap">
+    <img id="screenshot" src="{{ screenshot_url }}" alt="screenshot">
+    <svg id="overlay"></svg>
+  </div>
+  <aside class="priority-panel">
+    {% for p, label in [("P1","P1 核心信息"),("P2","P2 重要展示"),("P3","P3 辅助信息"),("Ignore","Ignore 不监控")] %}
+      <section class="dropzone" data-priority="{{ p }}">
+        <h2>{{ label }}</h2>
+        <div class="drop-list"></div>
+      </section>
+    {% endfor %}
+    <button id="save-annotation">保存标注</button>
+    <a class="button wide" href="/portals/{{ portal.id }}/confirm">进入确认</a>
+  </aside>
+</div>
+<script>
+  window.ISEE_BLOCKS = {{ raw.blocks | tojson }};
+</script>
+<script src="/static/annotate.js"></script>
+{% endif %}
+{% endblock %}

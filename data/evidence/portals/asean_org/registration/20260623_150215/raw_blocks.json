@@ -1,0 +1,425 @@
+{
+  "source_url": "https://asean.org/",
+  "title": "Homepage - ASEAN Main Portal",
+  "viewport": {
+    "width": 1440,
+    "height": 1200
+  },
+  "document": {
+    "width": 1440,
+    "height": 5358
+  },
+  "blocks": [
+    {
+      "block_key": "B01",
+      "bbox": {
+        "x": 150.0,
+        "y": 0.0,
+        "width": 1140.0,
+        "height": 96.83
+      },
+      "auto_label": "possible_news_list",
+      "dom_candidates": [
+        "section.elementor-section.elementor-inner-section.elementor-element"
+      ],
+      "monitorability_score": 0.871,
+      "confidence": 0.95,
+      "sample_text": "ASEAN Secretariat News Statements Events Chairmanship Advanced search For more documents, click here",
+      "link_count": 93
+    },
+    {
+      "block_key": "B02",
+      "bbox": {
+        "x": 0.0,
+        "y": 112.83,
+        "width": 1440.0,
+        "height": 50.0
+      },
+      "auto_label": "link_list_or_content_block",
+      "dom_candidates": [
+        "section.elementor-section.elementor-top-section.elementor-element"
+      ],
+      "monitorability_score": 0.615,
+      "confidence": 0.95,
+      "sample_text": "ABOUT ASEAN WHAT WE DO WHO WE WORK WITH OUR COMMUNITIES SITEMAP",
+      "link_count": 70
+    },
+    {
+      "block_key": "B03",
+      "bbox": {
+        "x": 0.0,
+        "y": 170.83,
+        "width": 1440.0,
+        "height": 400.0
+      },
+      "auto_label": "banner_or_carousel",
+      "dom_candidates": [
+        "div#bdpp-post-slider-wrap-1"
+      ],
+      "monitorability_score": 0.862,
+      "confidence": 0.95,
+      "sample_text": "Secretary-General of ASEAN meets with Under-Secretary-General of the United Nations and Executive Secretary of the United Nations Economic and Social Commission",
+      "link_count": 40
+    },
+    {
+      "block_key": "B04",
+      "bbox": {
+        "x": 531.39,
+        "y": 170.83,
+        "width": 1440.0,
+        "height": 400.0
+      },
+      "auto_label": "banner_or_carousel",
+      "dom_candidates": [
+        "div.bdpp-post-slider-content.bdpp-clearfix"
+      ],
+      "monitorability_score": 0.33,
+      "confidence": 0.78,
+      "sample_text": "Secretary-General of ASEAN delivers remarks at the Opening Ceremony of the 2026 Aus4ASEAN Alumni Dialogue June 23, 2026 Secretary-General of ASEAN, Dr. Kao Kim ",
+      "link_count": 2
+    },
+    {
+      "block_key": "B05",
+      "bbox": {
+        "x": 1976.39,
+        "y": 170.83,
+        "width": 1440.0,
+        "height": 400.0
+      },
+      "auto_label": "banner_or_carousel",
+      "dom_candidates": [
+        "div.bdpp-post-slider-content.bdpp-clearfix"
+      ],
+      "monitorability_score": 0.328,
+      "confidence": 0.778,
+      "sample_text": "Secretary-General of ASEAN delivers remarks at the 19th ERIA Governing Board Meeting in Jakarta June 23, 2026 Secretary-General of ASEAN, Dr. Kao Kim Hourn, tod",
+      "link_count": 2
+    },
+    {
+      "block_key": "B06",
+      "bbox": {
+        "x": 3421.39,
+        "y": 170.83,
+        "width": 1440.0,
+        "height": 400.0
+      },
+      "auto_label": "banner_or_carousel",
+      "dom_candidates": [
+        "div.bdpp-post-slider-content.bdpp-clearfix"
+      ],
+      "monitorability_score": 0.328,
+      "confidence": 0.778,
+      "sample_text": "Secretary-General of ASEAN meets virtually with President of Ramon Magsaysay Award Foundation (RMAF) June 22, 2026 Secretary-General of ASEAN, Dr. Kao Kim Hourn",
+      "link_count": 2
+    },
+    {
+      "block_key": "B07",
+      "bbox": {
+        "x": 4866.39,
+        "y": 170.83,
+        "width": 1440.0,
+        "height": 400.0
+      },
+      "auto_label": "banner_or_carousel",
+      "dom_candidates": [
+        "div.bdpp-post-slider-content.bdpp-clearfix"
+      ],
+      "monitorability_score": 0.324,
+      "confidence": 0.774,
+      "sample_text": "Secretary-General of ASEAN Meets with the US Ambassador to ASEAN over lunch June 22, 2026 Secretary-General of ASEAN Dr. Kao Kim Hourn, today met with H.E. Kevi",
+      "link_count": 2
+    },
+    {
+      "block_key": "B08",
+      "bbox": {
+        "x": 6311.39,
+        "y": 170.83,
+        "width": 1440.0,
+        "height": 400.0
+      },
+      "auto_label": "banner_or_carousel",
+      "dom_candidates": [
+        "div.bdpp-post-slider-content.bdpp-clearfix"
+      ],
+      "monitorability_score": 0.346,
+      "confidence": 0.796,
+      "sample_text": "Secretary-General of ASEAN meets with Under-Secretary-General of the United Nations and Executive Secretary of the United Nations Economic and Social Commission",
+      "link_count": 2
+    },
+    {
+      "block_key": "B09",
+      "bbox": {
+        "x": 9201.39,
+        "y": 170.83,
+        "width": 1440.0,
+        "height": 400.0
+      },
+      "auto_label": "banner_or_carousel",
+      "dom_candidates": [
+        "div.bdpp-post-slider-content.bdpp-clearfix"
+      ],
+      "monitorability_score": 0.337,
+      "confidence": 0.787,
+      "sample_text": "Deputy Secretary-General of ASEAN for ASEAN Socio-Cultural Community receives Courtesy Call from the Ambassador of New Zealand to ASEAN June 19, 2026 H.E. San L",
+      "link_count": 2
+    },
+    {
+      "block_key": "B10",
+      "bbox": {
+        "x": 10646.39,
+        "y": 170.83,
+        "width": 1440.0,
+        "height": 400.0
+      },
+      "auto_label": "banner_or_carousel",
+      "dom_candidates": [
+        "div.bdpp-post-slider-content.bdpp-clearfix"
+      ],
+      "monitorability_score": 0.33,
+      "confidence": 0.78,
+      "sample_text": "Comprehensive Plan of Action to Implement ASEAN-Russian Federation Strategic Partnership (2026-2030) June 18, 2026 This Comprehensive Plan of Action (CPA) build",
+      "link_count": 2
+    },
+    {
+      "block_key": "B11",
+      "bbox": {
+        "x": 12091.39,
+        "y": 170.83,
+        "width": 1440.0,
+        "height": 400.0
+      },
+      "auto_label": "banner_or_carousel",
+      "dom_candidates": [
+        "div.bdpp-post-slider-content.bdpp-clearfix"
+      ],
+      "monitorability_score": 0.324,
+      "confidence": 0.774,
+      "sample_text": "Joint Statement of ASEAN and the Russian Federation on Cultural Cooperation June 18, 2026 We, the Member States of the Association of Southeast Asian Nations (A",
+      "link_count": 2
+    },
+    {
+      "block_key": "B12",
+      "bbox": {
+        "x": 13536.39,
+        "y": 170.83,
+        "width": 1440.0,
+        "height": 400.0
+      },
+      "auto_label": "banner_or_carousel",
+      "dom_candidates": [
+        "div.bdpp-post-slider-content.bdpp-clearfix"
+      ],
+      "monitorability_score": 0.324,
+      "confidence": 0.774,
+      "sample_text": "Ambassador of Sri Lanka to ASEAN Presents Credentials to Secretary-General of ASEAN June 23, 2026 JAKARTA, 23 June 2026 - Ambassador of the Democratic Socialist",
+      "link_count": 2
+    },
+    {
+      "block_key": "B13",
+      "bbox": {
+        "x": 14981.39,
+        "y": 170.83,
+        "width": 1440.0,
+        "height": 400.0
+      },
+      "auto_label": "banner_or_carousel",
+      "dom_candidates": [
+        "div.bdpp-post-slider-content.bdpp-clearfix"
+      ],
+      "monitorability_score": 0.33,
+      "confidence": 0.78,
+      "sample_text": "Secretary-General of ASEAN delivers remarks at the Opening Ceremony of the 2026 Aus4ASEAN Alumni Dialogue June 23, 2026 Secretary-General of ASEAN, Dr. Kao Kim ",
+      "link_count": 2
+    },
+    {
+      "block_key": "B14",
+      "bbox": {
+        "x": 16426.39,
+        "y": 170.83,
+        "width": 1440.0,
+        "height": 400.0
+      },
+      "auto_label": "banner_or_carousel",
+      "dom_candidates": [
+        "div.bdpp-post-slider-content.bdpp-clearfix"
+      ],
+      "monitorability_score": 0.328,
+      "confidence": 0.778,
+      "sample_text": "Secretary-General of ASEAN delivers remarks at the 19th ERIA Governing Board Meeting in Jakarta June 23, 2026 Secretary-General of ASEAN, Dr. Kao Kim Hourn, tod",
+      "link_count": 2
+    },
+    {
+      "block_key": "B15",
+      "bbox": {
+        "x": 17871.39,
+        "y": 170.83,
+        "width": 1440.0,
+        "height": 400.0
+      },
+      "auto_label": "banner_or_carousel",
+      "dom_candidates": [
+        "div.bdpp-post-slider-content.bdpp-clearfix"
+      ],
+      "monitorability_score": 0.328,
+      "confidence": 0.778,
+      "sample_text": "Secretary-General of ASEAN meets virtually with President of Ramon Magsaysay Award Foundation (RMAF) June 22, 2026 Secretary-General of ASEAN, Dr. Kao Kim Hourn",
+      "link_count": 2
+    },
+    {
+      "block_key": "B16",
+      "bbox": {
+        "x": 19316.39,
+        "y": 170.83,
+        "width": 1440.0,
+        "height": 400.0
+      },
+      "auto_label": "banner_or_carousel",
+      "dom_candidates": [
+        "div.bdpp-post-slider-content.bdpp-clearfix"
+      ],
+      "monitorability_score": 0.324,
+      "confidence": 0.774,
+      "sample_text": "Secretary-General of ASEAN Meets with the US Ambassador to ASEAN over lunch June 22, 2026 Secretary-General of ASEAN Dr. Kao Kim Hourn, today met with H.E. Kevi",
+      "link_count": 2
+    },
+    {
+      "block_key": "B17",
+      "bbox": {
+        "x": 0.0,
+        "y": 590.83,
+        "width": 1440.0,
+        "height": 83.39
+      },
+      "auto_label": "possible_news_list",
+      "dom_candidates": [
+        "section.elementor-section.elementor-top-section.elementor-element"
+      ],
+      "monitorability_score": 0.608,
+      "confidence": 0.95,
+      "sample_text": "In the News View All Statements View All Events View All Chairmanship View All ASEAN Prize View All",
+      "link_count": 5
+    },
+    {
+      "block_key": "B18",
+      "bbox": {
+        "x": 0.0,
+        "y": 674.22,
+        "width": 1440.0,
+        "height": 393.05
+      },
+      "auto_label": "link_list_or_content_block",
+      "dom_candidates": [
+        "section.elementor-section.elementor-top-section.elementor-element"
+      ],
+      "monitorability_score": 0.584,
+      "confidence": 0.95,
+      "sample_text": "Ambassador of Sri Lanka to ASEAN Presents Credentials to Secretary-General of ASEAN Secretary-General of ASEAN delivers remarks at the Opening Ceremony of the 2",
+      "link_count": 11
+    },
+    {
+      "block_key": "B19",
+      "bbox": {
+        "x": 0.0,
+        "y": 1294.25,
+        "width": 1440.0,
+        "height": 720.0
+      },
+      "auto_label": "link_list_or_content_block",
+      "dom_candidates": [
+        "section.elementor-section.elementor-top-section.elementor-element"
+      ],
+      "monitorability_score": 0.452,
+      "confidence": 0.902,
+      "sample_text": "To implement the vision, ASEAN strives to maintain peace and stability, integrate the markets, and leave no one behind, through the three Community pillars: The",
+      "link_count": 4
+    },
+    {
+      "block_key": "B20",
+      "bbox": {
+        "x": 0.0,
+        "y": 2014.25,
+        "width": 1440.0,
+        "height": 782.92
+      },
+      "auto_label": "content_block",
+      "dom_candidates": [
+        "section.elementor-section.elementor-top-section.elementor-element"
+      ],
+      "monitorability_score": 0.555,
+      "confidence": 0.95,
+      "sample_text": "ASEAN in Action Making regional cooperation work for everyone in the region My ASEAN The realisation of One ASEAN community starts and ends with the ASEAN peopl",
+      "link_count": 3
+    },
+    {
+      "block_key": "B21",
+      "bbox": {
+        "x": 0.0,
+        "y": 2797.17,
+        "width": 1440.0,
+        "height": 600.0
+      },
+      "auto_label": "link_list_or_content_block",
+      "dom_candidates": [
+        "section.elementor-section.elementor-top-section.elementor-element"
+      ],
+      "monitorability_score": 0.381,
+      "confidence": 0.831,
+      "sample_text": "Resources Resource Centre Legal Documents ASEAN Statistics Blogs & Podcasts Photos & Multimedia Useful Links",
+      "link_count": 6
+    },
+    {
+      "block_key": "B22",
+      "bbox": {
+        "x": 0.0,
+        "y": 3397.17,
+        "width": 1440.0,
+        "height": 600.0
+      },
+      "auto_label": "possible_publications",
+      "dom_candidates": [
+        "section.elementor-section.elementor-top-section.elementor-element"
+      ],
+      "monitorability_score": 0.845,
+      "confidence": 0.95,
+      "sample_text": "Topics Priority areas in ASEAN regional cooperation in addressing shared global challenges and ensuring equitable and sustainable development for all ASEAN Memb",
+      "link_count": 16
+    },
+    {
+      "block_key": "B23",
+      "bbox": {
+        "x": 0.0,
+        "y": 3997.17,
+        "width": 1440.0,
+        "height": 720.0
+      },
+      "auto_label": "content_block",
+      "dom_candidates": [
+        "section.elementor-section.elementor-top-section.elementor-element"
+      ],
+      "monitorability_score": 0.326,
+      "confidence": 0.776,
+      "sample_text": "Events & Meetings No event found! View Full Calendar Notional Calendar 2026 ASEAN Calendar 2026",
+      "link_count": 3
+    },
+    {
+      "block_key": "B24",
+      "bbox": {
+        "x": 160.0,
+        "y": 4727.17,
+        "width": 1120.0,
+        "height": 345.95
+      },
+      "auto_label": "link_list_or_content_block",
+      "dom_candidates": [
+        "section.elementor-section.elementor-inner-section.elementor-element"
+      ],
+      "monitorability_score": 0.554,
+      "confidence": 0.95,
+      "sample_text": "FOR BUSINESS ASEAN Access ASEAN SME Academy ASEAN Single Window Tariff Finder ASEAN Business Advisory Council (ABAC) ASEAN Solutions for Investments, Services a",
+      "link_count": 14
+    }
+  ],
+  "portal_id": 15,
+  "portal_key": "asean_org",
+  "captured_at": "2026-06-23T15:02:15+08:00"
+}

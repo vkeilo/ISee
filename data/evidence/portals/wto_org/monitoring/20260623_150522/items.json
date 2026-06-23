@@ -1,0 +1,2402 @@
+[
+  {
+    "item_key": "bc97634e58c10ee660542ecc67c9bd0f",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Menu",
+    "url": "https://www.wto.org/#menu",
+    "position": 1,
+    "raw_text": "Site search"
+  },
+  {
+    "item_key": "9c0d392054bfe834b9ce380165ecc751",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "What is the WTO?",
+    "url": "https://www.wto.org/english/thewto_e/whatis_e/whatis_e.htm",
+    "position": 2,
+    "raw_text": "What is the WTO?Who we areWhat we doWhat we stand forOverviewHistory of GATT/WTO"
+  },
+  {
+    "item_key": "dd66da5b0b41d8204cdab873c87e9706",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Who we are",
+    "url": "https://www.wto.org/english/thewto_e/whatis_e/who_we_are_e.htm",
+    "position": 3,
+    "raw_text": "Who we are"
+  },
+  {
+    "item_key": "d4f10cd9335dd48147af8cc398b8cc9c",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "What we do",
+    "url": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
+    "position": 4,
+    "raw_text": "What we do"
+  },
+  {
+    "item_key": "a01970ca6f45b5a98613f66ab571701b",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "What we stand for",
+    "url": "https://www.wto.org/english/thewto_e/whatis_e/what_stand_for_e.htm",
+    "position": 5,
+    "raw_text": "What we stand for"
+  },
+  {
+    "item_key": "4104894adc11062487d5bcfb754929f5",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Overview",
+    "url": "https://www.wto.org/english/thewto_e/whatis_e/wto_dg_stat_e.htm",
+    "position": 6,
+    "raw_text": "Overview"
+  },
+  {
+    "item_key": "c67b573f5c191b71ee900c6baf41f795",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "History of GATT/WTO",
+    "url": "https://www.wto.org/english/thewto_e/history_e/history_e.htm",
+    "position": 7,
+    "raw_text": "History of GATT/WTO"
+  },
+  {
+    "item_key": "53aedb0b845edebf3e12225658347047",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "WTO in brief",
+    "url": "https://www.wto.org/english/thewto_e/whatis_e/inbrief_e/inbr00_e.htm",
+    "position": 8,
+    "raw_text": "WTO in brief"
+  },
+  {
+    "item_key": "35a0d8499041537ce753bb6e38bccbaf",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Understanding the WTO",
+    "url": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/tif_e.htm",
+    "position": 9,
+    "raw_text": "Understanding the WTO"
+  },
+  {
+    "item_key": "0374dbaa518b7972abd05f4372ba1b40",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "10 things the WTO can do",
+    "url": "https://www.wto.org/english/thewto_e/whatis_e/10thi_e/10thi00_e.htm",
+    "position": 10,
+    "raw_text": "10 things the WTO can do"
+  },
+  {
+    "item_key": "95c61082c2b89f9617c6f00e946d2998",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Annual Report",
+    "url": "https://www.wto.org/english/res_e/reser_e/annual_report_e.htm",
+    "position": 11,
+    "raw_text": "Annual Report"
+  },
+  {
+    "item_key": "c325cc48b3264d581ad354337bd6696b",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "World Trade Report",
+    "url": "https://www.wto.org/english/res_e/reser_e/wtr_e.htm",
+    "position": 12,
+    "raw_text": "World Trade Report"
+  },
+  {
+    "item_key": "50e8064cb0e3868e92c1e8d76af9c9d1",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "World Trade Statistical Review",
+    "url": "https://www.wto.org/english/res_e/statis_e/wts_e.htm",
+    "position": 13,
+    "raw_text": "World Trade Statistical Review"
+  },
+  {
+    "item_key": "e58021e218601c95e87c10afe19ef419",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Organization chart",
+    "url": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/org2_e.htm",
+    "position": 14,
+    "raw_text": "Organization chart"
+  },
+  {
+    "item_key": "7a7a752c5cf7b81f6cc9ba175ff23f54",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Ministerial conferences",
+    "url": "https://www.wto.org/english/thewto_e/minist_e/minist_e.htm",
+    "position": 15,
+    "raw_text": "Ministerial conferences"
+  },
+  {
+    "item_key": "02114c5ba9d9a83861844de86d7371bd",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "General Council",
+    "url": "https://www.wto.org/english/thewto_e/gcounc_e/gcounc_e.htm",
+    "position": 16,
+    "raw_text": "General Council"
+  },
+  {
+    "item_key": "ab5cc7d8a6e07e1b896852f1e5f82012",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Current chairs of WTO bodies",
+    "url": "https://www.wto.org/english/thewto_e/secre_e/current_chairs_e.htm",
+    "position": 17,
+    "raw_text": "Current chairs of WTO bodies"
+  },
+  {
+    "item_key": "73ec903e8211a7cfcdbd7ef2ae8a64d8",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "List of WTO bodies",
+    "url": "https://www.wto.org/english/thewto_e/bodies_divisions_e.htm",
+    "position": 18,
+    "raw_text": "List of WTO bodies"
+  },
+  {
+    "item_key": "68b9c3221adceddcd8e588820c85cfa1",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Members",
+    "url": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/org6_e.htm",
+    "position": 19,
+    "raw_text": "Members"
+  },
+  {
+    "item_key": "26b725659b2dd3820ae1984b1dc262db",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Observers",
+    "url": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/org6_e.htm#observer",
+    "position": 20,
+    "raw_text": "Observers"
+  },
+  {
+    "item_key": "d416ea5f8e286a524762214dc34cb372",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Accessions",
+    "url": "https://www.wto.org/english/thewto_e/acc_e/acc_e.htm",
+    "position": 21,
+    "raw_text": "Accessions"
+  },
+  {
+    "item_key": "49df211782367177c14fac67c8f32f45",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "GATT signatories",
+    "url": "https://www.wto.org/english/thewto_e/gattmem_e.htm",
+    "position": 22,
+    "raw_text": "GATT signatories"
+  },
+  {
+    "item_key": "efce1b98a3ffdfe94ad24b7fffc77760",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "WTO reform",
+    "url": "https://www.wto.org/english/tratop_e/reform_e/reform_e.htm",
+    "position": 23,
+    "raw_text": "WTO reform"
+  },
+  {
+    "item_key": "a29304456a351308ea7b766953b7ff2a",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Overview",
+    "url": "https://www.wto.org/english/thewto_e/secre_e/intro_e.htm",
+    "position": 24,
+    "raw_text": "Overview"
+  },
+  {
+    "item_key": "99149909d29e504963bc455b2959ae58",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Strategy 2030",
+    "url": "https://www.wto.org/english/thewto_e/secretariat_strategy2030_e.htm",
+    "position": 25,
+    "raw_text": "Strategy 2030"
+  },
+  {
+    "item_key": "d5017530c61022231a42a904531765b1",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Budget",
+    "url": "https://www.wto.org/english/thewto_e/secre_e/budget_e.htm",
+    "position": 26,
+    "raw_text": "Budget"
+  },
+  {
+    "item_key": "7381b0ce4f36d1a9f0b09ef6b92e21e8",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "CBFA",
+    "url": "https://www.wto.org/english/thewto_e/cbfa_e/cbfa_e.htm",
+    "position": 27,
+    "raw_text": "CBFA"
+  },
+  {
+    "item_key": "41afd9f84e68eba60c23764bec6a6a19",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Director-General",
+    "url": "https://www.wto.org/english/thewto_e/dg_e/dg_e.htm",
+    "position": 28,
+    "raw_text": "Director-General"
+  },
+  {
+    "item_key": "aaf26855e051ab41ca09b5139a040627",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Deputy Directors-General",
+    "url": "https://www.wto.org/english/thewto_e/dg_e/ddgs_e.htm",
+    "position": 29,
+    "raw_text": "Deputy Directors-General"
+  },
+  {
+    "item_key": "19afeb67d1934c2102dfc5fbd1e652f9",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "WTO building",
+    "url": "https://www.wto.org/english/thewto_e/cwr_e/cwr_e.htm",
+    "position": 30,
+    "raw_text": "WTO building"
+  },
+  {
+    "item_key": "4cda71357a339de444203c37e54cecbe",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Procurement opportunities",
+    "url": "https://www.wto.org/english/thewto_e/procurement_e/procurement_e.htm",
+    "position": 31,
+    "raw_text": "Procurement opportunities"
+  },
+  {
+    "item_key": "c5f360bac9e08638a7a11238f5dddd2a",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "WTO careers",
+    "url": "https://www.wto.org/english/thewto_e/vacan_e/vacan_e.htm",
+    "position": 32,
+    "raw_text": "WTO careersVacanciesInternshipsYoung Professionals Programme"
+  },
+  {
+    "item_key": "59e62dbcf23a96fff2b9a6145be1b31f",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Vacancies",
+    "url": "https://wto.wd103.myworkdayjobs.com/External",
+    "position": 33,
+    "raw_text": "Vacancies"
+  },
+  {
+    "item_key": "5ee41b700e247f49e005c1c6e7612cca",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Internships",
+    "url": "https://www.wto.org/english/thewto_e/vacan_e/iypp_e.htm",
+    "position": 34,
+    "raw_text": "Internships"
+  },
+  {
+    "item_key": "c2cc1801d2309ee5b2452583cd4e5524",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Young Professionals Programme",
+    "url": "https://www.wto.org/english/thewto_e/vacan_e/ypp_e.htm",
+    "position": 35,
+    "raw_text": "Young Professionals Programme"
+  },
+  {
+    "item_key": "82c81c0ba5c540ba88ec8fd37985b8f3",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "WTO and other organizations",
+    "url": "https://www.wto.org/english/thewto_e/coher_e/coher_e.htm",
+    "position": 36,
+    "raw_text": "WTO and other organizationsSustainable Development Goals (SDGs)"
+  },
+  {
+    "item_key": "8fcb22bb8a688e4918ad17d572cda6ea",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Sustainable Development Goals (SDGs)",
+    "url": "https://www.wto.org/english/thewto_e/coher_e/sdgs_e/sdgs_e.htm",
+    "position": 37,
+    "raw_text": "Sustainable Development Goals (SDGs)"
+  },
+  {
+    "item_key": "3b7acf8a80bc199d565eb2e207ae67d9",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "News",
+    "url": "https://www.wto.org/english/news_e/news_e.htm",
+    "position": 38,
+    "raw_text": "NewsCurrent newsArchivesRSS news feedsMedia newsroom for journalists"
+  },
+  {
+    "item_key": "8a6c32258971e3ec3044082743d87112",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Current news",
+    "url": "https://www.wto.org/english/news_e/news_e.htm",
+    "position": 39,
+    "raw_text": "Current news"
+  },
+  {
+    "item_key": "553c50fb7372c7fc506964fbb713e3ff",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Archives",
+    "url": "https://www.wto.org/english/news_e/news_e.htm#archives",
+    "position": 40,
+    "raw_text": "Archives"
+  },
+  {
+    "item_key": "0a54454f0264ad74e1dde41652909acb",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "RSS news feeds",
+    "url": "https://www.wto.org/english/res_e/webcas_e/rss_e.htm",
+    "position": 41,
+    "raw_text": "RSS news feeds"
+  },
+  {
+    "item_key": "50a2b1ea4459ed976f2d75380831b4ff",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Media newsroom for journalists",
+    "url": "https://www.wto.org/english/forums_e/media_e/xmedia_e/xmedia_e.htm",
+    "position": 42,
+    "raw_text": "Media newsroom for journalists"
+  },
+  {
+    "item_key": "d78db55be56e6d27236d366f69faf3cb",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "WTO meetings",
+    "url": "https://www.wto.org/english/news_e/events_e/events_calendar_view_e.htm",
+    "position": 43,
+    "raw_text": "WTO meetingsMeetings/Events calendarSubscribe to WTO meetingsMinisterial Conferences"
+  },
+  {
+    "item_key": "fa892907a2a7a5917af3b2e45f34b590",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Meetings/Events calendar",
+    "url": "https://www.wto.org/english/news_e/events_e/events_calendar_view_e.htm",
+    "position": 44,
+    "raw_text": "Meetings/Events calendar"
+  },
+  {
+    "item_key": "ea91b56ecb4b0c6f53dbd1afd04a1346",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Subscribe to WTO meetings",
+    "url": "https://www.wto.org/english/news_e/events_e/events_subscription_e.htm",
+    "position": 45,
+    "raw_text": "Subscribe to WTO meetings"
+  },
+  {
+    "item_key": "698129a9a14f4925c62931b5409f96f6",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Events",
+    "url": "https://www.wto.org/english/news_e/events_e/events_calendar_view_e.htm",
+    "position": 47,
+    "raw_text": "EventsPublic ForumOpen Day"
+  },
+  {
+    "item_key": "a37b70327370aed09ee4d06f6ec765ad",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Public Forum",
+    "url": "https://www.wto.org/english/forums_e/public_forum_e/public_forum_e.htm",
+    "position": 48,
+    "raw_text": "Public Forum"
+  },
+  {
+    "item_key": "638c8bf456823f8bbdba97fc2820b973",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Open Day",
+    "url": "https://www.wto.org/english/forums_e/open_day_e/open_day_e.htm",
+    "position": 49,
+    "raw_text": "Open Day"
+  },
+  {
+    "item_key": "dd3beb7fd8394d4358c8f244b93dd570",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Agriculture",
+    "url": "https://www.wto.org/english/tratop_e/agric_e/agric_e.htm",
+    "position": 50,
+    "raw_text": "Agriculture"
+  },
+  {
+    "item_key": "20e6fbc5adb44db7708efba28c994fd7",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Agriculture negotiations",
+    "url": "https://www.wto.org/english/tratop_e/agric_e/negoti_e.htm",
+    "position": 51,
+    "raw_text": "Agriculture negotiations"
+  },
+  {
+    "item_key": "84b1111905afa7410d95c998a9369bb8",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Cotton",
+    "url": "https://www.wto.org/english/tratop_e/agric_e/cotton_e.htm",
+    "position": 52,
+    "raw_text": "Cotton"
+  },
+  {
+    "item_key": "9f6df4a7f9fb91f2d5513c4a6a308593",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Anti-dumping",
+    "url": "https://www.wto.org/english/tratop_e/adp_e/adp_e.htm",
+    "position": 53,
+    "raw_text": "Anti-dumping"
+  },
+  {
+    "item_key": "214b068427da03d9f44f24e341e28b69",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Trade Remedies Data Portal",
+    "url": "https://trade-remedies.wto.org/",
+    "position": 54,
+    "raw_text": "Trade Remedies Data Portal"
+  },
+  {
+    "item_key": "0bd6a2992dcc5f0f8ee4597b806ca8b6",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Balance of payments",
+    "url": "https://www.wto.org/english/tratop_e/bop_e/bop_e.htm",
+    "position": 55,
+    "raw_text": "Balance of payments"
+  },
+  {
+    "item_key": "321d380356fedcaf543896d39e6f6f41",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Customs valuation",
+    "url": "https://www.wto.org/english/tratop_e/cusval_e/cusval_e.htm",
+    "position": 56,
+    "raw_text": "Customs valuation"
+  },
+  {
+    "item_key": "8d12d1b7e186b7fcad32a9791d39840e",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Fisheries subsidies",
+    "url": "https://www.wto.org/english/tratop_e/rulesneg_e/fish_e/fish_e.htm",
+    "position": 57,
+    "raw_text": "Fisheries subsidies"
+  },
+  {
+    "item_key": "63da5e9308ebe0893cbf191054d7c002",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Goods Council",
+    "url": "https://www.wto.org/english/tratop_e/gatt_e/gatt_e.htm",
+    "position": 58,
+    "raw_text": "Goods Council"
+  },
+  {
+    "item_key": "30c651e124784c0157160ed0134749b4",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Goods schedules",
+    "url": "https://www.wto.org/english/tratop_e/schedules_e/goods_schedules_e.htm",
+    "position": 59,
+    "raw_text": "Goods schedules"
+  },
+  {
+    "item_key": "48d6da544e3c505794f052d36597b645",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Import licensing",
+    "url": "https://www.wto.org/english/tratop_e/implic_e/implic_e.htm",
+    "position": 60,
+    "raw_text": "Import licensing"
+  },
+  {
+    "item_key": "20624488a420c0502f7e636fcaf2cc09",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Information TechnologyAgreement",
+    "url": "https://www.wto.org/english/tratop_e/inftec_e/inftec_e.htm",
+    "position": 61,
+    "raw_text": "Information TechnologyAgreement"
+  },
+  {
+    "item_key": "99927d50111c48efc67767b2c6955719",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Market access for goods",
+    "url": "https://www.wto.org/english/tratop_e/markacc_e/markacc_e.htm",
+    "position": 62,
+    "raw_text": "Market access for goods"
+  },
+  {
+    "item_key": "cbbdcfd3688e9598d358ebfe087e5a84",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Market access negotiations",
+    "url": "https://www.wto.org/english/tratop_e/markacc_e/markacc_negoti_e.htm",
+    "position": 63,
+    "raw_text": "Market access negotiations"
+  },
+  {
+    "item_key": "1122faaaed61fd1b710f097fb573ab04",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Quantitative restrictions",
+    "url": "https://www.wto.org/english/tratop_e/markacc_e/qr_e.htm",
+    "position": 64,
+    "raw_text": "Quantitative restrictions"
+  },
+  {
+    "item_key": "73c8760471b6106cae7e0d4eac337c0d",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Non-tariff measures",
+    "url": "https://www.wto.org/english/res_e/statis_e/itip_e.htm",
+    "position": 65,
+    "raw_text": "Non-tariff measures"
+  },
+  {
+    "item_key": "8602c927acfc4308b892703f80cffb6a",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Pharma Agreement",
+    "url": "https://www.wto.org/english/tratop_e/pharma_ag_e/pharma_agreement_e.htm",
+    "position": 66,
+    "raw_text": "Pharma Agreement"
+  },
+  {
+    "item_key": "67a843f109ba9d8dcf9e42e10c8d3ccb",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Preshipment Inspection",
+    "url": "https://www.wto.org/english/tratop_e/preship_e/preship_e.htm",
+    "position": 67,
+    "raw_text": "Preshipment Inspection"
+  },
+  {
+    "item_key": "aa09c493575a40276e5877b0c71c5f0a",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Rules of origin",
+    "url": "https://www.wto.org/english/tratop_e/roi_e/roi_e.htm",
+    "position": 68,
+    "raw_text": "Rules of origin"
+  },
+  {
+    "item_key": "f798962c13ef0671abea0b959b492092",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Safeguard measures",
+    "url": "https://www.wto.org/english/tratop_e/safeg_e/safeg_e.htm",
+    "position": 69,
+    "raw_text": "Safeguard measures"
+  },
+  {
+    "item_key": "83414ef4a796679a457ed39b445544a2",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Sanitary & phytosanitary measures",
+    "url": "https://www.wto.org/english/tratop_e/sps_e/sps_e.htm",
+    "position": 70,
+    "raw_text": "Sanitary & phytosanitary measures"
+  },
+  {
+    "item_key": "1d67a280fb29993b399c9b87e66b5f52",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "State trading enterprises",
+    "url": "https://www.wto.org/english/tratop_e/statra_e/statra_e.htm",
+    "position": 71,
+    "raw_text": "State trading enterprises"
+  },
+  {
+    "item_key": "bd4c3ae2c770a1d3431402a1e70c0e96",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Subsidies & countervailing measures",
+    "url": "https://www.wto.org/english/tratop_e/scm_e/scm_e.htm",
+    "position": 72,
+    "raw_text": "Subsidies & countervailing measures"
+  },
+  {
+    "item_key": "0ff39b3c5b16d0949e7d7684552b3a9f",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Tariffs",
+    "url": "https://www.wto.org/english/tratop_e/tariffs_e/tariffs_e.htm",
+    "position": 73,
+    "raw_text": "Tariffs"
+  },
+  {
+    "item_key": "73a95f26edb8d024cdea19db17c4c560",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Technical barriers to trade",
+    "url": "https://www.wto.org/english/tratop_e/tbt_e/tbt_e.htm",
+    "position": 74,
+    "raw_text": "Technical barriers to trade"
+  },
+  {
+    "item_key": "4b37941f101dbb7d7febb2e108606f30",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Textiles",
+    "url": "https://www.wto.org/english/tratop_e/texti_e/texti_e.htm",
+    "position": 75,
+    "raw_text": "Textiles"
+  },
+  {
+    "item_key": "a2107b7925e4de7eb4ef895c8a332605",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Trade facilitation",
+    "url": "https://www.wto.org/english/tratop_e/tradfa_e/tradfa_e.htm",
+    "position": 76,
+    "raw_text": "Trade facilitation"
+  },
+  {
+    "item_key": "d38446e5ca0b1fe62899fdd1d895260a",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Trade-Related Investment Measures (TRIMs)",
+    "url": "https://www.wto.org/english/tratop_e/invest_e/trims_e.htm",
+    "position": 77,
+    "raw_text": "Trade-Related Investment Measures (TRIMs)"
+  },
+  {
+    "item_key": "692a4b0468a6665f43d249b140d44dc6",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Services",
+    "url": "https://www.wto.org/english/tratop_e/serv_e/serv_e.htm",
+    "position": 78,
+    "raw_text": "ServicesServices negotiationsServices schedulesI-TIP servicesTS4D platform"
+  },
+  {
+    "item_key": "aaf9e40e0a16919a98ef794dafff9c0c",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Services negotiations",
+    "url": "https://www.wto.org/english/tratop_e/serv_e/s_negs_e.htm",
+    "position": 79,
+    "raw_text": "Services negotiations"
+  },
+  {
+    "item_key": "a5a8716b83e1720a47412ea0bc1b85cc",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Services schedules",
+    "url": "https://www.wto.org/english/tratop_e/serv_e/serv_commitments_e.htm",
+    "position": 80,
+    "raw_text": "Services schedules"
+  },
+  {
+    "item_key": "ea97fae806e35884d2a55eb6dc0bcc14",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "I-TIP services",
+    "url": "https://itip-services-worldbank.wto.org/",
+    "position": 81,
+    "raw_text": "I-TIP services"
+  },
+  {
+    "item_key": "5c7a09391046b00aec7205d2274225a9",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "TS4D platform",
+    "url": "https://www.wto.org/english/tratop_e/ts4d_e/ts4d_e.htm",
+    "position": 82,
+    "raw_text": "TS4D platform"
+  },
+  {
+    "item_key": "764beab3cc2b6dcbc3469ce9928e72f2",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Intellectual property",
+    "url": "https://www.wto.org/english/tratop_e/trips_e/trips_e.htm",
+    "position": 83,
+    "raw_text": "Intellectual propertySpecific TRIPS issues"
+  },
+  {
+    "item_key": "170f24a59d8ea5adc5c0078d83f4f5ed",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Specific TRIPS issues",
+    "url": "https://www.wto.org/english/tratop_e/trips_e/trips_e.htm#Topics",
+    "position": 84,
+    "raw_text": "Specific TRIPS issues"
+  },
+  {
+    "item_key": "404717caa3ba7573fa0f0ff0b7243a59",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Dispute settlement",
+    "url": "https://www.wto.org/english/tratop_e/dispu_e/dispu_e.htm",
+    "position": 85,
+    "raw_text": "Dispute settlementDisputes chronologicallyDisputes by country/territoryDisputes by agreementDisputes by subjectFind disputes casesDispute Settlement BodyAppellate Body"
+  },
+  {
+    "item_key": "839bce28f7985ab45b981e6176140afc",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Disputes chronologically",
+    "url": "https://www.wto.org/english/tratop_e/dispu_e/dispu_status_e.htm",
+    "position": 86,
+    "raw_text": "Disputes chronologically"
+  },
+  {
+    "item_key": "ee666b2b6c6679d7ef30900a973a8e1c",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Disputes by country/territory",
+    "url": "https://www.wto.org/english/tratop_e/dispu_e/dispu_by_country_e.htm",
+    "position": 87,
+    "raw_text": "Disputes by country/territory"
+  },
+  {
+    "item_key": "d65ba1e1a083aff33f5a3c379fda64e1",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Disputes by agreement",
+    "url": "https://www.wto.org/english/tratop_e/dispu_e/dispu_agreements_index_e.htm",
+    "position": 88,
+    "raw_text": "Disputes by agreement"
+  },
+  {
+    "item_key": "b65aaa9cad818e75e7099d9addbf0a3d",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Disputes by subject",
+    "url": "https://www.wto.org/english/tratop_e/dispu_e/dispu_subjects_index_e.htm",
+    "position": 89,
+    "raw_text": "Disputes by subject"
+  },
+  {
+    "item_key": "cbca3e9fbe23f5db9687d90484cdbc60",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Find disputes cases",
+    "url": "https://www.wto.org/english/tratop_e/dispu_e/find_dispu_cases_e.htm",
+    "position": 90,
+    "raw_text": "Find disputes cases"
+  },
+  {
+    "item_key": "b9700e8a4c630f8d8793187788a001cd",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Dispute Settlement Body",
+    "url": "https://www.wto.org/english/tratop_e/dispu_e/dispu_body_e.htm",
+    "position": 91,
+    "raw_text": "Dispute Settlement Body"
+  },
+  {
+    "item_key": "bb2f5afd53046d26140899295f61a804",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Appellate Body",
+    "url": "https://www.wto.org/english/tratop_e/dispu_e/appellate_body_e.htm",
+    "position": 92,
+    "raw_text": "Appellate Body"
+  },
+  {
+    "item_key": "145a724e6cfa656813c3022cdbf40b4a",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Regional trade agreements",
+    "url": "https://www.wto.org/english/tratop_e/region_e/region_e.htm",
+    "position": 93,
+    "raw_text": "Regional trade agreementsTransparency MechanismRTA Database"
+  },
+  {
+    "item_key": "4db7f18608a22127013b3ac52f05e929",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Transparency Mechanism",
+    "url": "https://www.wto.org/english/tratop_e/region_e/trans_mecha_e.htm",
+    "position": 94,
+    "raw_text": "Transparency Mechanism"
+  },
+  {
+    "item_key": "4597a9c986fffb548c6dd0ba519427bd",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "RTA Database",
+    "url": "http://rtais.wto.org/?lang=1",
+    "position": 95,
+    "raw_text": "RTA Database"
+  },
+  {
+    "item_key": "54cbf9afa072f70274f1fa211bec56bc",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Doha Development Agenda",
+    "url": "https://www.wto.org/english/tratop_e/dda_e/dda_e.htm",
+    "position": 96,
+    "raw_text": "Doha Development AgendaSubjects treatedTrade Negotiations CommitteeGroups in the negotiations"
+  },
+  {
+    "item_key": "d9c2975540038314dea5dc1069cf9f53",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Subjects treated",
+    "url": "https://www.wto.org/english/tratop_e/dda_e/dohasubjects_e.htm",
+    "position": 97,
+    "raw_text": "Subjects treated"
+  },
+  {
+    "item_key": "7957e78419a9a685cd94ea0aa4bf9af4",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Trade Negotiations Committee",
+    "url": "https://www.wto.org/english/tratop_e/dda_e/tnc_e.htm",
+    "position": 98,
+    "raw_text": "Trade Negotiations Committee"
+  },
+  {
+    "item_key": "f2d45f34c14a2dd97fc58e846f6c302a",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Groups in the negotiations",
+    "url": "https://www.wto.org/english/tratop_e/dda_e/negotiating_groups_e.htm",
+    "position": 99,
+    "raw_text": "Groups in the negotiations"
+  },
+  {
+    "item_key": "32035e20d628947bcf1421a85b466173",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "COVID-19 and world trade",
+    "url": "https://www.wto.org/english/tratop_e/covid19_e/covid19_e.htm",
+    "position": 100,
+    "raw_text": "COVID-19 and world trade"
+  },
+  {
+    "item_key": "05ae322ba19b110068c41266db9d08f7",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Building trade capacity",
+    "url": "https://www.wto.org/english/tratop_e/devel_e/build_tr_capa_e.htm",
+    "position": 101,
+    "raw_text": "Building trade capacityDevelopmentAid for TradeEnhanced Integrated FrameworkStandards and Trade Development Facility (STDF)Technical assistance and trainingE-Learning websiteTrade Facilitation Agreement Facility"
+  },
+  {
+    "item_key": "1c9190e85613b7282de9217ba388e83f",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Development",
+    "url": "https://www.wto.org/english/tratop_e/devel_e/devel_e.htm",
+    "position": 102,
+    "raw_text": "Development"
+  },
+  {
+    "item_key": "7a9129669a35114fbe0efad34f4dfe79",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Aid for Trade",
+    "url": "https://www.wto.org/english/tratop_e/devel_e/a4t_e/aid4trade_e.htm",
+    "position": 103,
+    "raw_text": "Aid for Trade"
+  },
+  {
+    "item_key": "fb60d528a7c3ab6985c3f57fd270bcbb",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Enhanced Integrated Framework",
+    "url": "https://www.wto.org/english/tratop_e/devel_e/teccop_e/if_e.htm",
+    "position": 104,
+    "raw_text": "Enhanced Integrated Framework"
+  },
+  {
+    "item_key": "be09363f6b993dd0c7969513cb74b0a5",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Standards and Trade Development Facility (STDF)",
+    "url": "http://www.standardsfacility.org/",
+    "position": 105,
+    "raw_text": "Standards and Trade Development Facility (STDF)"
+  },
+  {
+    "item_key": "bd1c7690910852c3b2d5d0c96741480a",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Technical assistance and training",
+    "url": "https://www.wto.org/english/tratop_e/devel_e/teccop_e/tct_e.htm",
+    "position": 106,
+    "raw_text": "Technical assistance and training"
+  },
+  {
+    "item_key": "ee1802b5bc5ecdf552406d08b9b6d4cf",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "E-Learning website",
+    "url": "https://www.learning.wto.org/",
+    "position": 107,
+    "raw_text": "E-Learning website"
+  },
+  {
+    "item_key": "8824717cd77edd303ea24e56eae96fef",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Trade Facilitation Agreement Facility",
+    "url": "http://www.tfafacility.org/",
+    "position": 108,
+    "raw_text": "Trade Facilitation Agreement Facility"
+  },
+  {
+    "item_key": "4097ff32b512747d8967510bc5a02f75",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Trade monitoring reports",
+    "url": "https://www.wto.org/english/tratop_e/tpr_e/trade_monitoring_e.htm",
+    "position": 109,
+    "raw_text": "Trade monitoring reports"
+  },
+  {
+    "item_key": "b56ba3f55e47f4cdcbdb17cb9ca34c77",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Trade policy reviews",
+    "url": "https://www.wto.org/english/tratop_e/tpr_e/tpr_e.htm",
+    "position": 110,
+    "raw_text": "Trade policy reviews"
+  },
+  {
+    "item_key": "8a62f8eef551705763435d7151f0300a",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Civil aircraft",
+    "url": "https://www.wto.org/english/tratop_e/civair_e/civair_e.htm",
+    "position": 111,
+    "raw_text": "Civil aircraft"
+  },
+  {
+    "item_key": "a5d12c75aa4cadf46b76552dcd116e24",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Competition policy",
+    "url": "https://www.wto.org/english/tratop_e/comp_e/comp_e.htm",
+    "position": 112,
+    "raw_text": "Competition policy"
+  },
+  {
+    "item_key": "46d2dc5d2b92d139f97a26a321818ac5",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Electronic Commerce and Digital technologies",
+    "url": "https://www.wto.org/english/tratop_e/ecom_e/ecom_e.htm",
+    "position": 113,
+    "raw_text": "Electronic Commerce and Digital technologies"
+  },
+  {
+    "item_key": "2118ad4b08d160e508ad2ebb9d4b8094",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Environment",
+    "url": "https://www.wto.org/english/tratop_e/envir_e/envir_e.htm",
+    "position": 114,
+    "raw_text": "Environment"
+  },
+  {
+    "item_key": "eef371f63bb2b709e1b97c2fdb6f15b0",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Environmental Database",
+    "url": "https://edb.wto.org/",
+    "position": 115,
+    "raw_text": "Environmental Database"
+  },
+  {
+    "item_key": "4bf6374c0356873b5e383df4ef8c01d6",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Climate change",
+    "url": "https://www.wto.org/english/tratop_e/envir_e/climate_intro_e.htm",
+    "position": 116,
+    "raw_text": "Climate change"
+  },
+  {
+    "item_key": "1bbe15f501caf257d499ff8b7af53e44",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Plastics pollution and environmentally sustainable plastics trade",
+    "url": "https://www.wto.org/english/tratop_e/ppesp_e/ppesp_e.htm",
+    "position": 117,
+    "raw_text": "Plastics pollution and environmentally sustainable plastics trade"
+  },
+  {
+    "item_key": "d52404494ed658deb2ecacbe00f80add",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Trade and environmental sustainability",
+    "url": "https://www.wto.org/english/tratop_e/tessd_e/tessd_e.htm",
+    "position": 118,
+    "raw_text": "Trade and environmental sustainability"
+  },
+  {
+    "item_key": "17596298036810f9aa55e527963e8425",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Fossil fuel subsidy reform",
+    "url": "https://www.wto.org/english/tratop_e/envir_e/fossil_fuel_e.htm",
+    "position": 119,
+    "raw_text": "Fossil fuel subsidy reform"
+  },
+  {
+    "item_key": "31963c2352521b377bf81d67633b51b1",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Government procurement",
+    "url": "https://www.wto.org/english/tratop_e/gproc_e/gproc_e.htm",
+    "position": 120,
+    "raw_text": "Government procurement"
+  },
+  {
+    "item_key": "ac8f57273e5ba6d7867ca6fd2a9498b1",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Investment",
+    "url": "https://www.wto.org/english/tratop_e/invest_e/invest_e.htm",
+    "position": 121,
+    "raw_text": "Investment"
+  },
+  {
+    "item_key": "8c1a9a6277d4c726574cae3856a93167",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Notifications Portal",
+    "url": "https://notifications.wto.org/",
+    "position": 122,
+    "raw_text": "Notifications Portal"
+  },
+  {
+    "item_key": "9cf673b579076ecaf98c9bd29d4396de",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Preferential trade arrangements",
+    "url": "https://www.wto.org/english/tratop_e/region_e/rta_pta_e.htm",
+    "position": 123,
+    "raw_text": "Preferential trade arrangements"
+  },
+  {
+    "item_key": "f96fc630f6c946b367131491e746f4be",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Small business and trade",
+    "url": "https://www.wto.org/english/tratop_e/msmesandtra_e/msmesandtra_e.htm",
+    "position": 124,
+    "raw_text": "Small business and trade"
+  },
+  {
+    "item_key": "15893c24dfb99b55fd7b2b3dfb59ccbf",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Informal Working Group on MSMEs",
+    "url": "https://www.wto.org/english/tratop_e/msmes_e/msmes_e.htm",
+    "position": 125,
+    "raw_text": "Informal Working Group on MSMEs"
+  },
+  {
+    "item_key": "d0ad9bd09d77df92c36377ce168c5ab3",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Trade finance",
+    "url": "https://www.wto.org/english/thewto_e/coher_e/tr_finance_e.htm",
+    "position": 126,
+    "raw_text": "Trade finance"
+  },
+  {
+    "item_key": "6e00a4eb2d7fc1b972bbb506dfc565f7",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Trade for Peace",
+    "url": "https://www.wto.org/english/thewto_e/acc_e/tradeforpeace_e.htm",
+    "position": 127,
+    "raw_text": "Trade for Peace"
+  },
+  {
+    "item_key": "7c1262b7b8b6519425c7dfb327bbe7ec",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Women and trade",
+    "url": "https://www.wto.org/english/tratop_e/womenandtrade_e/womenandtrade_e.htm",
+    "position": 128,
+    "raw_text": "Women and trade"
+  },
+  {
+    "item_key": "634ffe2ceaf52523ba11fb94827902ea",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Informal Working Group on Trade and Gender",
+    "url": "https://www.wto.org/english/tratop_e/womenandtrade_e/iwg_trade_gender_e.htm",
+    "position": 129,
+    "raw_text": "Informal Working Group on Trade and Gender"
+  },
+  {
+    "item_key": "c8c0602041f3a665394b867744512183",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Joint Initiatives",
+    "url": "https://www.wto.org/english/tratop_e/jsi_e/jsi_e.htm",
+    "position": 130,
+    "raw_text": "Joint InitiativesElectronic CommerceInvestment facilitation for developmentServices Domestic Regulation"
+  },
+  {
+    "item_key": "6ddd346c85ee9adf9b1b564af74d7027",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Electronic Commerce",
+    "url": "https://www.wto.org/english/tratop_e/ecom_e/joint_statement_e.htm",
+    "position": 131,
+    "raw_text": "Electronic Commerce"
+  },
+  {
+    "item_key": "35a234254b665895821723b4133c514d",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Investment facilitation for development",
+    "url": "https://www.wto.org/english/tratop_e/invfac_public_e/invfac_e.htm",
+    "position": 132,
+    "raw_text": "Investment facilitation for development"
+  },
+  {
+    "item_key": "62426149d1f3aca17ce662e84b96b40c",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Services Domestic Regulation",
+    "url": "https://www.wto.org/english/tratop_e/serv_e/jsdomreg_e.htm",
+    "position": 133,
+    "raw_text": "Services Domestic Regulation"
+  },
+  {
+    "item_key": "878725d897ea6e3c263a14e7770f1027",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Maps",
+    "url": "https://www.wto.org/english/res_e/maps_e/maps_e.htm",
+    "position": 134,
+    "raw_text": "MapsMembership and trade data"
+  },
+  {
+    "item_key": "0a77850ff9af6cab2c82f4a5cecd9a73",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "WTO online systems",
+    "url": "https://www.wto.org/english/res_e/wtoapps_e.htm",
+    "position": 135,
+    "raw_text": "WTO online systemsList of databases/websites"
+  },
+  {
+    "item_key": "617332dd11d8c03fc5091adc447106bb",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "List of databases/websites",
+    "url": "https://www.wto.org/english/res_e/wtoapps_e.htm",
+    "position": 136,
+    "raw_text": "List of databases/websites"
+  },
+  {
+    "item_key": "413dd489a8e01dac67b8c86d95d66de2",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Official documents",
+    "url": "https://www.wto.org/english/docs_e/docs_e.htm",
+    "position": 137,
+    "raw_text": "Official documentsWTO “Documents Online”Documents for meetingsLatest documentsLegal textsDepositing legal instrumentsGATT documents"
+  },
+  {
+    "item_key": "a59e527d945f5895b0dd912ba358a3e2",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "WTO “Documents Online”",
+    "url": "https://docs.wto.org/",
+    "position": 138,
+    "raw_text": "WTO “Documents Online”"
+  },
+  {
+    "item_key": "b4d25237c98403a555571787376afe58",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Documents for meetings",
+    "url": "https://docs.wto.org/dol2fe/Pages/FE_Browse/FE_B_003.aspx",
+    "position": 139,
+    "raw_text": "Documents for meetings"
+  },
+  {
+    "item_key": "296c9bc75466c11ced9d72123a0eee75",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Latest documents",
+    "url": "https://www.wto.org/english/docs_e/latest_documents_e.htm",
+    "position": 140,
+    "raw_text": "Latest documents"
+  },
+  {
+    "item_key": "11228a25004138733a7d3d904bfd123c",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Legal texts",
+    "url": "https://www.wto.org/english/docs_e/legal_e/legal_e.htm",
+    "position": 141,
+    "raw_text": "Legal texts"
+  },
+  {
+    "item_key": "03e17f7b351d8836c029b4e16e2f83a6",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Depositing legal instruments",
+    "url": "https://www.wto.org/english/docs_e/legal_e/depositary_functions_e.htm",
+    "position": 142,
+    "raw_text": "Depositing legal instruments"
+  },
+  {
+    "item_key": "892aa893f1964895696e394205d461e2",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "GATT documents",
+    "url": "https://www.wto.org/english/docs_e/gattdocs_e.htm",
+    "position": 143,
+    "raw_text": "GATT documents"
+  },
+  {
+    "item_key": "93353c1de3173c7f13ffd0dfcabaf73b",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Publications",
+    "url": "https://www.wto.org/english/res_e/publications_e/publications_e.htm",
+    "position": 144,
+    "raw_text": "PublicationsKey publicationsBy titleBy category/subjectOnline bookshopWTO bookshop in GenevaLibrary"
+  },
+  {
+    "item_key": "e1c77bf93275a30675c937a8ecfaf8b1",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Key publications",
+    "url": "https://www.wto.org/english/res_e/publications_e/publications_e.htm",
+    "position": 145,
+    "raw_text": "Key publications"
+  },
+  {
+    "item_key": "bf287772b28195360d82ae883f968ed8",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "By title",
+    "url": "https://www.wto.org/english/res_e/publications_e/publ_by_title_e.htm",
+    "position": 146,
+    "raw_text": "By title"
+  },
+  {
+    "item_key": "33403179fdbee7361ad3a43c3c45148f",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "By category/subject",
+    "url": "https://www.wto.org/english/res_e/publications_e/publ_by_subject_e.htm",
+    "position": 147,
+    "raw_text": "By category/subject"
+  },
+  {
+    "item_key": "952538757feb794c441efcc7a244382c",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Online bookshop",
+    "url": "http://onlinebookshop.wto.org/shop/?lang=EN",
+    "position": 148,
+    "raw_text": "Online bookshop"
+  },
+  {
+    "item_key": "51d68d17d12da7db6d9f064a2b7bac43",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "WTO bookshop in Geneva",
+    "url": "https://www.wto.org/english/res_e/booksp_e/bookshop_e.htm",
+    "position": 149,
+    "raw_text": "WTO bookshop in Geneva"
+  },
+  {
+    "item_key": "fb522123611ba2c7050ef83701d69b46",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Library",
+    "url": "https://library.wto.org/",
+    "position": 150,
+    "raw_text": "Library"
+  },
+  {
+    "item_key": "283eaf240b8477b7e9d382800f6e7905",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "WTO Data",
+    "url": "http://data.wto.org/",
+    "position": 151,
+    "raw_text": "WTO Data"
+  },
+  {
+    "item_key": "c6a0beca63e574b1c0be14dd280bb995",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Trade Statistics",
+    "url": "https://www.wto.org/english/res_e/statis_e/statis_e.htm",
+    "position": 152,
+    "raw_text": "Trade Statistics"
+  },
+  {
+    "item_key": "270fdbc8faa7f6196ea038d2e5343ee2",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Tariffs",
+    "url": "https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm",
+    "position": 153,
+    "raw_text": "Tariffs"
+  },
+  {
+    "item_key": "2a8637757c20be4805aceafbdbfa7706",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Trade Forecast",
+    "url": "https://www.wto.org/english/news_e/archive_e/tfore_arc_e.htm",
+    "position": 154,
+    "raw_text": "Trade Forecast"
+  },
+  {
+    "item_key": "9c790363285faf52f76298f62b5ae2f3",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "WTO Trade Barometer",
+    "url": "https://www.wto.org/english/res_e/statis_e/wtoi_e.htm",
+    "position": 155,
+    "raw_text": "WTO Trade Barometer"
+  },
+  {
+    "item_key": "7a8cfc28aa16cccce7bb5eda4aa875d7",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Notification Data",
+    "url": "https://www.wto.org/english/res_e/statis_e/data_members_notifications_e.htm",
+    "position": 156,
+    "raw_text": "Notification Data"
+  },
+  {
+    "item_key": "a977bcebab8a39f3f8f87bc48639d79b",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Data Lab",
+    "url": "https://datalab.wto.org/",
+    "position": 157,
+    "raw_text": "Data Lab"
+  },
+  {
+    "item_key": "83b8d4e8f596967818a0ac0ddd7aed3b",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Economic research",
+    "url": "https://www.wto.org/english/res_e/reser_e/reser_e.htm",
+    "position": 158,
+    "raw_text": "Economic researchFlagship publicationsResearch data and toolsEventsOutreachWorking papers"
+  },
+  {
+    "item_key": "4c2ccced13e77e8ab1d5b3b5884f4826",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Flagship publications",
+    "url": "https://www.wto.org/english/res_e/reser_e/reser_e.htm#annualpublications",
+    "position": 159,
+    "raw_text": "Flagship publications"
+  },
+  {
+    "item_key": "81db7cf1d618d183f7f42f97dbf330a0",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Research data and tools",
+    "url": "https://www.wto.org/english/res_e/reser_e/reser_e.htm#research_data",
+    "position": 160,
+    "raw_text": "Research data and tools"
+  },
+  {
+    "item_key": "44b24d4296fdd0189c4ef355311a20b4",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Events",
+    "url": "https://www.wto.org/english/news_e/events_e/wto_events_e.htm?bodyCode=RESE",
+    "position": 161,
+    "raw_text": "Events"
+  },
+  {
+    "item_key": "d36e05c4b12256496d3b444c603e2f22",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Outreach",
+    "url": "https://www.wto.org/english/res_e/reser_e/reser_e.htm#outreach",
+    "position": 162,
+    "raw_text": "Outreach"
+  },
+  {
+    "item_key": "449221d080943bf99a5a726cff3e433e",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Working papers",
+    "url": "https://www.wto.org/english/res_e/reser_e/wpaps_e.htm",
+    "position": 163,
+    "raw_text": "Working papers"
+  },
+  {
+    "item_key": "57fcbbcbfd65426a5f3418d4bc3a54ce",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Audio/podcasting",
+    "url": "https://www.wto.org/english/res_e/webcas_e/podcasting_e.htm",
+    "position": 164,
+    "raw_text": "Audio/podcasting"
+  },
+  {
+    "item_key": "f65c547b753f8f58c216e57aac07d0b7",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Video",
+    "url": "https://www.wto.org/english/res_e/webcas_e/webcas_e.htm",
+    "position": 165,
+    "raw_text": "Video"
+  },
+  {
+    "item_key": "d7aef76dbacc382e8a9a89cf6e909a37",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Live webcasting",
+    "url": "https://www.wto.org/english/res_e/webcas_e/live_webcast_e.htm",
+    "position": 166,
+    "raw_text": "Live webcasting"
+  },
+  {
+    "item_key": "0dff386f86f1bf38af930ba57a8eba66",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Photos",
+    "url": "https://www.wto.org/english/res_e/photo_gallery_e/photo_gallery_e.htm",
+    "position": 167,
+    "raw_text": "Photos"
+  },
+  {
+    "item_key": "58e78e94911c970a02f40bd75612f640",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Glossary",
+    "url": "https://www.wto.org/english/thewto_e/glossary_e/glossary_e.htm",
+    "position": 168,
+    "raw_text": "Glossary"
+  },
+  {
+    "item_key": "b5b1e806d82347c86605cef2ba965fcc",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Distance learning",
+    "url": "https://www.wto.org/english/res_e/d_learn_e/d_learn_e.htm",
+    "position": 169,
+    "raw_text": "Distance learning"
+  },
+  {
+    "item_key": "b0c4a5ad50ed7b5ecde253b82c039975",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Linguistic resources",
+    "url": "https://www.wto.org/english/res_e/linguisticres_e.htm",
+    "position": 170,
+    "raw_text": "Linguistic resources"
+  },
+  {
+    "item_key": "6d200dc4ca9124122e4d5586cdff7195",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "WTO iLibrary",
+    "url": "https://www.wto.org/english/res_e/publications_e/ilibrary_e.htm",
+    "position": 171,
+    "raw_text": "WTO iLibrary"
+  },
+  {
+    "item_key": "9554aebe1be3901a9a8ca3809e4ed15e",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "WTO blog",
+    "url": "https://www.wto.org/english/blogs_e/blogs_e.htm",
+    "position": 172,
+    "raw_text": "WTO blog"
+  },
+  {
+    "item_key": "11e7373102b66d6d447c7a601a491d8a",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Businesses",
+    "url": "https://www.wto.org/english/forums_e/business_e/business_e.htm",
+    "position": 173,
+    "raw_text": "Businesses"
+  },
+  {
+    "item_key": "6ba4d0e55654ae674f9f3aa715f09106",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Journalists",
+    "url": "https://www.wto.org/english/forums_e/media_e/media_e.htm",
+    "position": 174,
+    "raw_text": "Journalists"
+  },
+  {
+    "item_key": "f845612c21219a652b51c0c6144d72c2",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Media newsroom",
+    "url": "https://www.wto.org/english/forums_e/media_e/xmedia_e/xmedia_e.htm",
+    "position": 175,
+    "raw_text": "Media newsroom"
+  },
+  {
+    "item_key": "529a7029c53310309114bea510c28455",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "NGOs",
+    "url": "https://www.wto.org/english/forums_e/ngo_e/ngo_e.htm",
+    "position": 176,
+    "raw_text": "NGOs"
+  },
+  {
+    "item_key": "81237d1d71599d930ea0364305c2d7d4",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Parliamentarians",
+    "url": "https://www.wto.org/english/forums_e/parliamentarians_e/parliamentarians_e.htm",
+    "position": 177,
+    "raw_text": "Parliamentarians"
+  },
+  {
+    "item_key": "b26286ec7db470696314eb731339c5e2",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Resource Hub for Parliamentarians",
+    "url": "https://www.wto.org/english/forums_e/parliamentarians_e/resources_hub_parliamentarians_e.htm",
+    "position": 178,
+    "raw_text": "Resource Hub for Parliamentarians"
+  },
+  {
+    "item_key": "27ee83a41bc9899707a884bd772f129d",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Students",
+    "url": "https://www.wto.org/english/forums_e/students_e/students_e.htm",
+    "position": 179,
+    "raw_text": "Students"
+  },
+  {
+    "item_key": "0ccfe943072ccccade15f9e0846cdcbe",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Trade Dialogues",
+    "url": "https://www.wto.org/english/res_e/reser_e/tradedialogues_e.htm",
+    "position": 180,
+    "raw_text": "Trade Dialogues"
+  },
+  {
+    "item_key": "7e276bb9b0dc4e8141c96f2cf73178e6",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Presidential Lecture Series",
+    "url": "https://www.wto.org/english/forums_e/presidential_lecture_series_e/presidential_lecture_series_e.htm",
+    "position": 181,
+    "raw_text": "Presidential Lecture Series"
+  },
+  {
+    "item_key": "6faa7235f11af7c3381b1b11a05c3da1",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Video debates",
+    "url": "https://www.wto.org/english/forums_e/debates_e/debates_e.htm",
+    "position": 182,
+    "raw_text": "Video debates"
+  },
+  {
+    "item_key": "2ee5b4bb5b5a528881a929064c11cdde",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Social media",
+    "url": "https://www.wto.org/english/forums_e/social_media_e.htm",
+    "position": 183,
+    "raw_text": "Social media"
+  },
+  {
+    "item_key": "1a5449ecc2e473931c7ca00a0646c583",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Young Trade Leaders",
+    "url": "https://www.wto.org/english/forums_e/young_trade_leader_e/young_trade_leader_e.htm",
+    "position": 184,
+    "raw_text": "Young Trade Leaders"
+  },
+  {
+    "item_key": "f548bce9d0866a6610cd90efa3b1a003",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "myWTO",
+    "url": "https://www.wto.org/english/forums_e/personalization_e/xpersonalization_e/mywto_e.htm",
+    "position": 185,
+    "raw_text": "myWTO"
+  },
+  {
+    "item_key": "d37833a446eb0c7ba8f489b7ecace44e",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Book a meeting room",
+    "url": "https://emeeting.wto.org/",
+    "position": 186,
+    "raw_text": "See full calendar"
+  },
+  {
+    "item_key": "47aefd393ffd56df077cbeff3535cacc",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Sign up for email updatesEmail address",
+    "url": null,
+    "position": 187,
+    "raw_text": "Sign up for email updatesEmail address"
+  },
+  {
+    "item_key": "48bc616a5d562ce42529caa04bfeac31",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "English",
+    "url": "https://www.wto.org/index.htm",
+    "position": 188,
+    "raw_text": "English"
+  },
+  {
+    "item_key": "fc84867b4cf7a20dfdd92e96688f2d2b",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Français",
+    "url": "https://www.wto.org/indexfr.htm",
+    "position": 189,
+    "raw_text": "Français"
+  },
+  {
+    "item_key": "e70d56b68cd59c5ef5f448a0e2086b64",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Español",
+    "url": "https://www.wto.org/indexsp.htm",
+    "position": 190,
+    "raw_text": "Español"
+  },
+  {
+    "item_key": "661656e555f04cbac4e3e2cb7aa56729",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Privacy policy",
+    "url": "https://www.wto.org/english/info_e/privacy_policy_e.htm",
+    "position": 191,
+    "raw_text": "Privacy policy"
+  },
+  {
+    "item_key": "8a9ceb90e4f6c57589a5ffbfea06ed9d",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Contact us",
+    "url": "https://www.wto.org/english/info_e/cont_e.htm",
+    "position": 192,
+    "raw_text": "Contact us"
+  },
+  {
+    "item_key": "5ccae01346883b64c0f035fc993afed6",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Site map",
+    "url": "https://www.wto.org/english/info_e/site2_e.htm",
+    "position": 193,
+    "raw_text": "Site map"
+  },
+  {
+    "item_key": "b423db28174614b03741866ed68962f8",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "A-Z",
+    "url": "https://www.wto.org/english/info_e/site_e.htm",
+    "position": 194,
+    "raw_text": "A-Z"
+  },
+  {
+    "item_key": "d74c3e579032b7cf1fe14fae08c57787",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "myWTO",
+    "url": "https://www.wto.org/english/forums_e/personalization_e/mywto_public_e.htm",
+    "position": 195,
+    "raw_text": "Login myWTO Privacy policy Contact us Site map A-Z"
+  },
+  {
+    "item_key": "fcff3dac45d6abb7c0f196af6ca851d6",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Login",
+    "url": "https://www.wto.org/login_e.aspx?caller=%2F",
+    "position": 196,
+    "raw_text": "Login myWTO Privacy policy Contact us Site map A-Z"
+  },
+  {
+    "item_key": "4eaf1c8bc9561d2474df7c545d509e80",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Skip to content",
+    "url": "https://www.wto.org/#skip",
+    "position": 197,
+    "raw_text": "World Trade Organization Skip to content"
+  },
+  {
+    "item_key": "f4f448ddd9f4d1ad51cd10c2f6b3820c",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "World Trade Organization",
+    "url": "https://www.wto.org/index.htm",
+    "position": 198,
+    "raw_text": "World Trade Organization Skip to content"
+  },
+  {
+    "item_key": "86d297332925329baf7270e2d1b6ead7",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Home",
+    "url": "https://www.wto.org/index.htm",
+    "position": 199,
+    "raw_text": "Home"
+  },
+  {
+    "item_key": "ce0d799d3d0f34dad67026070a8c996a",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "About WTO",
+    "url": "https://www.wto.org/english/thewto_e/thewto_e.htm",
+    "position": 200,
+    "raw_text": "About WTO"
+  },
+  {
+    "item_key": "3b0f97520dddcb22f72d663b41b2ff67",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "News and events",
+    "url": "https://www.wto.org/english/news_e/news_e.htm",
+    "position": 201,
+    "raw_text": "News and events"
+  },
+  {
+    "item_key": "8ca017c1c9cf9ea1da9608a997dc7dcd",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Trade topics",
+    "url": "https://www.wto.org/english/tratop_e/tratop_e.htm",
+    "position": 202,
+    "raw_text": "Trade topics"
+  },
+  {
+    "item_key": "14d00be0932dc0880ec0c1cf949d8955",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "WTO membership",
+    "url": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/org6_e.htm",
+    "position": 203,
+    "raw_text": "WTO membership"
+  },
+  {
+    "item_key": "17a653a801e5e93d1e54d96e21637aa7",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Documents, data and resources",
+    "url": "https://www.wto.org/english/res_e/res_e.htm",
+    "position": 204,
+    "raw_text": "Documents, data and resources"
+  },
+  {
+    "item_key": "8fae754d200e08e3dfd5c6f25757f2ef",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "WTO and you",
+    "url": "https://www.wto.org/english/forums_e/forums_e.htm",
+    "position": 205,
+    "raw_text": "WTO and you"
+  },
+  {
+    "item_key": "02e79395ad32da91cd7b3e08292efea0",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "WTO members review temporary US import surcharges",
+    "url": "https://www.wto.org/english/news_e/news26_e/bop_22jun26_423_e.htm",
+    "position": 206,
+    "raw_text": "WTO members review temporary US import surcharges 22 JUNE 2026"
+  },
+  {
+    "item_key": "e409b2413287e54aa1b656bf00361a02",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Global Review to explore strengthening partnerships for trade development",
+    "url": "https://www.wto.org/english/news_e/news26_e/aid_22jun26_419_e.htm",
+    "position": 207,
+    "raw_text": "Global Review to explore strengthening partnerships for trade development 22 JUNE 2026"
+  },
+  {
+    "item_key": "13b0cd2072d6ed9912886fa02059ec36",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "WTO to open its doors to the public on 5 July",
+    "url": "https://www.wto.org/english/news_e/news26_e/open_18jun26_418_e.htm",
+    "position": 208,
+    "raw_text": "WTO to open its doors to the public on 5 July 18 JUNE 2026"
+  },
+  {
+    "item_key": "93c071aea082ce4d32c13bbc2a91631b",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Conference addresses emerging research in intellectual property and digital innovation",
+    "url": "https://www.wto.org/english/news_e/news26_e/trip_18jun26_422_e.htm",
+    "position": 209,
+    "raw_text": "Conference addresses emerging research in intellectual property and digital innovation 19 JUNE 2026"
+  },
+  {
+    "item_key": "de42c61ffb093711474433455cc7b581",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Prev",
+    "url": "https://www.wto.org/#",
+    "position": 210,
+    "raw_text": "Prev"
+  },
+  {
+    "item_key": "7a1a9cae6e26283be9b46fd1f5264bc4",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Next",
+    "url": "https://www.wto.org/#",
+    "position": 211,
+    "raw_text": "Next"
+  },
+  {
+    "item_key": "11cba40a865cf9a8b84f6142c5a83f36",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "More news",
+    "url": "https://www.wto.org/english/news_e/news_e.htm",
+    "position": 212,
+    "raw_text": "NEWS WTO members review temporary US import surcharges 22 JUNE 2026 NEWS Global Review to explore strengthening partnerships for trade development 22 JUNE 2026 NEWS WTO to open its doors to the public on 5 July 18 JUNE 2026 NEWS Conference addresses emerging research in intellectual property and digital innovation 19 JUNE 2026 More news 1 2 3 4 Prev Next"
+  },
+  {
+    "item_key": "37a9af9eaa360d8d7a019dae013af103",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "After MC14: Realistic WTO reform essential for institutional renewal",
+    "url": "https://www.wto.org/english/news_e/news26_e/blgrs_17jun26_417_e.htm",
+    "position": 213,
+    "raw_text": "After MC14: Realistic WTO reform essential for institutional renewal"
+  },
+  {
+    "item_key": "4a37f255ac8be2500c60a490b1704de2",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Programme",
+    "url": "https://www.wto.org/english/forums_e/open_day_e/openday26_e/openday26_e.htm#programme",
+    "position": 214,
+    "raw_text": "Programme"
+  },
+  {
+    "item_key": "f708a2807c9a529b02438abe41910d18",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "See full calendar",
+    "url": "https://www.wto.org/english/news_e/events_e/events_calendar_view_e.htm",
+    "position": 215,
+    "raw_text": "See full calendar"
+  },
+  {
+    "item_key": "fa8028047bf03c2fa08c60922c47f6c1",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Full details",
+    "url": "https://www.wto.org/english/forums_e/open_day_e/openday26_e/openday26_e.htm",
+    "position": 216,
+    "raw_text": "Full details"
+  },
+  {
+    "item_key": "30df7608f883c86dfa24ec7ecdb1a667",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "MC14 outcomes",
+    "url": "https://www.wto.org/english/thewto_e/minist_e/mc14_e/documents_e.htm",
+    "position": 217,
+    "raw_text": "MC14 outcomes"
+  },
+  {
+    "item_key": "a7ebeb1c335244323e3e17f3cae5c180",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Photos",
+    "url": "https://www.wto.org/english/thewto_e/minist_e/mc14_e/photos_e.htm",
+    "position": 218,
+    "raw_text": "Photos"
+  },
+  {
+    "item_key": "479b05951f0709d2f5fb061b175f2696",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "All blogs",
+    "url": "https://www.wto.org/english/blogs_e/blogs_e.htm",
+    "position": 219,
+    "raw_text": "All blogs"
+  },
+  {
+    "item_key": "fbbf2d8efdebe022d8c98f1584bdc4b0",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Videos",
+    "url": "https://www.wto.org/english/thewto_e/minist_e/mc14_e/videos_e.htm",
+    "position": 220,
+    "raw_text": "Videos"
+  },
+  {
+    "item_key": "489ef747237e87cf9e75e8a8f26fa28c",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Full details",
+    "url": "https://www.wto.org/english/thewto_e/minist_e/mc14_e/mc14_e.htm",
+    "position": 221,
+    "raw_text": "Full details"
+  },
+  {
+    "item_key": "c8f06f664d3c0b33abf43687bceac7d4",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "TRADE NEGOTIATIONS",
+    "url": "https://www.wto.org/english/tratop_e/dda_e/dda_e.htm",
+    "position": 222,
+    "raw_text": "TRADE NEGOTIATIONS"
+  },
+  {
+    "item_key": "fdc600a133e2c3db1330e8b36b41b978",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "IMPLEMENTATION AND MONITORING",
+    "url": "https://www.wto.org/english/tratop_e/monitor_e/monitor_e.htm",
+    "position": 224,
+    "raw_text": "IMPLEMENTATION AND MONITORING"
+  },
+  {
+    "item_key": "8815c98fcf74297688b80dc3140cb526",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Theme",
+    "url": "https://www.wto.org/english/forums_e/public_forum26_e/pf26_theme_e.htm",
+    "position": 226,
+    "raw_text": "Theme"
+  },
+  {
+    "item_key": "4c9588d911f0d503869b526d1f32f2f8",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Latest news",
+    "url": "https://www.wto.org/english/news_e/spno_e/spno_e.htm",
+    "position": 227,
+    "raw_text": "Latest news"
+  },
+  {
+    "item_key": "7239352f1de908a90149f28fe722e29b",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Call for proposals",
+    "url": "https://www.wto.org/english/forums_e/public_forum26_e/pf26_callforproposals_e.htm",
+    "position": 228,
+    "raw_text": "Call for proposals"
+  },
+  {
+    "item_key": "f0f01ff558ea7de8f7befda04fc67a57",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Resources",
+    "url": "https://www.wto.org/english/res_e/statis_e/hormuz_global_trade_e.htm#Resources",
+    "position": 229,
+    "raw_text": "Resources"
+  },
+  {
+    "item_key": "d5216e436b2604c752c493871e1156c4",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Latest photos",
+    "url": "https://www.wto.org/english/res_e/photo_gallery_e/photo_gallery_e.htm?subject=DGNO",
+    "position": 230,
+    "raw_text": "Latest photos"
+  },
+  {
+    "item_key": "9dda923eb33b61ddaba92870a11f40ac",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Registration",
+    "url": "https://www.wto.org/english/forums_e/public_forum26_e/pf26_registration_e.htm",
+    "position": 231,
+    "raw_text": "Registration"
+  },
+  {
+    "item_key": "f3be08a975c63e16e04d5b30bc0bf0ab",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Full details",
+    "url": "https://www.wto.org/english/res_e/statis_e/hormuz_global_trade_e.htm",
+    "position": 232,
+    "raw_text": "Full details"
+  },
+  {
+    "item_key": "f229d080eb11df7db82f7ad1be1dfbd4",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "More about DG Okonjo-Iweala",
+    "url": "https://www.wto.org/english/thewto_e/dg_e/dg_e.htm",
+    "position": 233,
+    "raw_text": "More about DG Okonjo-Iweala"
+  },
+  {
+    "item_key": "fd91899ec0b7f41312e31d1643bfadb3",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "here",
+    "url": "https://www.wto.org/english/thewto_e/vacan_e/recruit_e.htm",
+    "position": 234,
+    "raw_text": "General information about recruitment can be found here"
+  },
+  {
+    "item_key": "ee6942ddc9aed2be304b911419fe7547",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Full details",
+    "url": "https://www.wto.org/english/forums_e/public_forum26_e/public_forum26_e.htm",
+    "position": 235,
+    "raw_text": "Full details"
+  },
+  {
+    "item_key": "ab5051d519969ad29a5c47e089e0782f",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "opens in a new window",
+    "url": "http://www.facebook.com/worldtradeorganization",
+    "position": 236,
+    "raw_text": "opens in a new window"
+  },
+  {
+    "item_key": "ebedb951eb90aa36aeb9e19365c71a8a",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "opens in a new window",
+    "url": "https://twitter.com/WTO",
+    "position": 237,
+    "raw_text": "opens in a new window"
+  },
+  {
+    "item_key": "e6db559d801f3da6bc7974ce5a43a513",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "opens in a new window",
+    "url": "http://www.youtube.com/user/WTO",
+    "position": 238,
+    "raw_text": "opens in a new window"
+  },
+  {
+    "item_key": "69fe426eeb389084d924bc9d48c11e3f",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "opens in a new window",
+    "url": "http://www.flickr.com/photos/world_trade_organization",
+    "position": 239,
+    "raw_text": "opens in a new window"
+  },
+  {
+    "item_key": "07cba0433f7759d63984126571eb5959",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "opens in a new window",
+    "url": "https://www.instagram.com/worldtradeorganization/",
+    "position": 240,
+    "raw_text": "opens in a new window"
+  },
+  {
+    "item_key": "c8bcf31b38cf41bad50bae6811aa6f53",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "More",
+    "url": "https://www.wto.org/english/thewto_e/thewto_e.htm",
+    "position": 241,
+    "raw_text": "The World Trade Organization (WTO) deals with the global rules of trade between nations. Its main function is to ensure that trade flows as smoothly, predictably and freely as possible. More"
+  },
+  {
+    "item_key": "ded2f77c2bd5c9b1f239e468afb6d3bc",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Disclaimer",
+    "url": "https://www.wto.org/english/info_e/disclaimer_e.htm",
+    "position": 242,
+    "raw_text": "© 2026, World Trade Organization | Disclaimer | Copyright and permissions"
+  },
+  {
+    "item_key": "7f577d96d484a7ebdf0a566ce8f652f4",
+    "block_db_id": 24,
+    "block_key": "B02",
+    "priority": "P1",
+    "title": "Copyright and permissions",
+    "url": "https://www.wto.org/english/info_e/copyrights_permissions_e.htm",
+    "position": 243,
+    "raw_text": "© 2026, World Trade Organization | Disclaimer | Copyright and permissions"
+  }
+]

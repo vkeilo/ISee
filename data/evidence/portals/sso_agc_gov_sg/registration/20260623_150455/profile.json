@@ -1,0 +1,26 @@
+{
+  "portal_id": 18,
+  "portal_key": "sso_agc_gov_sg",
+  "url": "https://sso.agc.gov.sg/",
+  "registered_at": "2026-06-23T15:04:55+08:00",
+  "screenshot_path": "data/evidence/portals/sso_agc_gov_sg/registration/20260623_150300/screenshot.png",
+  "html_path": "data/evidence/portals/sso_agc_gov_sg/registration/20260623_150300/page.html",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "priority": "P1",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 0.0,
+        "y": 239.62,
+        "width": 1440.0,
+        "height": 1447.89
+      },
+      "dom_candidates": [
+        "div#fs"
+      ],
+      "admin_label": null,
+      "auto_label": "possible_notice_list"
+    }
+  ]
+}

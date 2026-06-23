@@ -1,0 +1,122 @@
+[
+  {
+    "item_key": "cd745419ff6f7d033e42097ce0f3676e",
+    "block_db_id": 66,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "MySOL System Under Maintenance Announcement - 16 June 2026",
+    "url": "https://www.jsm.gov.my/announcement/806-mysol-system-maintenance-announcement",
+    "position": 1,
+    "raw_text": "MySOL System Under Maintenance Announcement - 16 June 2026"
+  },
+  {
+    "item_key": "f4f43c3f8ee3731c1790f1bbe7b6e35f",
+    "block_db_id": 66,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Kelulusan Malaysian Standards (MS) Bil. 5/2025 - 30 December 2025",
+    "url": "https://www.jsm.gov.my/announcement/799-kelulusan-malaysian-standards-ms-bil-5-2025",
+    "position": 2,
+    "raw_text": "Kelulusan Malaysian Standards (MS) Bil. 5/2025 - 30 December 2025"
+  },
+  {
+    "item_key": "75aa7469d4ace9ac354041df2cc77d14",
+    "block_db_id": 66,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "Kelulusan Malaysian Standards (MS) Bil. 4/2025 - 30 December 2025",
+    "url": "https://www.jsm.gov.my/announcement/798-kelulusan-malaysian-standards-ms-bil-4-2025",
+    "position": 3,
+    "raw_text": "Kelulusan Malaysian Standards (MS) Bil. 4/2025 - 30 December 2025"
+  },
+  {
+    "item_key": "d9ae6a97cdd1e7ff23c789d37ff0aa89",
+    "block_db_id": 66,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "MySOL UNDER MAINTENANCE - 14 November 2025",
+    "url": "https://www.jsm.gov.my/announcement/797-mysol-under-maintenance",
+    "position": 4,
+    "raw_text": "MySOL UNDER MAINTENANCE - 14 November 2025"
+  },
+  {
+    "item_key": "a5cec24bc196c2e3cca0a66e7c62c328",
+    "block_db_id": 66,
+    "block_key": "B01",
+    "priority": "P1",
+    "title": "NOTIFIKASI GANGGUAN SISTEM / SYSTEM DISRUPTION NOTIFICATION (MySOL, CAB Directory, myPAKAR) - 13 November 2025",
+    "url": "https://www.jsm.gov.my/announcement/796-notifikasi-gangguan-sistem-mysol-cab-directory-mypakar",
+    "position": 5,
+    "raw_text": "NOTIFIKASI GANGGUAN SISTEM / SYSTEM DISRUPTION NOTIFICATION (MySOL, CAB Directory, myPAKAR) - 13 November 2025"
+  },
+  {
+    "item_key": "cc1bc03e17e8785dc18232300b1846cd",
+    "block_db_id": 68,
+    "block_key": "B03",
+    "priority": "P1",
+    "title": "JSM Official Portal Main Page",
+    "url": "https://www.jsm.gov.my/home",
+    "position": 6,
+    "raw_text": "JSM Official Portal Main Page"
+  },
+  {
+    "item_key": "3b4ca7b6c204934f4d7fb26a341c2d06",
+    "block_db_id": 69,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "MySOL System",
+    "url": "https://mysol.jsm.gov.my/",
+    "position": 7,
+    "raw_text": "MySOL System An online system whereby more than 5000 Malaysian Standards (MS) Documents are accessible to purchase. Sistem dalam talian yang menyediakan kemudahan pembelian bagi lebih 5000 Dokumen Malaysian Standard (MS)."
+  },
+  {
+    "item_key": "fe7d1a44665d42b961e4047c3f51ce39",
+    "block_db_id": 69,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "An online system whereby more than 5000 Malaysian Standards (MS) Documents are accessible to purchase. Sistem dalam talian yang menyediakan kemudahan pembelian bagi lebih 5000 Dokumen Malaysian Standard (MS).",
+    "url": null,
+    "position": 8,
+    "raw_text": "An online system whereby more than 5000 Malaysian Standards (MS) Documents are accessible to purchase. Sistem dalam talian yang menyediakan kemudahan pembelian bagi lebih 5000 Dokumen Malaysian Standard (MS)."
+  },
+  {
+    "item_key": "836586c321753feb069380bbb408fbf3",
+    "block_db_id": 69,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "Accredited Organisations",
+    "url": "https://cab.jsm.gov.my/",
+    "position": 10,
+    "raw_text": "Accredited Organisations Find accredited organisations/facilities. Carian organisasi atau fasiliti yang telah diakredit."
+  },
+  {
+    "item_key": "b035de58c37ca7beb3cb7486e783a32a",
+    "block_db_id": 69,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "e-Accreditation",
+    "url": "https://www.accreditation.gov.my/",
+    "position": 11,
+    "raw_text": "e-Accreditation An online system for management of accreditation assessments. Sistem dalam talian untuk pengurusan penilaian akreditasi."
+  },
+  {
+    "item_key": "96d37d0e65cf927ab627a528d6c9511a",
+    "block_db_id": 69,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "ISOlutions Portal",
+    "url": "https://isolutions.iso.org/portal/",
+    "position": 12,
+    "raw_text": "ISOlutions Portal A system which supports national and international standardisation activities. Sistem yang membantu aktiviti standardisasi kebangsaan dan antarabangsa."
+  },
+  {
+    "item_key": "ef7cef3b624f60c4009b1e22c182ced5",
+    "block_db_id": 69,
+    "block_key": "B04",
+    "priority": "P2",
+    "title": "IIN/RID Registration",
+    "url": "https://www.jsm.gov.my/iin-rid-registration",
+    "position": 13,
+    "raw_text": "IIN/RID Registration An application for IIN/RID Registration. Permohonan bagi pendaftaran IIN/RID."
+  }
+]

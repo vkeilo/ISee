@@ -1,0 +1,138 @@
+{
+  "portal_id": 8,
+  "portal_key": "iso_org",
+  "url": "https://www.iso.org/standards.html",
+  "registered_at": "2026-06-23T15:04:55+08:00",
+  "screenshot_path": "data/evidence/portals/iso_org/registration/20260623_145849/screenshot.png",
+  "html_path": "data/evidence/portals/iso_org/registration/20260623_145849/page.html",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "priority": "Ignore",
+      "monitor_enabled": false,
+      "bbox": {
+        "x": 134.81,
+        "y": 89.2,
+        "width": 778.36,
+        "height": 45.59
+      },
+      "dom_candidates": [
+        "nav#mainNav"
+      ],
+      "admin_label": null,
+      "auto_label": "header_or_navigation"
+    },
+    {
+      "block_id": "B02",
+      "priority": "Ignore",
+      "monitor_enabled": false,
+      "bbox": {
+        "x": 77.81,
+        "y": 180.52,
+        "width": 1284.38,
+        "height": 112.52
+      },
+      "dom_candidates": [
+        "nav.heading-condensed.nav-relatives"
+      ],
+      "admin_label": null,
+      "auto_label": "header_or_navigation"
+    },
+    {
+      "block_id": "B03",
+      "priority": "P1",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 0.0,
+        "y": 364.28,
+        "width": 1440.0,
+        "height": 124.88
+      },
+      "dom_candidates": [
+        "section#section-search"
+      ],
+      "admin_label": null,
+      "auto_label": "content_block"
+    },
+    {
+      "block_id": "B04",
+      "priority": "P2",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 0.0,
+        "y": 583.16,
+        "width": 1440.0,
+        "height": 821.17
+      },
+      "dom_candidates": [
+        "section.bg-lightergray"
+      ],
+      "admin_label": null,
+      "auto_label": "possible_standards"
+    },
+    {
+      "block_id": "B05",
+      "priority": "P2",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 0.0,
+        "y": 1498.33,
+        "width": 1440.0,
+        "height": 607.98
+      },
+      "dom_candidates": [
+        "section"
+      ],
+      "admin_label": null,
+      "auto_label": "possible_standards"
+    },
+    {
+      "block_id": "B06",
+      "priority": "P2",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 0.0,
+        "y": 2200.31,
+        "width": 1440.0,
+        "height": 386.14
+      },
+      "dom_candidates": [
+        "section.no-vignette.bg-brand-mid"
+      ],
+      "admin_label": null,
+      "auto_label": "possible_standards"
+    },
+    {
+      "block_id": "B07",
+      "priority": "P2",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 0.0,
+        "y": 2586.45,
+        "width": 1440.0,
+        "height": 582.95
+      },
+      "dom_candidates": [
+        "section"
+      ],
+      "admin_label": null,
+      "auto_label": "possible_standards"
+    },
+    {
+      "block_id": "B08",
+      "priority": "Ignore",
+      "monitor_enabled": false,
+      "bbox": {
+        "x": 0.0,
+        "y": 3211.67,
+        "width": 1440.0,
+        "height": 375.34
+      },
+      "dom_candidates": [
+        "footer#footer"
+      ],
+      "admin_label": null,
+      "auto_label": "footer"
+    }
+  ]
+}

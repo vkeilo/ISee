@@ -1,0 +1,102 @@
+{
+  "source_url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_en",
+  "title": "Harmonised Standards - Internal Market, Industry, Entrepreneurship and SMEs",
+  "viewport": {
+    "width": 1440,
+    "height": 1200
+  },
+  "document": {
+    "width": 1440,
+    "height": 4393
+  },
+  "blocks": [
+    {
+      "block_key": "B01",
+      "bbox": {
+        "x": 791.88,
+        "y": 88.0,
+        "width": 580.12,
+        "height": 52.0
+      },
+      "auto_label": "link_list_or_content_block",
+      "dom_candidates": [
+        "div.ecl-site-header__action"
+      ],
+      "monitorability_score": 0.361,
+      "confidence": 0.811,
+      "sample_text": "EN Search Search",
+      "link_count": 27
+    },
+    {
+      "block_key": "B02",
+      "bbox": {
+        "x": 0.0,
+        "y": 208.0,
+        "width": 1440.0,
+        "height": 56.0
+      },
+      "auto_label": "header_or_navigation",
+      "dom_candidates": [
+        "nav.ecl-menu.ecl-menu--transition"
+      ],
+      "monitorability_score": 0.804,
+      "confidence": 0.95,
+      "sample_text": "Home Single market Industry Entrepreneurship and SMEs Access to finance Sectors Tools and databases",
+      "link_count": 58
+    },
+    {
+      "block_key": "B03",
+      "bbox": {
+        "x": 68.0,
+        "y": 264.0,
+        "width": 1304.0,
+        "height": 68.0
+      },
+      "auto_label": "header_or_navigation",
+      "dom_candidates": [
+        "nav.ecl-breadcrumb.ecl-page-header__breadcrumb.ecl-breadcrumb--wrap"
+      ],
+      "monitorability_score": 0.588,
+      "confidence": 0.95,
+      "sample_text": "Home Single market Single market for goods European standards Harmonised Standards",
+      "link_count": 4
+    },
+    {
+      "block_key": "B04",
+      "bbox": {
+        "x": 68.0,
+        "y": 440.0,
+        "width": 1304.0,
+        "height": 3408.0
+      },
+      "auto_label": "possible_standards",
+      "dom_candidates": [
+        "article"
+      ],
+      "monitorability_score": 1.0,
+      "confidence": 0.95,
+      "sample_text": "A harmonised standard is a European standard developed by a recognised European Standards Organisation: CEN, CENELEC, or ETSI. It is created following a request",
+      "link_count": 43
+    },
+    {
+      "block_key": "B05",
+      "bbox": {
+        "x": 0.0,
+        "y": 3901.0,
+        "width": 1440.0,
+        "height": 492.39
+      },
+      "auto_label": "footer",
+      "dom_candidates": [
+        "footer.ecl-site-footer"
+      ],
+      "monitorability_score": 0.937,
+      "confidence": 0.95,
+      "sample_text": "Internal Market, Industry, Entrepreneurship and SMEs This site is managed by: Directorate-General for Internal Market, Industry, Entrepreneurship and SMEs X Fac",
+      "link_count": 24
+    }
+  ],
+  "portal_id": 14,
+  "portal_key": "single_market_economy_ec_europa_eu",
+  "captured_at": "2026-06-23T15:01:58+08:00"
+}

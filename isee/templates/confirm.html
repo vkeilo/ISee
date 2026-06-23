@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="panel">
+  <h1>注册确认</h1>
+  <p>{{ portal.name }} · <a href="{{ portal.url }}" target="_blank">{{ portal.url }}</a></p>
+</section>
+<table class="summary-table">
+  <tr><th>总 block 数</th><td>{{ summary.total_blocks }}</td></tr>
+  <tr><th>P1</th><td>{{ summary.P1 }}</td></tr>
+  <tr><th>P2</th><td>{{ summary.P2 }}</td></tr>
+  <tr><th>P3</th><td>{{ summary.P3 }}</td></tr>
+  <tr><th>Ignore</th><td>{{ summary.Ignore }}</td></tr>
+</table>
+<div class="actions">
+  <form action="/portals/{{ portal.id }}/activate" method="post"><button>确认激活</button></form>
+  <a class="button" href="/portals/{{ portal.id }}/annotate">返回修改</a>
+</div>
+{% endblock %}

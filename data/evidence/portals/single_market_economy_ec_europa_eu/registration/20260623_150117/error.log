@@ -1,0 +1,31 @@
+Traceback (most recent call last):
+  File "/Users/yekai/github/ISee/isee/registration_service.py", line 26, in capture_portal
+    dom = capture_sync(portal.url, screenshot, html)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yekai/github/ISee/isee/browser_service.py", line 189, in capture_sync
+    return asyncio.run(BrowserService().capture(url, screenshot_path, html_path))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yekai/miniconda3/envs/ISee/lib/python3.11/asyncio/runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/yekai/miniconda3/envs/ISee/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yekai/miniconda3/envs/ISee/lib/python3.11/asyncio/base_events.py", line 654, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/Users/yekai/github/ISee/isee/browser_service.py", line 144, in capture
+    await browser.close()
+  File "/Users/yekai/miniconda3/envs/ISee/lib/python3.11/site-packages/playwright/async_api/_generated.py", line 16034, in close
+    return mapping.from_maybe_impl(await self._impl_obj.close(reason=reason))
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yekai/miniconda3/envs/ISee/lib/python3.11/site-packages/playwright/_impl/_browser.py", line 244, in close
+    raise e
+  File "/Users/yekai/miniconda3/envs/ISee/lib/python3.11/site-packages/playwright/_impl/_browser.py", line 241, in close
+    await self._channel.send("close", None, {"reason": reason})
+  File "/Users/yekai/miniconda3/envs/ISee/lib/python3.11/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yekai/miniconda3/envs/ISee/lib/python3.11/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+Exception: Browser.close: Connection closed while reading from the driver

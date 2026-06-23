@@ -1,0 +1,51 @@
+{
+  "source_url": "https://eping.wto.org/",
+  "title": "Home - ePing SPS&TBT platform",
+  "viewport": {
+    "width": 1440,
+    "height": 1200
+  },
+  "document": {
+    "width": 1452,
+    "height": 2156
+  },
+  "blocks": [
+    {
+      "block_key": "B01",
+      "bbox": {
+        "x": 36.0,
+        "y": 580.95,
+        "width": 1368.0,
+        "height": 1466.05
+      },
+      "auto_label": "possible_regulations",
+      "dom_candidates": [
+        "section.column.is-12-desktop"
+      ],
+      "monitorability_score": 1.0,
+      "confidence": 0.95,
+      "sample_text": "Search notifications Search trade concerns Receive alerts Latest notifications Viet Nam, 22/06/2026 G/TBT/N/VNM/413 Amendment 01:2026 QCVN 10:2012/BCT National ",
+      "link_count": 37
+    },
+    {
+      "block_key": "B02",
+      "bbox": {
+        "x": 0.0,
+        "y": 2083.0,
+        "width": 1440.0,
+        "height": 73.19
+      },
+      "auto_label": "footer",
+      "dom_candidates": [
+        "footer.footer.mt-6"
+      ],
+      "monitorability_score": 0.299,
+      "confidence": 0.75,
+      "sample_text": "Terms and conditions of use, disclaimer and copyright, about us",
+      "link_count": 2
+    }
+  ],
+  "portal_id": 11,
+  "portal_key": "eping_wto_org",
+  "captured_at": "2026-06-23T14:59:43+08:00"
+}

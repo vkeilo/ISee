@@ -1,0 +1,106 @@
+{
+  "portal_id": 19,
+  "portal_key": "jsm_gov_my",
+  "url": "https://www.jsm.gov.my/",
+  "registered_at": "2026-06-23T15:04:55+08:00",
+  "screenshot_path": "data/evidence/portals/jsm_gov_my/registration/20260623_150311/screenshot.png",
+  "html_path": "data/evidence/portals/jsm_gov_my/registration/20260623_150311/page.html",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "priority": "P1",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1440.0,
+        "height": 70.0
+      },
+      "dom_candidates": [
+        "section#g-top"
+      ],
+      "admin_label": null,
+      "auto_label": "possible_notice_list"
+    },
+    {
+      "block_id": "B02",
+      "priority": "Ignore",
+      "monitor_enabled": false,
+      "bbox": {
+        "x": 0.0,
+        "y": 70.0,
+        "width": 1440.0,
+        "height": 99.83
+      },
+      "dom_candidates": [
+        "header#g-header"
+      ],
+      "admin_label": null,
+      "auto_label": "header_or_navigation"
+    },
+    {
+      "block_id": "B03",
+      "priority": "P1",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 0.0,
+        "y": 632.66,
+        "width": 1440.0,
+        "height": 60.0
+      },
+      "dom_candidates": [
+        "section#g-fullwidth"
+      ],
+      "admin_label": null,
+      "auto_label": "content_block"
+    },
+    {
+      "block_id": "B04",
+      "priority": "P2",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 0.0,
+        "y": 692.66,
+        "width": 1440.0,
+        "height": 957.7
+      },
+      "dom_candidates": [
+        "section#g-showcase"
+      ],
+      "admin_label": null,
+      "auto_label": "possible_standards"
+    },
+    {
+      "block_id": "B05",
+      "priority": "P2",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 1147.46,
+        "y": 772.8,
+        "width": 569.0,
+        "height": 105.0
+      },
+      "dom_candidates": [
+        "div.g-image-features-desc"
+      ],
+      "admin_label": null,
+      "auto_label": "possible_standards"
+    },
+    {
+      "block_id": "B06",
+      "priority": "P2",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 1147.46,
+        "y": 1364.22,
+        "width": 569.0,
+        "height": 63.0
+      },
+      "dom_candidates": [
+        "div.g-image-features-desc"
+      ],
+      "admin_label": null,
+      "auto_label": "possible_standards"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "portal_id": 9,
+  "portal_key": "iec_ch",
+  "url": "https://www.iec.ch/",
+  "registered_at": "2026-06-23T15:04:55+08:00",
+  "screenshot_path": "data/evidence/portals/iec_ch/registration/20260623_145901/screenshot.png",
+  "html_path": "data/evidence/portals/iec_ch/registration/20260623_145901/page.html",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "priority": "Ignore",
+      "monitor_enabled": false,
+      "bbox": {
+        "x": 560.0,
+        "y": 41.0,
+        "width": 748.0,
+        "height": 80.0
+      },
+      "dom_candidates": [
+        "nav#block-iec-main-menu"
+      ],
+      "admin_label": null,
+      "auto_label": "header_or_navigation"
+    },
+    {
+      "block_id": "B02",
+      "priority": "P1",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 0.0,
+        "y": 121.0,
+        "width": 1440.0,
+        "height": 602.0
+      },
+      "dom_candidates": [
+        "section.block.block-block-content.block-block-content4d9b0f32-4396-4453-bf73-219078a3d2f1"
+      ],
+      "admin_label": null,
+      "auto_label": "possible_standards"
+    },
+    {
+      "block_id": "B03",
+      "priority": "P1",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 75.0,
+        "y": 773.0,
+        "width": 631.5,
+        "height": 690.94
+      },
+      "dom_candidates": [
+        "section#single-element-text-8583"
+      ],
+      "admin_label": null,
+      "auto_label": "possible_news_list"
+    },
+    {
+      "block_id": "B04",
+      "priority": "P2",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 725.16,
+        "y": 773.0,
+        "width": 631.5,
+        "height": 709.94
+      },
+      "dom_candidates": [
+        "section#single-element-text-8582"
+      ],
+      "admin_label": null,
+      "auto_label": "content_block"
+    },
+    {
+      "block_id": "B05",
+      "priority": "P2",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 0.0,
+        "y": 1121.59,
+        "width": 1440.0,
+        "height": 78.41
+      },
+      "dom_candidates": [
+        "div.eu-cookie-compliance-banner.eu-cookie-compliance-banner-info.eu-cookie-compliance-banner--opt-in"
+      ],
+      "admin_label": null,
+      "auto_label": "banner_or_carousel"
+    },
+    {
+      "block_id": "B06",
+      "priority": "P2",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 75.0,
+        "y": 1532.94,
+        "width": 1290.0,
+        "height": 218.73
+      },
+      "dom_candidates": [
+        "div.field.field--name-field-statistics-block-item.field--type-entity-reference-revisions"
+      ],
+      "admin_label": null,
+      "auto_label": "possible_standards"
+    },
+    {
+      "block_id": "B07",
+      "priority": "P2",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 75.0,
+        "y": 1851.67,
+        "width": 302.25,
+        "height": 206.2
+      },
+      "dom_candidates": [
+        "section#single-element-text-7837"
+      ],
+      "admin_label": null,
+      "auto_label": "possible_publications"
+    },
+    {
+      "block_id": "B08",
+      "priority": "P2",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 395.91,
+        "y": 1851.67,
+        "width": 302.25,
+        "height": 158.8
+      },
+      "dom_candidates": [
+        "section#single-element-text-7838"
+      ],
+      "admin_label": null,
+      "auto_label": "possible_standards"
+    },
+    {
+      "block_id": "B09",
+      "priority": "P3",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 716.81,
+        "y": 1851.67,
+        "width": 302.25,
+        "height": 180.5
+      },
+      "dom_candidates": [
+        "section#single-element-text-7839"
+      ],
+      "admin_label": null,
+      "auto_label": "content_block"
+    },
+    {
+      "block_id": "B10",
+      "priority": "P3",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 1037.72,
+        "y": 1851.67,
+        "width": 302.25,
+        "height": 231.91
+      },
+      "dom_candidates": [
+        "section#single-element-text-3592"
+      ],
+      "admin_label": null,
+      "auto_label": "possible_standards"
+    },
+    {
+      "block_id": "B11",
+      "priority": "P3",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 75.0,
+        "y": 2083.58,
+        "width": 1290.0,
+        "height": 272.77
+      },
+      "dom_candidates": [
+        "section#single-element-text-3565"
+      ],
+      "admin_label": null,
+      "auto_label": "content_block"
+    },
+    {
+      "block_id": "B12",
+      "priority": "P3",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 75.0,
+        "y": 2486.34,
+        "width": 1290.0,
+        "height": 400.0
+      },
+      "dom_candidates": [
+        "div.carousel-inner.iec-grid-icon-slider-row-2.desktop-screen"
+      ],
+      "admin_label": null,
+      "auto_label": "banner_or_carousel"
+    },
+    {
+      "block_id": "B13",
+      "priority": "P3",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 0.0,
+        "y": 3483.34,
+        "width": 1440.0,
+        "height": 745.41
+      },
+      "dom_candidates": [
+        "section.block.block-iec-section-custom.block-block-content"
+      ],
+      "admin_label": null,
+      "auto_label": "possible_standards"
+    },
+    {
+      "block_id": "B14",
+      "priority": "P3",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 0.0,
+        "y": 4228.75,
+        "width": 1440.0,
+        "height": 775.41
+      },
+      "dom_candidates": [
+        "section.block.block-iec-section-custom.block-block-content"
+      ],
+      "admin_label": null,
+      "auto_label": "link_list_or_content_block"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "portal_id": 16,
+  "portal_key": "asean_org_2",
+  "url": "https://asean.org/legal-instruments/",
+  "registered_at": "2026-06-23T15:04:55+08:00",
+  "screenshot_path": "data/evidence/portals/asean_org_2/registration/20260623_150232/screenshot.png",
+  "html_path": "data/evidence/portals/asean_org_2/registration/20260623_150232/page.html",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "priority": "P1",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1440.0,
+        "height": 626.83
+      },
+      "dom_candidates": [
+        "div.elementor-section-wrap"
+      ],
+      "admin_label": null,
+      "auto_label": "possible_news_list"
+    },
+    {
+      "block_id": "B02",
+      "priority": "P1",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 0.0,
+        "y": 626.83,
+        "width": 1440.0,
+        "height": 840.56
+      },
+      "dom_candidates": [
+        "article#post-177390"
+      ],
+      "admin_label": null,
+      "auto_label": "link_list_or_content_block"
+    },
+    {
+      "block_id": "B03",
+      "priority": "P1",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 0.0,
+        "y": 1467.39,
+        "width": 1440.0,
+        "height": 197.48
+      },
+      "dom_candidates": [
+        "section.elementor-section.elementor-top-section.elementor-element"
+      ],
+      "admin_label": null,
+      "auto_label": "link_list_or_content_block"
+    },
+    {
+      "block_id": "B04",
+      "priority": "Ignore",
+      "monitor_enabled": false,
+      "bbox": {
+        "x": 0.0,
+        "y": 1664.88,
+        "width": 1440.0,
+        "height": 57.09
+      },
+      "dom_candidates": [
+        "footer.elementor-section.elementor-top-section.elementor-element"
+      ],
+      "admin_label": null,
+      "auto_label": "footer"
+    }
+  ]
+}

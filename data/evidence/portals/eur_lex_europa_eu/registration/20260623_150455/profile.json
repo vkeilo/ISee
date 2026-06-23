@@ -1,0 +1,26 @@
+{
+  "portal_id": 12,
+  "portal_key": "eur_lex_europa_eu",
+  "url": "https://eur-lex.europa.eu/",
+  "registered_at": "2026-06-23T15:04:55+08:00",
+  "screenshot_path": "data/evidence/portals/eur_lex_europa_eu/registration/20260623_150011/screenshot.png",
+  "html_path": "data/evidence/portals/eur_lex_europa_eu/registration/20260623_150011/page.html",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "priority": "P1",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 249.0,
+        "y": 184.0,
+        "width": 600.0,
+        "height": 408.0
+      },
+      "dom_candidates": [
+        "ul"
+      ],
+      "admin_label": null,
+      "auto_label": "link_list_or_content_block"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "source_url": "https://www.wto.org/",
+  "title": "World Trade Organization - Home page - Global trade",
+  "viewport": {
+    "width": 1440,
+    "height": 1200
+  },
+  "document": {
+    "width": 1440,
+    "height": 1616
+  },
+  "blocks": [
+    {
+      "block_key": "B01",
+      "bbox": {
+        "x": 0.0,
+        "y": 166.42,
+        "width": 1440.0,
+        "height": 51.0
+      },
+      "auto_label": "header_or_navigation",
+      "dom_candidates": [
+        "nav#menu"
+      ],
+      "monitorability_score": 0.875,
+      "confidence": 0.95,
+      "sample_text": "Home About WTO News and events Trade topics WTO membership Documents, data and resources WTO and you",
+      "link_count": 239
+    },
+    {
+      "block_key": "B02",
+      "bbox": {
+        "x": 135.0,
+        "y": 217.0,
+        "width": 1170.0,
+        "height": 1201.36
+      },
+      "auto_label": "possible_news_list",
+      "dom_candidates": [
+        "div#page"
+      ],
+      "monitorability_score": 0.862,
+      "confidence": 0.95,
+      "sample_text": "English Français Español Login myWTO Privacy policy Contact us Site map A-Z World Trade Organization Skip to content Site search Home About WTO News and events ",
+      "link_count": 321
+    },
+    {
+      "block_key": "B03",
+      "bbox": {
+        "x": 1034.0,
+        "y": 1447.3,
+        "width": 270.0,
+        "height": 74.5
+      },
+      "auto_label": "possible_news_list",
+      "dom_candidates": [
+        "div.newsletter"
+      ],
+      "monitorability_score": 0.265,
+      "confidence": 0.715,
+      "sample_text": "Sign up for email updates Email address",
+      "link_count": 0
+    }
+  ],
+  "portal_id": 10,
+  "portal_key": "wto_org",
+  "captured_at": "2026-06-23T14:53:38+08:00"
+}

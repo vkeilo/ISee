@@ -1,0 +1,58 @@
+{
+  "portal_id": 10,
+  "portal_key": "wto_org",
+  "url": "https://www.wto.org/",
+  "registered_at": "2026-06-23T15:04:55+08:00",
+  "screenshot_path": "data/evidence/portals/wto_org/registration/20260623_145918/screenshot.png",
+  "html_path": "data/evidence/portals/wto_org/registration/20260623_145918/page.html",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "priority": "Ignore",
+      "monitor_enabled": false,
+      "bbox": {
+        "x": 0.0,
+        "y": 166.42,
+        "width": 1440.0,
+        "height": 51.0
+      },
+      "dom_candidates": [
+        "nav#menu"
+      ],
+      "admin_label": null,
+      "auto_label": "header_or_navigation"
+    },
+    {
+      "block_id": "B02",
+      "priority": "P1",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 135.0,
+        "y": 217.0,
+        "width": 1170.0,
+        "height": 1201.36
+      },
+      "dom_candidates": [
+        "div#page"
+      ],
+      "admin_label": null,
+      "auto_label": "possible_news_list"
+    },
+    {
+      "block_id": "B03",
+      "priority": "P1",
+      "monitor_enabled": true,
+      "bbox": {
+        "x": 1034.0,
+        "y": 1447.3,
+        "width": 270.0,
+        "height": 74.5
+      },
+      "dom_candidates": [
+        "div.newsletter"
+      ],
+      "admin_label": null,
+      "auto_label": "possible_news_list"
+    }
+  ]
+}

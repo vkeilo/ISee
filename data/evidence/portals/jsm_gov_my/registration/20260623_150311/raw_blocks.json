@@ -1,0 +1,119 @@
+{
+  "source_url": "https://www.jsm.gov.my/",
+  "title": "Department of Standards Malaysia - Home",
+  "viewport": {
+    "width": 1440,
+    "height": 1200
+  },
+  "document": {
+    "width": 1440,
+    "height": 1738
+  },
+  "blocks": [
+    {
+      "block_key": "B01",
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1440.0,
+        "height": 70.0
+      },
+      "auto_label": "possible_notice_list",
+      "dom_candidates": [
+        "section#g-top"
+      ],
+      "monitorability_score": 0.651,
+      "confidence": 0.95,
+      "sample_text": "Announcement : MySOL System Under Maintenance Announcement - 16 June 2026 Kelulusan Malaysian Standards (MS) Bil. 5/2025 - 30 December 2025 Kelulusan Malaysian ",
+      "link_count": 5
+    },
+    {
+      "block_key": "B02",
+      "bbox": {
+        "x": 0.0,
+        "y": 70.0,
+        "width": 1440.0,
+        "height": 99.83
+      },
+      "auto_label": "header_or_navigation",
+      "dom_candidates": [
+        "header#g-header"
+      ],
+      "monitorability_score": 0.426,
+      "confidence": 0.876,
+      "sample_text": "JSM Portal MySOL Accredited Organisations e-Accreditation ISOlutions IIN/RID Registration",
+      "link_count": 9
+    },
+    {
+      "block_key": "B03",
+      "bbox": {
+        "x": 0.0,
+        "y": 632.66,
+        "width": 1440.0,
+        "height": 60.0
+      },
+      "auto_label": "content_block",
+      "dom_candidates": [
+        "section#g-fullwidth"
+      ],
+      "monitorability_score": 0.294,
+      "confidence": 0.744,
+      "sample_text": "JSM Official Portal Main Page",
+      "link_count": 2
+    },
+    {
+      "block_key": "B04",
+      "bbox": {
+        "x": 0.0,
+        "y": 692.66,
+        "width": 1440.0,
+        "height": 957.7
+      },
+      "auto_label": "possible_standards",
+      "dom_candidates": [
+        "section#g-showcase"
+      ],
+      "monitorability_score": 0.804,
+      "confidence": 0.95,
+      "sample_text": "MySOL System An online system whereby more than 5000 Malaysian Standards (MS) Documents are accessible to purchase. Sistem dalam talian yang menyediakan kemudah",
+      "link_count": 10
+    },
+    {
+      "block_key": "B05",
+      "bbox": {
+        "x": 1147.46,
+        "y": 772.8,
+        "width": 569.0,
+        "height": 105.0
+      },
+      "auto_label": "possible_standards",
+      "dom_candidates": [
+        "div.g-image-features-desc"
+      ],
+      "monitorability_score": 0.293,
+      "confidence": 0.743,
+      "sample_text": "An online system whereby more than 5000 Malaysian Standards (MS) Documents are accessible to purchase. Sistem dalam talian yang menyediakan kemudahan pembelian ",
+      "link_count": 0
+    },
+    {
+      "block_key": "B06",
+      "bbox": {
+        "x": 1147.46,
+        "y": 1364.22,
+        "width": 569.0,
+        "height": 63.0
+      },
+      "auto_label": "possible_standards",
+      "dom_candidates": [
+        "div.g-image-features-desc"
+      ],
+      "monitorability_score": 0.283,
+      "confidence": 0.733,
+      "sample_text": "A system which supports national and international standardisation activities. Sistem yang membantu aktiviti standardisasi kebangsaan dan antarabangsa.",
+      "link_count": 0
+    }
+  ],
+  "portal_id": 19,
+  "portal_key": "jsm_gov_my",
+  "captured_at": "2026-06-23T15:03:11+08:00"
+}
